@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-11-28T08:50:05.360Z",
-  "asOf": "2026-11-27",
+  "updatedAt": "2026-11-30T16:39:02.315Z",
+  "asOf": "2026-11-30",
   "lastReviewWeek": "2026-11-23",
   "rules": {
     "minMarketCapCr": 1000,
@@ -59,8 +59,8 @@
       "stop": 597.2,
       "riskPct": 11.78,
       "confidence": 62.6,
-      "lastDate": "2026-11-27",
-      "lastClose": 646.45,
+      "lastDate": "2026-11-30",
+      "lastClose": 665.7,
       "events": [
         {
           "date": "2026-11-13",
@@ -97,8 +97,8 @@
       "stop": 1795.8,
       "riskPct": 10.11,
       "confidence": 55.08,
-      "lastDate": "2026-11-27",
-      "lastClose": 1903.7,
+      "lastDate": "2026-11-30",
+      "lastClose": 2005.7,
       "events": [
         {
           "date": "2026-11-13",
@@ -135,8 +135,8 @@
       "stop": 9980,
       "riskPct": 11.16,
       "confidence": 45.99,
-      "lastDate": "2026-11-27",
-      "lastClose": 12005,
+      "lastDate": "2026-11-30",
+      "lastClose": 12150,
       "events": [
         {
           "date": "2026-11-13",
@@ -154,7 +154,7 @@
       "entryDate": "2026-11-17",
       "r": 1253.89,
       "partialBooked": false,
-      "maxHigh": 12085
+      "maxHigh": 12254
     },
     {
       "id": "2026-11-09_PETRONET",
@@ -205,11 +205,11 @@
       "status": "active",
       "trigger": 11482.12,
       "initialStop": 10183.32,
-      "stop": 10183.32,
+      "stop": 11482.12,
       "riskPct": 11.31,
       "confidence": 34.19,
-      "lastDate": "2026-11-27",
-      "lastClose": 11703,
+      "lastDate": "2026-11-30",
+      "lastClose": 12558,
       "events": [
         {
           "date": "2026-11-13",
@@ -220,6 +220,11 @@
           "date": "2026-11-20",
           "type": "triggered",
           "note": "Bought at 11482.12; stop 10183.32, 1R = 1298.8"
+        },
+        {
+          "date": "2026-11-30",
+          "type": "breakeven",
+          "note": "+1R reached: stop moved to entry 11482.12"
         }
       ],
       "target": 13093.77,
@@ -227,7 +232,7 @@
       "entryDate": "2026-11-20",
       "r": 1298.8,
       "partialBooked": false,
-      "maxHigh": 12012
+      "maxHigh": 12798
     },
     {
       "id": "2026-11-16_THELEELA",
@@ -240,22 +245,32 @@
       "reviewsWaiting": 1,
       "rankAtAdd": 3,
       "lastRank": 3,
-      "status": "watch",
+      "status": "active",
       "trigger": 708.73,
       "initialStop": 646.8,
       "stop": 646.8,
       "riskPct": 8.74,
       "target": 894.5,
       "confidence": 63.96,
-      "lastDate": "2026-11-27",
-      "lastClose": 690,
+      "lastDate": "2026-11-30",
+      "lastClose": 709.85,
       "events": [
         {
           "date": "2026-11-20",
           "type": "added",
           "note": "Added to watch at #3, confidence 66.37, quality 72.23: buy above 708.73, stop 646.8 (8.74% risk), target 894.5"
+        },
+        {
+          "date": "2026-11-30",
+          "type": "triggered",
+          "note": "Bought at 708.73; stop 646.8, 1R = 61.93"
         }
-      ]
+      ],
+      "entry": 708.73,
+      "entryDate": "2026-11-30",
+      "r": 61.93,
+      "partialBooked": false,
+      "maxHigh": 716.4500122070312
     },
     {
       "id": "2026-11-16_LOTUSDEV",
@@ -275,8 +290,8 @@
       "riskPct": 8.73,
       "target": 254.92,
       "confidence": 42.78,
-      "lastDate": "2026-11-27",
-      "lastClose": 220.11,
+      "lastDate": "2026-11-30",
+      "lastClose": 219.12,
       "events": [
         {
           "date": "2026-11-20",
@@ -303,8 +318,8 @@
       "riskPct": 7.65,
       "target": 6664.99,
       "confidence": 52.44,
-      "lastDate": "2026-11-27",
-      "lastClose": 6320,
+      "lastDate": "2026-11-30",
+      "lastClose": 6441.5,
       "events": [
         {
           "date": "2026-11-20",
@@ -321,7 +336,7 @@
       "entryDate": "2026-11-23",
       "r": 478.07,
       "partialBooked": false,
-      "maxHigh": 6420.5
+      "maxHigh": 6441.5
     },
     {
       "id": "2026-11-23_CUPID",
@@ -334,22 +349,32 @@
       "reviewsWaiting": 0,
       "rankAtAdd": 2,
       "lastRank": 2,
-      "status": "watch",
+      "status": "active",
       "trigger": 393.86,
       "initialStop": 351.85,
       "stop": 351.85,
       "riskPct": 10.67,
       "target": 519.89,
       "confidence": 64.69,
-      "lastDate": "2026-11-27",
-      "lastClose": 389.5,
+      "lastDate": "2026-11-30",
+      "lastClose": 419.95,
       "events": [
         {
           "date": "2026-11-27",
           "type": "added",
           "note": "Added to watch at #2, confidence 64.69, quality 70.23: buy above 393.86, stop 351.85 (10.67% risk), target 519.89"
+        },
+        {
+          "date": "2026-11-30",
+          "type": "triggered",
+          "note": "Bought at 393.86; stop 351.85, 1R = 42.01"
         }
-      ]
+      ],
+      "entry": 393.86,
+      "entryDate": "2026-11-30",
+      "r": 42.01,
+      "partialBooked": false,
+      "maxHigh": 422
     },
     {
       "id": "2026-11-23_PTCIL",
@@ -362,22 +387,32 @@
       "reviewsWaiting": 0,
       "rankAtAdd": 4,
       "lastRank": 4,
-      "status": "watch",
+      "status": "active",
       "trigger": 25728,
       "initialStop": 23095,
       "stop": 23095,
       "riskPct": 10.23,
       "target": 33627,
       "confidence": 62.35,
-      "lastDate": "2026-11-27",
-      "lastClose": 25460,
+      "lastDate": "2026-11-30",
+      "lastClose": 25410,
       "events": [
         {
           "date": "2026-11-27",
           "type": "added",
           "note": "Added to watch at #4, confidence 62.35, quality 70.52: buy above 25728, stop 23095 (10.23% risk), target 33627"
+        },
+        {
+          "date": "2026-11-30",
+          "type": "triggered",
+          "note": "Bought at 25728; stop 23095, 1R = 2633"
         }
-      ]
+      ],
+      "entry": 25728,
+      "entryDate": "2026-11-30",
+      "r": 2633,
+      "partialBooked": false,
+      "maxHigh": 25990
     },
     {
       "id": "2026-11-23_ANANDRATHI",
@@ -397,8 +432,8 @@
       "riskPct": 9.11,
       "target": 3128.74,
       "confidence": 54.79,
-      "lastDate": "2026-11-27",
-      "lastClose": 2412.2,
+      "lastDate": "2026-11-30",
+      "lastClose": 2440,
       "events": [
         {
           "date": "2026-11-27",

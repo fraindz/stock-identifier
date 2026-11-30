@@ -1,15 +1,18 @@
 {
-  "generatedAt": "2026-11-28T08:49:48.297Z",
+  "generatedAt": "2026-11-30T16:38:46.574Z",
   "minMarketCapCr": 1000,
   "peakWithinWeeks": 12,
   "rallyWeeks": 12,
   "minRallyPct": 20,
   "minRetracePct": 25,
   "maxRetracePct": 62,
-  "universeSize": 1463,
+  "universeSize": 1469,
   "failed": [],
   "weeks": {
-    "currentWeek": null,
+    "currentWeek": {
+      "start": "2026-11-30",
+      "end": "2026-11-30"
+    },
     "lastWeek": {
       "start": "2026-11-23",
       "end": "2026-11-27"
@@ -19,25 +22,9 @@
     {
       "symbol": "HCLTECH",
       "name": "HCL Technologies Limited",
-      "marketCapCr": 385451,
+      "marketCapCr": 388347,
       "sector": "Technology",
       "days": [
-        {
-          "date": "2025-11-13",
-          "open": 1599.4000244140625,
-          "high": 1605,
-          "low": 1580,
-          "close": 1598.5,
-          "volume": 1944022
-        },
-        {
-          "date": "2025-11-14",
-          "open": 1590,
-          "high": 1598,
-          "low": 1574.0999755859375,
-          "close": 1594.5999755859375,
-          "volume": 2543918
-        },
         {
           "date": "2025-11-17",
           "open": 1594,
@@ -2077,6 +2064,14 @@
           "low": 1420,
           "close": 1424.0999755859375,
           "volume": 3646381
+        },
+        {
+          "date": "2026-11-30",
+          "open": 1429,
+          "high": 1450.699951171875,
+          "low": 1408.0999755859375,
+          "close": 1434.800048828125,
+          "volume": 6485699
         }
       ],
       "rally": {
@@ -2102,30 +2097,21 @@
         "close": 1424.1,
         "volume": 14795518
       },
-      "currentWeek": null
+      "currentWeek": {
+        "start": "2026-11-30",
+        "end": "2026-11-30",
+        "high": 1450.7,
+        "low": 1408.1,
+        "close": 1434.8,
+        "volume": 6485699
+      }
     },
     {
       "symbol": "NAUKRI",
       "name": "Info Edge (India) Limited",
-      "marketCapCr": 78007,
+      "marketCapCr": 78480,
       "sector": "Communication Services",
       "days": [
-        {
-          "date": "2025-11-13",
-          "open": 1382.5,
-          "high": 1384,
-          "low": 1331.5999755859375,
-          "close": 1347.300048828125,
-          "volume": 1870419
-        },
-        {
-          "date": "2025-11-14",
-          "open": 1345,
-          "high": 1354.9000244140625,
-          "low": 1311.5,
-          "close": 1323.5,
-          "volume": 1323927
-        },
         {
           "date": "2025-11-17",
           "open": 1329,
@@ -4165,6 +4151,14 @@
           "low": 1203.800048828125,
           "close": 1203.800048828125,
           "volume": 851563
+        },
+        {
+          "date": "2026-11-30",
+          "open": 1212,
+          "high": 1228.5999755859375,
+          "low": 1205.0999755859375,
+          "close": 1211.0999755859375,
+          "volume": 2751539
         }
       ],
       "rally": {
@@ -4190,12 +4184,19 @@
         "close": 1203.8,
         "volume": 4105691
       },
-      "currentWeek": null
+      "currentWeek": {
+        "start": "2026-11-30",
+        "end": "2026-11-30",
+        "high": 1228.6,
+        "low": 1205.1,
+        "close": 1211.1,
+        "volume": 2751539
+      }
     },
     {
       "symbol": "INDOMIM",
       "name": "INDO-MIM Limited",
-      "marketCapCr": 66379,
+      "marketCapCr": 69237,
       "sector": "Industrials",
       "days": [
         {
@@ -4853,6 +4854,14 @@
           "low": 1306,
           "close": 1342.4000244140625,
           "volume": 1864487
+        },
+        {
+          "date": "2026-11-30",
+          "open": 1350.9000244140625,
+          "high": 1405,
+          "low": 1350.9000244140625,
+          "close": 1400.199951171875,
+          "volume": 1666619
         }
       ],
       "rally": {
@@ -4878,30 +4887,21 @@
         "close": 1342.4,
         "volume": 4177686
       },
-      "currentWeek": null
+      "currentWeek": {
+        "start": "2026-11-30",
+        "end": "2026-11-30",
+        "high": 1405,
+        "low": 1350.9,
+        "close": 1400.2,
+        "volume": 1666619
+      }
     },
     {
       "symbol": "CUPID",
       "name": "Cupid Limited",
-      "marketCapCr": 52375,
+      "marketCapCr": 56469,
       "sector": "Consumer Defensive",
       "days": [
-        {
-          "date": "2025-11-13",
-          "open": 56.65800094604492,
-          "high": 57.79999923706055,
-          "low": 53.63199996948242,
-          "close": 57.59199905395508,
-          "volume": 34108655
-        },
-        {
-          "date": "2025-11-14",
-          "open": 58,
-          "high": 62.79800033569336,
-          "low": 58,
-          "close": 62.56800079345703,
-          "volume": 47610820
-        },
         {
           "date": "2025-11-17",
           "open": 63,
@@ -6941,6 +6941,14 @@
           "low": 370.25,
           "close": 389.5,
           "volume": 19712550
+        },
+        {
+          "date": "2026-11-30",
+          "open": 391.54998779296875,
+          "high": 422,
+          "low": 389.8999938964844,
+          "close": 419.95001220703125,
+          "volume": 34029783
         }
       ],
       "rally": {
@@ -6966,30 +6974,21 @@
         "close": 389.5,
         "volume": 41988666
       },
-      "currentWeek": null
+      "currentWeek": {
+        "start": "2026-11-30",
+        "end": "2026-11-30",
+        "high": 422,
+        "low": 389.9,
+        "close": 419.95,
+        "volume": 34029783
+      }
     },
     {
       "symbol": "PTCIL",
       "name": "PTC Industries Limited",
-      "marketCapCr": 40363,
+      "marketCapCr": 40284,
       "sector": "Industrials",
       "days": [
-        {
-          "date": "2025-11-13",
-          "open": 17526,
-          "high": 17669,
-          "low": 17171,
-          "close": 17285,
-          "volume": 9988
-        },
-        {
-          "date": "2025-11-14",
-          "open": 17102,
-          "high": 17367,
-          "low": 16900,
-          "close": 16944,
-          "volume": 9932
-        },
         {
           "date": "2025-11-17",
           "open": 16950,
@@ -9021,6 +9020,14 @@
           "low": 24765,
           "close": 25460,
           "volume": 26754
+        },
+        {
+          "date": "2026-11-30",
+          "open": 25705,
+          "high": 25990,
+          "low": 25210,
+          "close": 25410,
+          "volume": 51246
         }
       ],
       "rally": {
@@ -9046,30 +9053,21 @@
         "close": 25460,
         "volume": 97089
       },
-      "currentWeek": null
+      "currentWeek": {
+        "start": "2026-11-30",
+        "end": "2026-11-30",
+        "high": 25990,
+        "low": 25210,
+        "close": 25410,
+        "volume": 51246
+      }
     },
     {
       "symbol": "AFFLE",
       "name": "Affle 3i Limited",
-      "marketCapCr": 23622,
+      "marketCapCr": 23667,
       "sector": "Communication Services",
       "days": [
-        {
-          "date": "2025-11-13",
-          "open": 1785.800048828125,
-          "high": 1785.800048828125,
-          "low": 1728,
-          "close": 1733.699951171875,
-          "volume": 147125
-        },
-        {
-          "date": "2025-11-14",
-          "open": 1724.9000244140625,
-          "high": 1740,
-          "low": 1717.699951171875,
-          "close": 1723.9000244140625,
-          "volume": 115357
-        },
         {
           "date": "2025-11-17",
           "open": 1724.800048828125,
@@ -11109,6 +11107,14 @@
           "low": 1617.199951171875,
           "close": 1644.199951171875,
           "volume": 118007
+        },
+        {
+          "date": "2026-11-30",
+          "open": 1650,
+          "high": 1716.699951171875,
+          "low": 1635.5,
+          "close": 1647.300048828125,
+          "volume": 526761
         }
       ],
       "rally": {
@@ -11134,30 +11140,21 @@
         "close": 1644.2,
         "volume": 493161
       },
-      "currentWeek": null
+      "currentWeek": {
+        "start": "2026-11-30",
+        "end": "2026-11-30",
+        "high": 1716.7,
+        "low": 1635.5,
+        "close": 1647.3,
+        "volume": 526761
+      }
     },
     {
       "symbol": "RAYMOND",
       "name": "Raymond Limited",
-      "marketCapCr": 8529,
+      "marketCapCr": 8535,
       "sector": "Industrials",
       "days": [
-        {
-          "date": "2025-11-13",
-          "open": 537.5499877929688,
-          "high": 543.9500122070312,
-          "low": 530,
-          "close": 531.6500244140625,
-          "volume": 227144
-        },
-        {
-          "date": "2025-11-14",
-          "open": 529.7000122070312,
-          "high": 529.7000122070312,
-          "low": 518.9500122070312,
-          "close": 522.3499755859375,
-          "volume": 342347
-        },
         {
           "date": "2025-11-17",
           "open": 523,
@@ -13197,6 +13194,14 @@
           "low": 1190,
           "close": 1278.5999755859375,
           "volume": 1475916
+        },
+        {
+          "date": "2026-11-30",
+          "open": 1286.9000244140625,
+          "high": 1333,
+          "low": 1260.199951171875,
+          "close": 1279.5,
+          "volume": 1148004
         }
       ],
       "rally": {
@@ -13222,30 +13227,21 @@
         "close": 1278.6,
         "volume": 2557746
       },
-      "currentWeek": null
+      "currentWeek": {
+        "start": "2026-11-30",
+        "end": "2026-11-30",
+        "high": 1333,
+        "low": 1260.2,
+        "close": 1279.5,
+        "volume": 1148004
+      }
     },
     {
       "symbol": "MARINE",
       "name": "Marine Electricals (India) Limited",
-      "marketCapCr": 6150,
+      "marketCapCr": 5854,
       "sector": "Industrials",
       "days": [
-        {
-          "date": "2025-11-13",
-          "open": 238.75,
-          "high": 256.8999938964844,
-          "low": 238.75,
-          "close": 246.35000610351562,
-          "volume": 1642188
-        },
-        {
-          "date": "2025-11-14",
-          "open": 247.0500030517578,
-          "high": 252.89999389648438,
-          "low": 243.9499969482422,
-          "close": 250.1999969482422,
-          "volume": 601167
-        },
         {
           "date": "2025-11-17",
           "open": 254.89999389648438,
@@ -15285,6 +15281,14 @@
           "low": 421,
           "close": 439.45001220703125,
           "volume": 1193761
+        },
+        {
+          "date": "2026-11-30",
+          "open": 439.45001220703125,
+          "high": 449.3500061035156,
+          "low": 415.1000061035156,
+          "close": 418.29998779296875,
+          "volume": 1173296
         }
       ],
       "rally": {
@@ -15310,30 +15314,21 @@
         "close": 439.45,
         "volume": 3629742
       },
-      "currentWeek": null
+      "currentWeek": {
+        "start": "2026-11-30",
+        "end": "2026-11-30",
+        "high": 449.35,
+        "low": 415.1,
+        "close": 418.3,
+        "volume": 1173296
+      }
     },
     {
       "symbol": "GMMPFAUDLR",
       "name": "GMM Pfaudler Limited",
-      "marketCapCr": 5586,
+      "marketCapCr": 5734,
       "sector": "Industrials",
       "days": [
-        {
-          "date": "2025-11-13",
-          "open": 1261.800048828125,
-          "high": 1289.5,
-          "low": 1240.5999755859375,
-          "close": 1251.4000244140625,
-          "volume": 199468
-        },
-        {
-          "date": "2025-11-14",
-          "open": 1243,
-          "high": 1244.9000244140625,
-          "low": 1207.199951171875,
-          "close": 1224.5999755859375,
-          "volume": 142427
-        },
         {
           "date": "2025-11-17",
           "open": 1213.5,
@@ -17365,6 +17360,14 @@
           "low": 1230,
           "close": 1242.5,
           "volume": 130711
+        },
+        {
+          "date": "2026-11-30",
+          "open": 1250,
+          "high": 1304.0999755859375,
+          "low": 1244.5,
+          "close": 1275.4000244140625,
+          "volume": 198083
         }
       ],
       "rally": {
@@ -17390,30 +17393,21 @@
         "close": 1242.5,
         "volume": 754765
       },
-      "currentWeek": null
+      "currentWeek": {
+        "start": "2026-11-30",
+        "end": "2026-11-30",
+        "high": 1304.1,
+        "low": 1244.5,
+        "close": 1275.4,
+        "volume": 198083
+      }
     },
     {
       "symbol": "BLSE",
       "name": "BLS E-Services Limited",
-      "marketCapCr": 2723,
+      "marketCapCr": 2762,
       "sector": "Industrials",
       "days": [
-        {
-          "date": "2025-11-13",
-          "open": 103,
-          "high": 106.68000030517578,
-          "low": 102.62999725341797,
-          "close": 103.52999877929688,
-          "volume": 2432176
-        },
-        {
-          "date": "2025-11-14",
-          "open": 102.05000305175781,
-          "high": 107,
-          "low": 101.50499725341797,
-          "close": 105.4000015258789,
-          "volume": 2036478
-        },
         {
           "date": "2025-11-17",
           "open": 105.4000015258789,
@@ -19453,6 +19447,14 @@
           "low": 143.5,
           "close": 150.00999450683594,
           "volume": 511174
+        },
+        {
+          "date": "2026-11-30",
+          "open": 154,
+          "high": 156,
+          "low": 151.13999938964844,
+          "close": 152.17999267578125,
+          "volume": 739779
         }
       ],
       "rally": {
@@ -19478,30 +19480,21 @@
         "close": 150.01,
         "volume": 1222199
       },
-      "currentWeek": null
+      "currentWeek": {
+        "start": "2026-11-30",
+        "end": "2026-11-30",
+        "high": 156,
+        "low": 151.14,
+        "close": 152.18,
+        "volume": 739779
+      }
     },
     {
       "symbol": "SYNCOMF",
       "name": "Syncom Formulations (India) Limited",
-      "marketCapCr": 2256,
+      "marketCapCr": 2284,
       "sector": "Healthcare",
       "days": [
-        {
-          "date": "2025-11-13",
-          "open": 16.84000015258789,
-          "high": 17.25,
-          "low": 16.5,
-          "close": 16.670000076293945,
-          "volume": 2826849
-        },
-        {
-          "date": "2025-11-14",
-          "open": 16.780000686645508,
-          "high": 16.799999237060547,
-          "low": 16.420000076293945,
-          "close": 16.579999923706055,
-          "volume": 936203
-        },
         {
           "date": "2025-11-17",
           "open": 16.649999618530273,
@@ -21541,6 +21534,14 @@
           "low": 23.3799991607666,
           "close": 24,
           "volume": 18981463
+        },
+        {
+          "date": "2026-11-30",
+          "open": 24.239999771118164,
+          "high": 25.360000610351562,
+          "low": 23.979999542236328,
+          "close": 24.299999237060547,
+          "volume": 21262907
         }
       ],
       "rally": {
@@ -21566,30 +21567,21 @@
         "close": 24,
         "volume": 101850800
       },
-      "currentWeek": null
+      "currentWeek": {
+        "start": "2026-11-30",
+        "end": "2026-11-30",
+        "high": 25.36,
+        "low": 23.98,
+        "close": 24.3,
+        "volume": 21262907
+      }
     },
     {
       "symbol": "UTTAMSUGAR",
       "name": "Uttam Sugar Mills Limited",
-      "marketCapCr": 1490,
+      "marketCapCr": 1437,
       "sector": "Consumer Defensive",
       "days": [
-        {
-          "date": "2025-11-13",
-          "open": 240.00999450683594,
-          "high": 241.6699981689453,
-          "low": 237,
-          "close": 237.67999267578125,
-          "volume": 15404
-        },
-        {
-          "date": "2025-11-14",
-          "open": 244.8000030517578,
-          "high": 244.8000030517578,
-          "low": 236.10000610351562,
-          "close": 238.19000244140625,
-          "volume": 43351
-        },
         {
           "date": "2025-11-17",
           "open": 238.19000244140625,
@@ -23629,6 +23621,14 @@
           "low": 378.6000061035156,
           "close": 390.6499938964844,
           "volume": 646603
+        },
+        {
+          "date": "2026-11-30",
+          "open": 392,
+          "high": 405.3500061035156,
+          "low": 374.3500061035156,
+          "close": 376.8999938964844,
+          "volume": 403257
         }
       ],
       "rally": {
@@ -23654,7 +23654,14 @@
         "close": 390.65,
         "volume": 3641633
       },
-      "currentWeek": null
+      "currentWeek": {
+        "start": "2026-11-30",
+        "end": "2026-11-30",
+        "high": 405.35,
+        "low": 374.35,
+        "close": 376.9,
+        "volume": 403257
+      }
     }
   ]
 }

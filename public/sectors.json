@@ -1,13 +1,16 @@
 {
-  "generatedAt": "2026-11-28T08:49:48.277Z",
+  "generatedAt": "2026-11-30T16:38:46.555Z",
   "weeks": {
-    "currentWeek": null,
+    "currentWeek": {
+      "start": "2026-11-30",
+      "end": "2026-11-30"
+    },
     "lastWeek": {
       "start": "2026-11-23",
       "end": "2026-11-27"
     }
   },
-  "universeSize": 1759,
+  "universeSize": 1760,
   "sectors": [
     {
       "name": "Real Estate",
@@ -18,72 +21,72 @@
         {
           "symbol": "DLF",
           "name": "DLF Limited",
-          "marketCapCr": 199374
+          "marketCapCr": 200500
         },
         {
           "symbol": "PRESTIGE",
           "name": "Prestige Estates Projects Limited",
-          "marketCapCr": 77389
+          "marketCapCr": 81490
         },
         {
           "symbol": "OBEROIRLTY",
           "name": "Oberoi Realty Limited",
-          "marketCapCr": 68692
+          "marketCapCr": 72208
         },
         {
           "symbol": "GODREJPROP",
           "name": "Godrej Properties Limited",
-          "marketCapCr": 58528
+          "marketCapCr": 58113
         },
         {
           "symbol": "BRIGADE",
           "name": "Brigade Enterprises Limited",
-          "marketCapCr": 20152
+          "marketCapCr": 20439
         },
         {
           "symbol": "ABREL",
           "name": "Aditya Birla Real Estate Limited",
-          "marketCapCr": 14108
+          "marketCapCr": 14364
         },
         {
           "symbol": "MAXESTATES",
           "name": "Max Estates Limited",
-          "marketCapCr": 9946
-        },
-        {
-          "symbol": "SUNTECK",
-          "name": "Sunteck Realty Limited",
-          "marketCapCr": 4881
+          "marketCapCr": 10116
         },
         {
           "symbol": "RUSTOMJEE",
           "name": "Keystone Realtors Limited",
-          "marketCapCr": 4880
+          "marketCapCr": 5079
+        },
+        {
+          "symbol": "SUNTECK",
+          "name": "Sunteck Realty Limited",
+          "marketCapCr": 4885
         },
         {
           "symbol": "RAYMONDREL",
           "name": "Raymond Realty Limited",
-          "marketCapCr": 4343
+          "marketCapCr": 4375
         },
         {
           "symbol": "ASHIANA",
           "name": "Ashiana Housing Limited",
-          "marketCapCr": 3632
+          "marketCapCr": 3603
         },
         {
           "symbol": "AJMERA",
           "name": "Ajmera Realty & Infra India Limited",
-          "marketCapCr": 3158
+          "marketCapCr": 3154
         },
         {
           "symbol": "ARKADE",
           "name": "Arkade Developers Limited",
-          "marketCapCr": 2181
+          "marketCapCr": 2115
         },
         {
           "symbol": "MODIS",
           "name": "Modi's Navnirman Limited",
-          "marketCapCr": 892
+          "marketCapCr": 901
         }
       ]
     }
