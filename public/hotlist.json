@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T16:39:02.220Z",
+  "generatedAt": "2026-11-30T16:53:40.245Z",
   "asOf": "2026-11-30",
   "regime": {
     "regime": "caution",
@@ -8,7 +8,7 @@
     "niftyVs50Pct": 10.24,
     "niftyVs200Pct": 8.94,
     "sma50Rising": true,
-    "breadthPct": 46.74,
+    "breadthPct": 46.84,
     "note": "Mixed market: 5 points deducted from every score"
   },
   "rules": {
@@ -25,9 +25,9 @@
       "marketCapCr": 81490,
       "grade": "B",
       "close": 1891.9,
-      "avgScore": 71.63,
+      "avgScore": 71.7,
       "swing": {
-        "score": 76.11,
+        "score": 76.18,
         "grade": "B",
         "setup": "breakout",
         "setupNote": "Closed 1.9% above the 20-day high on 1.2× volume",
@@ -36,7 +36,7 @@
         "riskPct": 5.17
       },
       "positional": {
-        "score": 67.15,
+        "score": 67.22,
         "grade": "C",
         "setup": "breakout",
         "setupNote": "Closed 3.17% above the 1741.5 range high on 3.48× volume",
@@ -62,14 +62,14 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+12.4% vs Nifty, +18.6% vs Real Estate"
+          "note": "+12.4% vs Nifty, +18.2% vs Real Estate"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 5.89,
+          "points": 5.96,
           "max": 10,
-          "note": "Real Estate -4.2% vs Nifty, 69% above 50-DMA; weak: sector lagging Nifty"
+          "note": "Real Estate -4.1% vs Nifty, 70% above 50-DMA; weak: sector lagging Nifty"
         },
         {
           "key": "setup",
@@ -111,9 +111,9 @@
       "marketCapCr": 15991,
       "grade": "B",
       "close": 1343.4,
-      "avgScore": 71.56,
+      "avgScore": 71.53,
       "swing": {
-        "score": 72.32,
+        "score": 72.29,
         "grade": "B",
         "setup": "breakout",
         "setupNote": "Closed 1.1% above the 20-day high on 1.2× volume",
@@ -122,7 +122,7 @@
         "riskPct": 4.68
       },
       "positional": {
-        "score": 70.8,
+        "score": 70.77,
         "grade": "B",
         "setup": "breakout",
         "setupNote": "Closed 4.55% above the 1268 range high on 2.31× volume",
@@ -153,7 +153,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 1.13,
+          "points": 1.1,
           "max": 10,
           "note": "Industrials -10.6% vs Nifty, 41% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
@@ -197,9 +197,9 @@
       "marketCapCr": 322770,
       "grade": "B",
       "close": 12158.5,
-      "avgScore": 68.29,
+      "avgScore": 68.32,
       "swing": {
-        "score": 76.02,
+        "score": 76.05,
         "grade": "B",
         "setup": "breakout",
         "setupNote": "Closed 2.8% above the 20-day high on 1.2× volume",
@@ -208,7 +208,7 @@
         "riskPct": 5.07
       },
       "positional": {
-        "score": 60.56,
+        "score": 60.59,
         "grade": "C",
         "setup": null,
         "setupNote": "",
@@ -234,14 +234,14 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+15.8% vs Nifty, +24.2% vs Healthcare"
+          "note": "+15.8% vs Nifty, +24.0% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.78,
+          "points": 4.81,
           "max": 10,
-          "note": "Healthcare -9.3% vs Nifty, 58% above 50-DMA; weak: sector lagging Nifty"
+          "note": "Healthcare -9.2% vs Nifty, 58% above 50-DMA; weak: sector lagging Nifty"
         },
         {
           "key": "setup",
@@ -283,9 +283,9 @@
       "marketCapCr": 1210834,
       "grade": "B",
       "close": 1685.1,
-      "avgScore": 67.83,
+      "avgScore": 67.88,
       "swing": {
-        "score": 71.93,
+        "score": 71.98,
         "grade": "B",
         "setup": "breakout",
         "setupNote": "Closed 2.0% above the 20-day high on 1.2× volume",
@@ -294,7 +294,7 @@
         "riskPct": 3.51
       },
       "positional": {
-        "score": 63.72,
+        "score": 63.77,
         "grade": "C",
         "setup": null,
         "setupNote": "",
@@ -320,14 +320,14 @@
           "label": "Relative strength",
           "points": 11.17,
           "max": 15,
-          "note": "+7.4% vs Nifty, +16.4% vs Financial Services"
+          "note": "+7.4% vs Nifty, +16.3% vs Financial Services"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.94,
+          "points": 4.99,
           "max": 10,
-          "note": "Financial Services -7.1% vs Nifty, 59% above 50-DMA; weak: sector lagging Nifty"
+          "note": "Financial Services -7.0% vs Nifty, 60% above 50-DMA; weak: sector lagging Nifty"
         },
         {
           "key": "setup",

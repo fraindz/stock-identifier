@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T16:38:46.649Z",
+  "generatedAt": "2026-11-30T16:53:25.884Z",
   "asOf": "2026-11-30",
-  "universeSize": 1717,
+  "universeSize": 1731,
   "stocks": [
     {
       "symbol": "PARAGMILK",
@@ -1262,6 +1262,26 @@
       "stop": 54.98,
       "target": 74.09,
       "score": 9.59
+    },
+    {
+      "symbol": "IOC",
+      "name": "Indian Oil Corporation Limited",
+      "sector": "Energy",
+      "marketCapCr": 201807,
+      "suggestionDate": "2026-11-30",
+      "close": 142.91,
+      "change5Pct": -5.04,
+      "change20Pct": 9.59,
+      "rsi": 44.36,
+      "ema20": 142.95,
+      "ema50": 139.38,
+      "volumeRatio": 0.91,
+      "high20": 151.84,
+      "atr": 3.35,
+      "entry": 142.91,
+      "stop": 137.89,
+      "target": 157.98,
+      "score": 9.56
     },
     {
       "symbol": "UCOBANK",
@@ -3207,7 +3227,7 @@
       "symbol": "PENIND",
       "name": "Pennar Industries Limited",
       "sector": "Industrials",
-      "marketCapCr": 2279,
+      "marketCapCr": 2289,
       "suggestionDate": "2026-11-30",
       "close": 168.91,
       "change5Pct": 2.23,
@@ -4347,7 +4367,7 @@
       "symbol": "ARVIND",
       "name": "Arvind Limited",
       "sector": "Consumer Cyclical",
-      "marketCapCr": 13609,
+      "marketCapCr": 14123,
       "suggestionDate": "2026-11-30",
       "close": 519.15,
       "change5Pct": -1.3,
@@ -4482,6 +4502,26 @@
       "stop": 614.47,
       "target": 745.59,
       "score": 0.73
+    },
+    {
+      "symbol": "RECLTD",
+      "name": "REC Limited",
+      "sector": "Financial Services",
+      "marketCapCr": 80313,
+      "suggestionDate": "2026-11-30",
+      "close": 305,
+      "change5Pct": 2.31,
+      "change20Pct": 2.99,
+      "rsi": 56.09,
+      "ema20": 298.05,
+      "ema50": 303.49,
+      "volumeRatio": 3.09,
+      "high20": 316.65,
+      "atr": 7.86,
+      "entry": 305,
+      "stop": 293.2,
+      "target": 340.39,
+      "score": 0.66
     },
     {
       "symbol": "STEELCAS",

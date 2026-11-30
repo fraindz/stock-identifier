@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T16:38:46.651Z",
+  "generatedAt": "2026-11-30T16:53:25.886Z",
   "asOf": "2026-11-30",
-  "universeSize": 1717,
+  "universeSize": 1731,
   "stocks": [
     {
       "symbol": "PASHUPATI",
@@ -702,6 +702,26 @@
       "stop": 579.13,
       "target": 708.41,
       "score": 13.22
+    },
+    {
+      "symbol": "BOSCHLTD",
+      "name": "Bosch Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 156624,
+      "suggestionDate": "2026-11-30",
+      "close": 53100,
+      "change5Pct": 7.58,
+      "change20Pct": 11.64,
+      "rsi": 62.11,
+      "ema20": 49227.81,
+      "ema50": 47849.66,
+      "volumeRatio": 5.23,
+      "high20": 53600,
+      "atr": 1236.79,
+      "entry": 53100,
+      "stop": 51244.82,
+      "target": 58665.54,
+      "score": 12.81
     },
     {
       "symbol": "HAL",
@@ -1524,6 +1544,26 @@
       "score": 5.43
     },
     {
+      "symbol": "RECLTD",
+      "name": "REC Limited",
+      "sector": "Financial Services",
+      "marketCapCr": 80313,
+      "suggestionDate": "2026-11-30",
+      "close": 305,
+      "change5Pct": 2.31,
+      "change20Pct": 2.99,
+      "rsi": 56.09,
+      "ema20": 298.05,
+      "ema50": 303.49,
+      "volumeRatio": 3.09,
+      "high20": 316.65,
+      "atr": 7.86,
+      "entry": 305,
+      "stop": 293.2,
+      "target": 340.39,
+      "score": 5.4
+    },
+    {
       "symbol": "SIS",
       "name": "SIS Limited",
       "sector": "Industrials",
@@ -1662,6 +1702,26 @@
       "stop": 1438.64,
       "target": 2099.28,
       "score": 2.24
+    },
+    {
+      "symbol": "LUMINO",
+      "name": "LUMINO INDUSTRIES LIMITED",
+      "sector": "Industrials",
+      "marketCapCr": 2619,
+      "suggestionDate": "2026-11-30",
+      "close": 86.01,
+      "change5Pct": -6.45,
+      "change20Pct": -4.1,
+      "rsi": 35.4,
+      "ema20": 92.51,
+      "ema50": 97.25,
+      "volumeRatio": 2.08,
+      "high20": 105.76,
+      "atr": 3.91,
+      "entry": 86.01,
+      "stop": 80.15,
+      "target": 103.6,
+      "score": 2.08
     }
   ]
 }
