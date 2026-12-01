@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T16:38:46.813Z",
+  "generatedAt": "2026-12-01T16:54:53.938Z",
   "asOf": "2026-12-01",
-  "universeSize": 1720,
+  "universeSize": 1734,
   "stocks": [
     {
       "symbol": "DENTA",
@@ -704,6 +704,26 @@
       "score": 101.29
     },
     {
+      "symbol": "BOSCHLTD",
+      "name": "Bosch Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 158689,
+      "suggestionDate": "2026-12-01",
+      "close": 53800,
+      "change5Pct": 10.25,
+      "change20Pct": 13.98,
+      "rsi": 72.46,
+      "ema20": 49660.05,
+      "ema50": 48083.01,
+      "volumeRatio": 1.62,
+      "high20": 53985,
+      "atr": 1204.29,
+      "entry": 53800,
+      "stop": 51993.57,
+      "target": 59219.29,
+      "score": 101.28
+    },
+    {
       "symbol": "KAPSTON",
       "name": "Kapston Services Limited",
       "sector": "Industrials",
@@ -927,7 +947,7 @@
       "symbol": "SHARDAMOTR",
       "name": "Sharda Motor Industries Limited",
       "sector": "Consumer Cyclical",
-      "marketCapCr": 6548,
+      "marketCapCr": 6549,
       "suggestionDate": "2026-12-01",
       "close": 1140.7,
       "change5Pct": 16.47,
@@ -1322,26 +1342,6 @@
       "stop": 12037.64,
       "target": 14483.07,
       "score": 100.6
-    },
-    {
-      "symbol": "TIMEX",
-      "name": "Timex Group India Limited",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 7973,
-      "suggestionDate": "2026-12-01",
-      "close": 789.75,
-      "change5Pct": 11.74,
-      "change20Pct": 30.39,
-      "rsi": 63.46,
-      "ema20": 722.31,
-      "ema50": 690.97,
-      "volumeRatio": 1.4,
-      "high20": 796.2,
-      "atr": 27.15,
-      "entry": 789.75,
-      "stop": 749.02,
-      "target": 911.94,
-      "score": 100.59
     },
     {
       "symbol": "VMART",
@@ -2967,7 +2967,7 @@
       "symbol": "VMM",
       "name": "Vishal Mega Mart Limited",
       "sector": "Consumer Cyclical",
-      "marketCapCr": 45513,
+      "marketCapCr": 45508,
       "suggestionDate": "2026-12-01",
       "close": 97.15,
       "change5Pct": 2.8,

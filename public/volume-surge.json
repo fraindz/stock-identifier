@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T16:38:46.814Z",
+  "generatedAt": "2026-12-01T16:54:53.939Z",
   "asOf": "2026-12-01",
-  "universeSize": 1720,
+  "universeSize": 1734,
   "stocks": [
     {
       "symbol": "HEGAM",
@@ -982,6 +982,26 @@
       "stop": 312.49,
       "target": 357.92,
       "score": 5.63
+    },
+    {
+      "symbol": "LUMINO",
+      "name": "LUMINO INDUSTRIES LIMITED",
+      "sector": "Industrials",
+      "marketCapCr": 2790,
+      "suggestionDate": "2026-12-01",
+      "close": 91.6,
+      "change5Pct": 3,
+      "change20Pct": 5.53,
+      "rsi": 45.76,
+      "ema20": 92.42,
+      "ema50": 97.03,
+      "volumeRatio": 2.55,
+      "high20": 105.76,
+      "atr": 4.1,
+      "entry": 91.6,
+      "stop": 85.45,
+      "target": 110.05,
+      "score": 5.55
     },
     {
       "symbol": "EIEL",
