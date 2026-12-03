@@ -45,7 +45,16 @@ jobs:
           git add public/*.json
           if ! git diff --cached --quiet; then
             git commit -m "Update market data and Top 10 portfolio"
-            git push
+            # A re-run checks out the run's original commit, and main may have moved since
+            # (e.g. the 16:50 retry already pushed). Rebase onto the latest main before pushing;
+            # on conflicting JSON, keep the data this run just generated (-X theirs in a rebase).
+            for attempt in 1 2 3; do
+              git pull --rebase -X theirs origin main && git push origin HEAD:main && exit 0
+              git rebase --abort 2>/dev/null || true
+              echo "Push attempt $attempt failed; retrying"
+              sleep 5
+            done
+            exit 1
           fi
 
       - name: Build site

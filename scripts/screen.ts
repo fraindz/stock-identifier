@@ -45,6 +45,10 @@ import {
   type QualityStock,
 } from './quality'
 
+// JSON.stringify replacer: every decimal written to public/*.json is rounded to 2 places.
+const roundDecimals = (_key: string, value: unknown) =>
+  typeof value === 'number' && !Number.isInteger(value) ? round(value) : value
+
 const IST_OFFSET_MS = 5.5 * 60 * 60 * 1000
 const QUOTE_BATCH = 100
 // Yahoo starts answering HTTP 429 when more requests run at once.
@@ -404,7 +408,7 @@ async function main() {
           weeks,
           stocks: matches,
         },
-        null,
+        roundDecimals,
         2,
       ),
     )
@@ -432,7 +436,7 @@ async function main() {
         universeSize: candidates.filter((c) => c.marketCapCr >= 500).length,
         sectors: sectorRows,
       },
-      null,
+      roundDecimals,
       2,
     ),
   )
@@ -461,7 +465,7 @@ async function main() {
         },
         stocks: breakouts,
       },
-      null,
+      roundDecimals,
       2,
     ),
   )
@@ -490,7 +494,7 @@ async function main() {
         weeks: { currentWeek: weeks.currentWeek, lastWeek: weeks.lastWeek },
         stocks: pullbacks,
       },
-      null,
+      roundDecimals,
       2,
     ),
   )
@@ -505,7 +509,7 @@ async function main() {
       asOf: swingStocks.length ? daysAsOf(candidates) : null,
       universeSize: swingStocks.length,
       stocks,
-    }, null, 2))
+    }, roundDecimals, 2))
   }
   const momentum = swingStocks
     .filter((s) => s.close > s.ema20 && s.ema20 > s.ema50 && s.change20Pct >= 5 && s.rsi >= 55 && s.rsi <= 78)
@@ -600,7 +604,7 @@ async function writeHotlist(quality: Awaited<ReturnType<typeof writeQualityScree
         rules: HOTLIST_RULES,
         stocks: carryFirstSeen(hot, previous, tradingDates, quality.asOf),
       },
-      null,
+      roundDecimals,
       2,
     ),
   )
@@ -636,7 +640,7 @@ async function updateTracker(
     tracker.asOf = quality.asOf
   }
   tracker.updatedAt = new Date().toISOString()
-  await writeFile(TRACKER_OUTPUT, JSON.stringify({ ...tracker, summary: summarize(tracker.trades) }, null, 2))
+  await writeFile(TRACKER_OUTPUT, JSON.stringify({ ...tracker, summary: summarize(tracker.trades) }, roundDecimals, 2))
 }
 
 // Rolling Swing and Positional: score every liquid stock on the 100-point quality score,
@@ -704,7 +708,7 @@ async function writeQualityScreens(candidates: Loaded[], niftyDays: Day[], funda
           sectors: sectorRows,
           stocks: carryFirstSeen(kept, previous, tradingDates, asOf),
         },
-        null,
+        roundDecimals,
         2,
       ),
     )
@@ -761,14 +765,14 @@ async function updateTopTen(
           rules: RULES,
           candidates: bench.slice(0, RULES.benchSize),
         },
-        null,
+        roundDecimals,
         2,
       ),
     )
     console.log(`Top 10 review (week of ${reviewWeek}): ${analysed.length} pass the trend filter, ${bench.length} eligible`)
   }
   portfolio.updatedAt = new Date().toISOString()
-  await writeFile(PORTFOLIO_OUTPUT, JSON.stringify(portfolio, null, 2))
+  await writeFile(PORTFOLIO_OUTPUT, JSON.stringify(portfolio, roundDecimals, 2))
   const open = portfolio.slots.filter((s) => s.status !== 'closed')
   console.log(`Top 10 portfolio: ${open.filter((s) => s.status === 'active').length} active, ${open.filter((s) => s.status === 'watch').length} watch`)
 }
