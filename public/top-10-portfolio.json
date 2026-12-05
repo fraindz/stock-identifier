@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-04T16:55:23.714Z",
+  "updatedAt": "2026-12-05T08:50:09.357Z",
   "asOf": "2026-12-04",
-  "lastReviewWeek": "2026-11-23",
+  "lastReviewWeek": "2026-11-30",
   "rules": {
     "minMarketCapCr": 1000,
     "minTradedValueCr": 10,
@@ -52,7 +52,7 @@
       "addedWeek": "2026-11-09",
       "reviewsWaiting": 0,
       "rankAtAdd": 3,
-      "lastRank": 5,
+      "lastRank": 13,
       "status": "active",
       "trigger": 676.97,
       "initialStop": 597.2,
@@ -90,7 +90,7 @@
       "addedWeek": "2026-11-09",
       "reviewsWaiting": 0,
       "rankAtAdd": 7,
-      "lastRank": 5,
+      "lastRank": 10,
       "status": "active",
       "trigger": 1997.84,
       "initialStop": 1795.8,
@@ -128,7 +128,7 @@
       "addedWeek": "2026-11-09",
       "reviewsWaiting": 0,
       "rankAtAdd": 13,
-      "lastRank": 7,
+      "lastRank": 21,
       "status": "active",
       "trigger": 11233.89,
       "initialStop": 9980,
@@ -206,7 +206,7 @@
       "addedWeek": "2026-11-09",
       "reviewsWaiting": 0,
       "rankAtAdd": 15,
-      "lastRank": 11,
+      "lastRank": 28,
       "status": "active",
       "trigger": 11482.12,
       "initialStop": 10183.32,
@@ -249,7 +249,7 @@
       "addedWeek": "2026-11-16",
       "reviewsWaiting": 1,
       "rankAtAdd": 3,
-      "lastRank": 3,
+      "lastRank": 9,
       "status": "active",
       "trigger": 708.73,
       "initialStop": 646.8,
@@ -285,10 +285,10 @@
       "setup": "pullback",
       "setupNote": "33.34% pullback of a 58% rally, turned up last week",
       "addedWeek": "2026-11-16",
-      "reviewsWaiting": 1,
+      "reviewsWaiting": 2,
       "rankAtAdd": 4,
       "lastRank": 6,
-      "status": "watch",
+      "status": "closed",
       "trigger": 242.71,
       "initialStop": 221.51,
       "stop": 221.51,
@@ -302,8 +302,15 @@
           "date": "2026-11-20",
           "type": "added",
           "note": "Added to watch at #4, confidence 61.48, quality 65.58: buy above 242.71, stop 221.51 (8.73% risk), target 254.92"
+        },
+        {
+          "date": "2026-12-04",
+          "type": "dropped",
+          "note": "Removed from watch: did not trigger in 2 weeks"
         }
-      ]
+      ],
+      "exitReason": "dropped",
+      "closedDate": "2026-12-04"
     },
     {
       "id": "2026-11-16_PERSISTENT",
@@ -315,7 +322,7 @@
       "addedWeek": "2026-11-16",
       "reviewsWaiting": 0,
       "rankAtAdd": 9,
-      "lastRank": 15,
+      "lastRank": 23,
       "status": "active",
       "trigger": 6246.07,
       "initialStop": 5768,
@@ -353,7 +360,7 @@
       "addedWeek": "2026-11-23",
       "reviewsWaiting": 0,
       "rankAtAdd": 2,
-      "lastRank": 2,
+      "lastRank": 3,
       "status": "active",
       "trigger": 393.86,
       "initialStop": 351.85,
@@ -396,7 +403,7 @@
       "addedWeek": "2026-11-23",
       "reviewsWaiting": 0,
       "rankAtAdd": 4,
-      "lastRank": 4,
+      "lastRank": 8,
       "status": "active",
       "trigger": 25728,
       "initialStop": 23095,
@@ -434,7 +441,7 @@
       "addedWeek": "2026-11-23",
       "reviewsWaiting": 0,
       "rankAtAdd": 8,
-      "lastRank": 8,
+      "lastRank": 22,
       "status": "active",
       "trigger": 2457.23,
       "initialStop": 2233.39,
@@ -461,6 +468,34 @@
       "r": 223.84,
       "partialBooked": false,
       "maxHigh": 2478.4
+    },
+    {
+      "id": "2026-11-30_AUROPHARMA",
+      "symbol": "AUROPHARMA",
+      "name": "Aurobindo Pharma Limited",
+      "sector": "Healthcare",
+      "setup": "breakout",
+      "setupNote": "Closed 2.24% above the 1859.9 range high on 1.66× volume",
+      "addedWeek": "2026-11-30",
+      "reviewsWaiting": 0,
+      "rankAtAdd": 14,
+      "lastRank": 14,
+      "status": "watch",
+      "trigger": 1912.11,
+      "initialStop": 1792,
+      "stop": 1792,
+      "riskPct": 6.28,
+      "target": 2272.45,
+      "confidence": 69.88,
+      "lastDate": "2026-12-04",
+      "lastClose": 1901.6,
+      "events": [
+        {
+          "date": "2026-12-04",
+          "type": "added",
+          "note": "Added to watch at #14, confidence 69.88, quality 71.43: buy above 1912.11, stop 1792 (6.28% risk), target 2272.45"
+        }
+      ]
     }
   ]
 }
