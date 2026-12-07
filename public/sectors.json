@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:39:07.986Z",
+  "generatedAt": "2026-12-07T16:54:25.476Z",
   "weeks": {
     "currentWeek": {
       "start": "2026-12-07",
@@ -10,13 +10,13 @@
       "end": "2026-12-04"
     }
   },
-  "universeSize": 1774,
+  "universeSize": 1760,
   "sectors": [
     {
       "name": "Healthcare",
       "universeCount": 153,
-      "oneWeekBreadthPct": 52.94,
-      "lastWeekBreadthPct": 65.36,
+      "oneWeekBreadthPct": 53.59,
+      "lastWeekBreadthPct": 64.71,
       "stocks": [
         {
           "symbol": "DIVISLAB",
@@ -302,9 +302,9 @@
     },
     {
       "name": "Real Estate",
-      "universeCount": 57,
-      "oneWeekBreadthPct": 64.91,
-      "lastWeekBreadthPct": 49.12,
+      "universeCount": 56,
+      "oneWeekBreadthPct": 64.29,
+      "lastWeekBreadthPct": 50,
       "stocks": [
         {
           "symbol": "PRESTIGE",
@@ -568,9 +568,9 @@
     },
     {
       "name": "Industrials",
-      "universeCount": 384,
-      "oneWeekBreadthPct": 46.61,
-      "lastWeekBreadthPct": 56.51,
+      "universeCount": 390,
+      "oneWeekBreadthPct": 47.18,
+      "lastWeekBreadthPct": 56.92,
       "stocks": [
         {
           "symbol": "HAL",
@@ -651,6 +651,11 @@
           "symbol": "BDL",
           "name": "Bharat Dynamics Limited",
           "marketCapCr": 41422
+        },
+        {
+          "symbol": "ZETWERK",
+          "name": "Zetwerk Manufacturing Businesses Limited",
+          "marketCapCr": 32991
         },
         {
           "symbol": "THERMAX",
@@ -863,6 +868,11 @@
           "marketCapCr": 6279
         },
         {
+          "symbol": "TRIVENIPT",
+          "name": "Triveni Power Transmission Limited",
+          "marketCapCr": 5530
+        },
+        {
           "symbol": "SIS",
           "name": "SIS Limited",
           "marketCapCr": 5095
@@ -940,7 +950,7 @@
         {
           "symbol": "PENIND",
           "name": "Pennar Industries Limited",
-          "marketCapCr": 2364
+          "marketCapCr": 2355
         },
         {
           "symbol": "KRISHNADEF",
@@ -1101,9 +1111,9 @@
     },
     {
       "name": "Technology",
-      "universeCount": 139,
-      "oneWeekBreadthPct": 49.64,
-      "lastWeekBreadthPct": 52.52,
+      "universeCount": 138,
+      "oneWeekBreadthPct": 49.28,
+      "lastWeekBreadthPct": 52.9,
       "stocks": [
         {
           "symbol": "INFY",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:39:24.152Z",
+  "generatedAt": "2026-12-07T16:54:42.728Z",
   "asOf": "2026-12-07",
   "regime": {
     "regime": "caution",
@@ -8,7 +8,7 @@
     "niftyVs50Pct": 8.16,
     "niftyVs200Pct": 7.99,
     "sma50Rising": true,
-    "breadthPct": 47.88,
+    "breadthPct": 47.75,
     "note": "Mixed market: 5 points deducted from every score"
   },
   "rules": {
@@ -19,101 +19,15 @@
   "stocks": [
     {
       "rank": 1,
-      "symbol": "BOSCHLTD",
-      "name": "Bosch Limited",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 166063,
-      "grade": "B",
-      "close": 56300,
-      "avgScore": 72.68,
-      "swing": {
-        "score": 74.96,
-        "grade": "B",
-        "setup": "breakout",
-        "setupNote": "Closed 3.5% above the 20-day high on 2.4× volume",
-        "trigger": 56853.48,
-        "stop": 54965.09,
-        "riskPct": 3.32
-      },
-      "positional": {
-        "score": 70.39,
-        "grade": "B",
-        "setup": "breakout",
-        "setupNote": "Closed 2.9% above the 52475 range high on 2.79× volume",
-        "trigger": 54661.95,
-        "stop": 49650,
-        "riskPct": 9.17
-      },
-      "trigger": 56853.48,
-      "stop": 54965.09,
-      "riskPct": 3.32,
-      "target": 62518.66,
-      "rr": 3,
-      "swingComponents": [
-        {
-          "key": "trend",
-          "label": "Trend strength",
-          "points": 19.98,
-          "max": 20,
-          "note": "85% of 26 weeks above 10w; all checks pass"
-        },
-        {
-          "key": "rs",
-          "label": "Relative strength",
-          "points": 9.11,
-          "max": 15,
-          "note": "+4.9% vs Nifty, +11.9% vs Consumer Cyclical"
-        },
-        {
-          "key": "sector",
-          "label": "Sector strength",
-          "points": 4.22,
-          "max": 10,
-          "note": "Consumer Cyclical -4.5% vs Nifty, 52% above 50-DMA; weak: sector lagging Nifty"
-        },
-        {
-          "key": "setup",
-          "label": "Setup quality",
-          "points": 21.91,
-          "max": 25,
-          "note": "breakout: Closed 3.5% above the 20-day high on 2.4× volume"
-        },
-        {
-          "key": "volume",
-          "label": "Volume confirmation",
-          "points": 11.03,
-          "max": 15,
-          "note": "up-day volume 2.5×, up/down 3.17, delivery 39% vs 44% avg; weak: delivery 39%"
-        },
-        {
-          "key": "fundamentals",
-          "label": "Fundamental health",
-          "points": 4.58,
-          "max": 5,
-          "note": "sales growth +60%, earnings growth +52%, ROE 23%, op. margin 12%, D/E 0.03"
-        },
-        {
-          "key": "riskReward",
-          "label": "Risk/reward",
-          "points": 9.13,
-          "max": 10,
-          "note": "3.3% risk, 3.0R to blue-sky 3R target; all checks pass"
-        }
-      ],
-      "firstSeen": "2026-12-07",
-      "daysListed": 1
-    },
-    {
-      "rank": 2,
       "symbol": "MACPOWER",
       "name": "Macpower CNC Machines Limited",
       "sector": "Industrials",
       "marketCapCr": 2627,
       "grade": "B",
       "close": 2626.2,
-      "avgScore": 71.76,
+      "avgScore": 71.8,
       "swing": {
-        "score": 73.37,
+        "score": 73.41,
         "grade": "B",
         "setup": "breakout",
         "setupNote": "Closed 1.7% above the 20-day high on 1.3× volume",
@@ -122,7 +36,7 @@
         "riskPct": 7.74
       },
       "positional": {
-        "score": 70.14,
+        "score": 70.18,
         "grade": "B",
         "setup": "breakout",
         "setupNote": "Closed 2.1% above the 2450 range high on 1.94× volume",
@@ -148,14 +62,14 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+22.4% vs Nifty, +31.0% vs Industrials"
+          "note": "+22.4% vs Nifty, +30.9% vs Industrials"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 3.22,
+          "points": 3.26,
           "max": 10,
-          "note": "Industrials -4.8% vs Nifty, 42% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
+          "note": "Industrials -4.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
         {
           "key": "setup",
@@ -190,16 +104,16 @@
       "daysListed": 1
     },
     {
-      "rank": 3,
+      "rank": 2,
       "symbol": "SAILIFE",
       "name": "Sai Life Sciences Limited",
       "sector": "Healthcare",
       "marketCapCr": 42118,
       "grade": "B",
       "close": 1982.3,
-      "avgScore": 71.23,
+      "avgScore": 71.18,
       "swing": {
-        "score": 72.71,
+        "score": 72.62,
         "grade": "B",
         "setup": "breakout",
         "setupNote": "Closed 1.4% above the 20-day high on 0.9× volume",
@@ -208,7 +122,7 @@
         "riskPct": 4.3
       },
       "positional": {
-        "score": 69.75,
+        "score": 69.73,
         "grade": "C",
         "setup": "pullback",
         "setupNote": "36.49% pullback of a 43.67% rally, turned up last week",
@@ -234,14 +148,14 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+17.6% vs Nifty, +21.0% vs Healthcare"
+          "note": "+17.6% vs Nifty, +21.2% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 6.29,
+          "points": 6.2,
           "max": 10,
-          "note": "Healthcare -0.5% vs Nifty, 64% above 50-DMA; weak: sector lagging Nifty"
+          "note": "Healthcare -0.6% vs Nifty, 64% above 50-DMA; weak: sector lagging Nifty"
         },
         {
           "key": "setup",
@@ -276,7 +190,7 @@
       "daysListed": 1
     },
     {
-      "rank": 4,
+      "rank": 3,
       "symbol": "AEROPLANE",
       "name": "Amir Chand Jagdish Kumar (Exports) Limited",
       "sector": "Consumer Defensive",
@@ -362,7 +276,7 @@
       "daysListed": 2
     },
     {
-      "rank": 5,
+      "rank": 4,
       "symbol": "FINEORG",
       "name": "Fine Organic Industries Limited",
       "sector": "Basic Materials",
@@ -448,16 +362,16 @@
       "daysListed": 2
     },
     {
-      "rank": 6,
+      "rank": 5,
       "symbol": "AUROPHARMA",
       "name": "Aurobindo Pharma Limited",
       "sector": "Healthcare",
       "marketCapCr": 110185,
       "grade": "B",
       "close": 1915,
-      "avgScore": 69.08,
+      "avgScore": 69.13,
       "swing": {
-        "score": 67.78,
+        "score": 67.81,
         "grade": "C",
         "setup": "breakout",
         "setupNote": "Closed 0.7% above the 20-day high on 0.5× volume",
@@ -466,7 +380,7 @@
         "riskPct": 3.12
       },
       "positional": {
-        "score": 70.37,
+        "score": 70.44,
         "grade": "B",
         "setup": "breakout",
         "setupNote": "Closed 2.24% above the 1859.9 range high on 1.66× volume",
@@ -490,16 +404,16 @@
         {
           "key": "rs",
           "label": "Relative strength",
-          "points": 7.97,
+          "points": 8.09,
           "max": 15,
-          "note": "+4.0% vs Nifty, +7.4% vs Healthcare"
+          "note": "+4.0% vs Nifty, +7.6% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 6.29,
+          "points": 6.2,
           "max": 10,
-          "note": "Healthcare -0.5% vs Nifty, 64% above 50-DMA; weak: sector lagging Nifty"
+          "note": "Healthcare -0.6% vs Nifty, 64% above 50-DMA; weak: sector lagging Nifty"
         },
         {
           "key": "setup",
@@ -534,7 +448,7 @@
       "daysListed": 2
     },
     {
-      "rank": 7,
+      "rank": 6,
       "symbol": "TFCILTD",
       "name": "Tourism Finance Corporation of India Limited",
       "sector": "Financial Services",
@@ -578,14 +492,14 @@
           "label": "Relative strength",
           "points": 12.99,
           "max": 15,
-          "note": "+9.6% vs Nifty, +18.4% vs Financial Services"
+          "note": "+9.6% vs Nifty, +18.5% vs Financial Services"
         },
         {
           "key": "sector",
           "label": "Sector strength",
           "points": 4,
           "max": 10,
-          "note": "Financial Services -4.6% vs Nifty, 50% above 50-DMA; weak: sector lagging Nifty"
+          "note": "Financial Services -4.7% vs Nifty, 50% above 50-DMA; weak: sector lagging Nifty"
         },
         {
           "key": "setup",
@@ -620,16 +534,16 @@
       "daysListed": 3
     },
     {
-      "rank": 8,
+      "rank": 7,
       "symbol": "APLLTD",
       "name": "Alembic Pharmaceuticals Limited",
       "sector": "Healthcare",
       "marketCapCr": 20639,
       "grade": "B",
       "close": 1050,
-      "avgScore": 66.59,
+      "avgScore": 66.53,
       "swing": {
-        "score": 71.78,
+        "score": 71.69,
         "grade": "B",
         "setup": "consolidation",
         "setupNote": "10-day range 6.2% wide, 2.4% below the 20-day high",
@@ -638,7 +552,7 @@
         "riskPct": 3.81
       },
       "positional": {
-        "score": 61.39,
+        "score": 61.37,
         "grade": "C",
         "setup": null,
         "setupNote": "",
@@ -664,14 +578,14 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+17.1% vs Nifty, +20.5% vs Healthcare"
+          "note": "+17.1% vs Nifty, +20.7% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 6.29,
+          "points": 6.2,
           "max": 10,
-          "note": "Healthcare -0.5% vs Nifty, 64% above 50-DMA; weak: sector lagging Nifty"
+          "note": "Healthcare -0.6% vs Nifty, 64% above 50-DMA; weak: sector lagging Nifty"
         },
         {
           "key": "setup",
