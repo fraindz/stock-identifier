@@ -77,3 +77,64 @@ export function buildThread(stocks: Hot[], asOf: string, regime: { regime: strin
   ].join('\n')
   return [header, ...stocks.map((s, i) => stockPost(s, i, stocks.length))]
 }
+
+// The same hotlist as a daily email. The unsubscribe URL is per subscriber.
+export function buildEmail(stocks: Hot[], asOf: string, regime: { regime: string }, unsubscribeUrl: string) {
+  const when = dayLabel(nextMorning(asOf))
+  const subject = `Hotlist for ${when}: ${stocks.length} NSE ${stocks.length === 1 ? 'stock' : 'stocks'}`
+  const market = `Market: ${regime.regime}${regime.regime === 'risk-on' ? '' : ' (size down)'}.`
+  const setupOf = (s: Hot) => (s.swing.setup ? `${s.swing.setup}${s.swing.setupNote ? `. ${s.swing.setupNote}` : ''}` : '')
+
+  const text = [
+    `${subject}, strong on both the daily and weekly charts.`,
+    market,
+    '',
+    ...stocks.map((s, i) =>
+      [
+        `${i + 1}. ${s.symbol} · ${s.sector} · Grade ${s.grade}`,
+        `   Buy above ${price(s.trigger)} · Stop ${price(s.stop)} (${s.riskPct.toFixed(1)}% risk) · Target ${price(s.target)} · ${s.rr.toFixed(1)}R`,
+        setupOf(s) && `   Setup: ${setupOf(s)}`,
+      ]
+        .filter(Boolean)
+        .join('\n'),
+    ),
+    '',
+    `Full screen: ${SITE_URL}`,
+    'Not investment advice. Do your own research.',
+    `Unsubscribe: ${unsubscribeUrl}`,
+  ].join('\n')
+
+  const cell = 'padding:8px 10px;border-bottom:1px solid #e5e7eb;text-align:left;vertical-align:top'
+  const num = `${cell};text-align:right;white-space:nowrap`
+  const rows = stocks
+    .map(
+      (s) => `<tr>
+  <td style="${cell}"><a href="https://www.nseindia.com/get-quotes/equity?symbol=${encodeURIComponent(s.symbol)}" style="color:#2563eb;font-weight:600;text-decoration:none">${escapeHtml(s.symbol)}</a><br><span style="color:#6b7280;font-size:12px">${escapeHtml(s.sector)} · Grade ${s.grade}</span></td>
+  <td style="${num};color:#16a34a">${price(s.trigger)}</td>
+  <td style="${num};color:#dc2626">${price(s.stop)}<br><span style="color:#6b7280;font-size:12px">${s.riskPct.toFixed(1)}% risk</span></td>
+  <td style="${num}">${price(s.target)}<br><span style="color:#6b7280;font-size:12px">${s.rr.toFixed(1)}R</span></td>
+  <td style="${cell};color:#374151;font-size:12px">${escapeHtml(setupOf(s))}</td>
+</tr>`,
+    )
+    .join('\n')
+  const head = (label: string, right = false) => `<th style="${right ? num : cell};color:#6b7280;font-size:12px;font-weight:600">${label}</th>`
+  const html = `<!DOCTYPE html>
+<html><body style="margin:0;padding:24px;background:#f9fafb;font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;color:#111827">
+<div style="max-width:760px;margin:0 auto;background:#ffffff;border:1px solid #e5e7eb;border-radius:8px;padding:24px">
+<h1 style="margin:0 0 6px;font-size:20px">${escapeHtml(subject)}</h1>
+<p style="margin:0 0 16px;color:#4b5563;font-size:14px">Strong on both the daily and weekly charts. ${escapeHtml(market)}</p>
+<table cellspacing="0" cellpadding="0" style="width:100%;border-collapse:collapse;font-size:14px">
+<thead><tr>${head('Stock')}${head('Buy above', true)}${head('Stop', true)}${head('Target', true)}${head('Setup')}</tr></thead>
+<tbody>
+${rows}
+</tbody>
+</table>
+<p style="margin:20px 0 0;font-size:14px"><a href="${SITE_URL}" style="color:#2563eb">Open the full screen</a></p>
+<p style="margin:16px 0 0;color:#6b7280;font-size:12px">Not investment advice. Do your own research.<br>
+You signed up for the daily hotlist email. <a href="${escapeHtml(unsubscribeUrl)}" style="color:#6b7280">Unsubscribe</a></p>
+</div>
+</body></html>`
+  return { subject, text, html }
+}
+
+const escapeHtml = (s: string) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`)

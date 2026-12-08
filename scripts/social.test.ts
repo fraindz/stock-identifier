@@ -1,7 +1,7 @@
 // Run: npm run test:social
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { buildThread, candidates, nextMorning, X_LIMIT, xLength } from './social'
+import { buildEmail, buildThread, candidates, nextMorning, X_LIMIT, xLength } from './social'
 
 const hot = (symbol: string, setupNote = 'Closed 1.7% above the 20-day high on 1.3× volume') => ({
   symbol,
@@ -43,4 +43,15 @@ test('one header plus one post per stock, all within the limit', () => {
   assert.match(thread[2], /^2\/2 \$B/)
   assert.match(thread[2], /…/)
   for (const t of thread) assert.ok(xLength(t) <= X_LIMIT, `${xLength(t)}: ${t}`)
+})
+
+test('email lists every stock, escapes HTML and carries the unsubscribe link', () => {
+  const url = 'https://stock-identifier.web.app/?unsubscribe=abc'
+  const email = buildEmail([hot('A'), hot('B', '<b>note</b>')], '2026-12-04', { regime: 'risk-on' }, url)
+  assert.equal(email.subject, 'Hotlist for Mon, 7 Dec: 2 NSE stocks')
+  assert.match(email.html, /symbol=A"/)
+  assert.match(email.html, /symbol=B"/)
+  assert.match(email.html, /&#60;b&#62;note/)
+  assert.doesNotMatch(email.html, /<b>note/)
+  assert.ok(email.html.includes(url) && email.text.includes(url))
 })

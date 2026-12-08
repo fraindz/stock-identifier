@@ -10,7 +10,7 @@ const firebaseApp = initializeApp({
   messagingSenderId: '87955743631',
   appId: '1:87955743631:web:b31db0e13c6b38212361fa',
 })
-const db = getFirestore(firebaseApp)
+export const db = getFirestore(firebaseApp)
 const HISTORY_COLLECTION = 'weeklyHistory'
 const MAX_WEEKS = 26
 

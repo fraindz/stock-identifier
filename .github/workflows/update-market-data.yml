@@ -6,7 +6,8 @@ on:
   #   16:35 and 16:50 IST, Monday-Friday: daily update, done by 17:00 (the second is a retry).
   #   08:45 IST Saturday: weekly Top 10 review on Friday's completed candle.
   # The last step schedules the hotlist on X for 08:00 IST the next trading morning, through
-  # Buffer's own scheduler, so it doesn't depend on when this workflow runs.
+  # Buffer's own scheduler, so it doesn't depend on when this workflow runs. The hotlist email
+  # goes out at the same time, scheduled through Resend.
   workflow_dispatch:
 
 permissions:
@@ -65,6 +66,7 @@ jobs:
           VITE_GA_MEASUREMENT_ID: ${{ secrets.VITE_GA_MEASUREMENT_ID }}
 
       - name: Deploy to Firebase Hosting
+        id: deploy
         uses: FirebaseExtended/action-hosting-deploy@v0
         with:
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
@@ -78,3 +80,15 @@ jobs:
         run: npx tsx scripts/post-hotlist.ts
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+
+      # Emails the hotlist to the site's subscribers, scheduled through Resend for the same
+      # 08:00 IST. Runs even if the X step failed; skips subscribers already scheduled for that
+      # morning, so the 16:50 retry and Saturday's weekly run don't email twice.
+      - name: Schedule hotlist email
+        if: ${{ !cancelled() && steps.deploy.outcome == 'success' }}
+        run: npx tsx scripts/email-hotlist.ts
+        env:
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          EMAIL_FROM: ${{ secrets.EMAIL_FROM }}
+          EMAIL_REPLY_TO: ${{ secrets.EMAIL_REPLY_TO }}
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
