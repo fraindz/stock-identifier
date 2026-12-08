@@ -433,6 +433,32 @@ th .max {
   text-decoration: underline;
 }
 
+/* Active trades: only the first row of chips shows until the accordion is opened. */
+.active-trades {
+  position: relative; /* chips measure their offsetTop from the list */
+  margin-bottom: 8px;
+}
+
+.active-trades.collapsed {
+  overflow: hidden;
+}
+
+.accordion-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.accordion-toggle .chevron {
+  display: inline-block;
+  transition: transform 0.15s ease;
+}
+
+.accordion-toggle[aria-expanded='true'] .chevron {
+  transform: rotate(90deg);
+}
+
 .muted {
   color: var(--muted);
 }

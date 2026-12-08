@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import { useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { formatDay, inr, signed, toneOf } from './format'
 import { RegimeBanner } from './TradeParts'
 import { openR, readStored, rText, store } from './tracking'
@@ -67,17 +67,7 @@ export default function HotlistPage({ data, tracker, portfolio }: { data: Hotlis
       {activeTrades.length > 0 && (
         <>
           <h2>Active Trades</h2>
-          <p className="meta">
-            Bought, shown with the levels they were entered at. Keep managing these with their stops; leaving the list is not an
-            exit signal, and staying on it is not a new entry.
-          </p>
-          <ul className="criteria">
-            {activeTrades.map((t) => (
-              <li key={t.id}>
-                <StockLink symbol={t.symbol} /> <OrderStatus trade={t} />
-              </li>
-            ))}
-          </ul>
+          <ActiveTradeList trades={activeTrades} />
         </>
       )}
 
@@ -192,6 +182,63 @@ export default function HotlistPage({ data, tracker, portfolio }: { data: Hotlis
         automatically: a pending call is cancelled when the stock drops off the hotlist and expires after 5 trading days.
         Qty = risk per trade ÷ (buy above − stop). Every hotlist signal is recorded in the Grade tracker.
       </p>
+    </>
+  )
+}
+
+// Shows the first row of active trades; the rest open and close like an accordion.
+function ActiveTradeList({ trades }: { trades: TrackedTrade[] }) {
+  const listRef = useRef<HTMLUListElement>(null)
+  const [expanded, setExpanded] = useState(false)
+  const [hidden, setHidden] = useState(0)
+  const [rowHeight, setRowHeight] = useState<number>()
+
+  // Count the chips that wrap below the first row; re-count when the width changes.
+  useLayoutEffect(() => {
+    const list = listRef.current
+    if (!list) return
+    const measure = () => {
+      const items = [...list.children] as HTMLElement[]
+      const firstTop = items[0]?.offsetTop ?? 0
+      const firstRow = items.filter((li) => li.offsetTop === firstTop)
+      setHidden(items.length - firstRow.length)
+      setRowHeight(Math.max(...firstRow.map((li) => li.offsetTop + li.offsetHeight)))
+    }
+    measure()
+    const observer = new ResizeObserver(measure)
+    observer.observe(list)
+    return () => observer.disconnect()
+  }, [trades])
+
+  const collapsed = hidden > 0 && !expanded
+  return (
+    <>
+      <ul
+        ref={listRef}
+        id="active-trades"
+        className={`criteria active-trades${collapsed ? ' collapsed' : ''}`}
+        style={collapsed ? { maxHeight: rowHeight } : undefined}
+      >
+        {trades.map((t) => (
+          <li key={t.id}>
+            <StockLink symbol={t.symbol} /> <OrderStatus trade={t} />
+          </li>
+        ))}
+      </ul>
+      {hidden > 0 && (
+        <button
+          type="button"
+          className="link-button accordion-toggle"
+          aria-expanded={expanded}
+          aria-controls="active-trades"
+          onClick={() => setExpanded(!expanded)}
+        >
+          <span className="chevron" aria-hidden="true">
+            ▸
+          </span>
+          {expanded ? 'Show fewer' : `Show ${hidden} more active trade${hidden === 1 ? '' : 's'}`}
+        </button>
+      )}
     </>
   )
 }
