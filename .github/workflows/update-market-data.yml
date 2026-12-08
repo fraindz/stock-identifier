@@ -5,6 +5,8 @@ on:
   # scheduled jobs 7-10 hours late, and runs after midnight IST got day-old bars from Yahoo.
   #   16:35 and 16:50 IST, Monday-Friday: daily update, done by 17:00 (the second is a retry).
   #   08:45 IST Saturday: weekly Top 10 review on Friday's completed candle.
+  # The last step schedules the hotlist on X for 08:00 IST the next trading morning, through
+  # Buffer's own scheduler, so it doesn't depend on when this workflow runs.
   workflow_dispatch:
 
 permissions:
@@ -68,3 +70,11 @@ jobs:
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
           projectId: stock-identifier
           channelId: live
+
+      # Schedules the hotlist on X (@candleandcarry) through Buffer for 08:00 IST the next
+      # trading morning. Skips when that morning's post is already in Buffer, so the 16:50
+      # retry and Saturday's weekly run don't post twice.
+      - name: Schedule hotlist post on X
+        run: npx tsx scripts/post-hotlist.ts
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
