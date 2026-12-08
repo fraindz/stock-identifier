@@ -19,7 +19,7 @@ function OrderStatus({ trade }: { trade: TrackedTrade | undefined }) {
     <>
       <span className={toneOf(r)}>Bought {rText(r)}</span>
       <div className="name">
-        at {inr.format(trade.entry!)} · stop {inr.format(trade.stop)}
+        at {inr.format(trade.entry!)} · stop {inr.format(trade.stop)} · target {inr.format(trade.target)}
       </div>
     </>
   )
@@ -46,8 +46,11 @@ export default function HotlistPage({ data, tracker, portfolio }: { data: Hotlis
     [tracker],
   )
   const top10 = useMemo(() => new Map((portfolio?.slots ?? []).filter((s) => s.status !== 'closed').map((s) => [s.symbol, s.status])), [portfolio])
-  // Bought trades whose stock has since left the list still need managing.
-  const heldOffList = [...openTrades.values()].filter((t) => t.status === 'active' && !data.stocks.some((s) => s.symbol === t.symbol))
+  // Bought trades keep the levels they were entered at. A stock that is still on the list is not a new
+  // entry: it shows only under Active Trades, not in the table with today's re-computed levels.
+  const activeTrades = [...openTrades.values()].filter((t) => t.status === 'active')
+  const activeSymbols = new Set(activeTrades.map((t) => t.symbol))
+  const stocks = data.stocks.filter((s) => !activeSymbols.has(s.symbol))
   const { rules } = data
 
   return (
@@ -55,18 +58,21 @@ export default function HotlistPage({ data, tracker, portfolio }: { data: Hotlis
       <header>
         <h1>Hotlist</h1>
         <p className="meta">
-          <strong>{data.stocks.length}</strong> stocks strong on both Rolling swing and Positional · data as of {formatDay(data.asOf)}
+          <strong>{stocks.length}</strong> stocks strong on both Rolling swing and Positional · data as of {formatDay(data.asOf)}
         </p>
       </header>
 
       <RegimeBanner regime={data.regime} />
 
-      {heldOffList.length > 0 && (
+      {activeTrades.length > 0 && (
         <>
           <h2>Active Trades</h2>
-          <p className="meta">Bought, but no longer on the list. Keep managing these with their stops; leaving the list is not an exit signal.</p>
+          <p className="meta">
+            Bought, shown with the levels they were entered at. Keep managing these with their stops; leaving the list is not an
+            exit signal, and staying on it is not a new entry.
+          </p>
           <ul className="criteria">
-            {heldOffList.map((t) => (
+            {activeTrades.map((t) => (
               <li key={t.id}>
                 <StockLink symbol={t.symbol} /> <OrderStatus trade={t} />
               </li>
@@ -132,7 +138,7 @@ export default function HotlistPage({ data, tracker, portfolio }: { data: Hotlis
             </tr>
           </thead>
           <tbody>
-            {data.stocks.map((s) => (
+            {stocks.map((s) => (
               <tr key={s.symbol}>
                 <td className="num">{s.rank}</td>
                 <td className="sticky-col">
@@ -167,7 +173,7 @@ export default function HotlistPage({ data, tracker, portfolio }: { data: Hotlis
                 <td>{s.sector}</td>
               </tr>
             ))}
-            {data.stocks.length === 0 && (
+            {stocks.length === 0 && (
               <tr>
                 <td colSpan={14} className="empty">
                   Nothing qualifies today. That's normal in a weak market: wait rather than lower the bar.
