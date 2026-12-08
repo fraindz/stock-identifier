@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T16:54:57.896Z",
-  "asOf": "2026-12-07",
+  "updatedAt": "2026-12-08T16:38:43.023Z",
+  "asOf": "2026-12-08",
   "lastReviewWeek": "2026-11-30",
   "rules": {
     "minMarketCapCr": 1000,
@@ -59,8 +59,8 @@
       "stop": 597.2,
       "riskPct": 11.78,
       "confidence": 62.6,
-      "lastDate": "2026-12-07",
-      "lastClose": 644.55,
+      "lastDate": "2026-12-08",
+      "lastClose": 649.85,
       "events": [
         {
           "date": "2026-11-13",
@@ -97,8 +97,8 @@
       "stop": 1795.8,
       "riskPct": 10.11,
       "confidence": 55.08,
-      "lastDate": "2026-12-07",
-      "lastClose": 2127.6,
+      "lastDate": "2026-12-08",
+      "lastClose": 2095.7,
       "events": [
         {
           "date": "2026-11-13",
@@ -135,8 +135,8 @@
       "stop": 11233.89,
       "riskPct": 11.16,
       "confidence": 45.99,
-      "lastDate": "2026-12-07",
-      "lastClose": 12397,
+      "lastDate": "2026-12-08",
+      "lastClose": 12559,
       "events": [
         {
           "date": "2026-11-13",
@@ -159,7 +159,7 @@
       "entryDate": "2026-11-17",
       "r": 1253.89,
       "partialBooked": false,
-      "maxHigh": 12559
+      "maxHigh": 12625
     },
     {
       "id": "2026-11-09_PETRONET",
@@ -207,14 +207,14 @@
       "reviewsWaiting": 0,
       "rankAtAdd": 15,
       "lastRank": 28,
-      "status": "active",
+      "status": "closed",
       "trigger": 11482.12,
       "initialStop": 10183.32,
       "stop": 11482.12,
       "riskPct": 11.31,
       "confidence": 34.19,
-      "lastDate": "2026-12-07",
-      "lastClose": 11603,
+      "lastDate": "2026-12-08",
+      "lastClose": 11507,
       "events": [
         {
           "date": "2026-11-13",
@@ -230,6 +230,11 @@
           "date": "2026-11-30",
           "type": "breakeven",
           "note": "+1R reached: stop moved to entry 11482.12"
+        },
+        {
+          "date": "2026-12-08",
+          "type": "closed",
+          "note": "Trailing stop hit: exit 11482.12 (+0R)"
         }
       ],
       "target": 13093.77,
@@ -237,7 +242,13 @@
       "entryDate": "2026-11-20",
       "r": 1298.8,
       "partialBooked": false,
-      "maxHigh": 12899
+      "maxHigh": 12899,
+      "closedDate": "2026-12-08",
+      "exitPrice": 11482.12,
+      "exitReason": "trail",
+      "rMultiple": 0,
+      "daysHeld": 18,
+      "mfeR": 1.09
     },
     {
       "id": "2026-11-16_THELEELA",
@@ -257,8 +268,8 @@
       "riskPct": 8.74,
       "target": 894.5,
       "confidence": 63.96,
-      "lastDate": "2026-12-07",
-      "lastClose": 703.85,
+      "lastDate": "2026-12-08",
+      "lastClose": 699.55,
       "events": [
         {
           "date": "2026-11-20",
@@ -330,8 +341,8 @@
       "riskPct": 7.65,
       "target": 6664.99,
       "confidence": 52.44,
-      "lastDate": "2026-12-07",
-      "lastClose": 6401,
+      "lastDate": "2026-12-08",
+      "lastClose": 6425,
       "events": [
         {
           "date": "2026-11-20",
@@ -348,7 +359,7 @@
       "entryDate": "2026-11-23",
       "r": 478.07,
       "partialBooked": false,
-      "maxHigh": 6451
+      "maxHigh": 6470
     },
     {
       "id": "2026-11-23_CUPID",
@@ -368,8 +379,8 @@
       "riskPct": 10.67,
       "target": 519.89,
       "confidence": 64.69,
-      "lastDate": "2026-12-07",
-      "lastClose": 453.75,
+      "lastDate": "2026-12-08",
+      "lastClose": 443.5,
       "events": [
         {
           "date": "2026-11-27",
@@ -391,7 +402,7 @@
       "entryDate": "2026-11-30",
       "r": 42.01,
       "partialBooked": false,
-      "maxHigh": 454
+      "maxHigh": 459.25
     },
     {
       "id": "2026-11-23_PTCIL",
@@ -411,8 +422,8 @@
       "riskPct": 10.23,
       "target": 33627,
       "confidence": 62.35,
-      "lastDate": "2026-12-07",
-      "lastClose": 26610,
+      "lastDate": "2026-12-08",
+      "lastClose": 24815,
       "events": [
         {
           "date": "2026-11-27",
@@ -449,8 +460,8 @@
       "riskPct": 9.11,
       "target": 3128.74,
       "confidence": 54.79,
-      "lastDate": "2026-12-07",
-      "lastClose": 2440,
+      "lastDate": "2026-12-08",
+      "lastClose": 2443,
       "events": [
         {
           "date": "2026-11-27",
@@ -487,8 +498,8 @@
       "riskPct": 6.28,
       "target": 2272.45,
       "confidence": 69.88,
-      "lastDate": "2026-12-07",
-      "lastClose": 1915,
+      "lastDate": "2026-12-08",
+      "lastClose": 1890.7,
       "events": [
         {
           "date": "2026-12-04",
@@ -505,7 +516,7 @@
       "entryDate": "2026-12-07",
       "r": 120.11,
       "partialBooked": false,
-      "maxHigh": 1915
+      "maxHigh": 1956.4
     }
   ]
 }

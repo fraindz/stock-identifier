@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-07T16:54:42.728Z",
-  "asOf": "2026-12-07",
+  "generatedAt": "2026-12-08T16:38:42.857Z",
+  "asOf": "2026-12-08",
   "regime": {
-    "regime": "caution",
-    "asOf": "2026-12-07",
-    "niftyClose": 25921.2,
-    "niftyVs50Pct": 8.16,
-    "niftyVs200Pct": 7.99,
+    "regime": "risk-on",
+    "asOf": "2026-12-08",
+    "niftyClose": 25935.35,
+    "niftyVs50Pct": 7.99,
+    "niftyVs200Pct": 8.04,
     "sma50Rising": true,
-    "breadthPct": 47.75,
-    "note": "Mixed market: 5 points deducted from every score"
+    "breadthPct": 50.48,
+    "note": "Nifty above rising 50-DMA and 200-DMA with broad participation"
   },
   "rules": {
     "minScore": 60,
@@ -19,35 +19,121 @@
   "stocks": [
     {
       "rank": 1,
-      "symbol": "MACPOWER",
-      "name": "Macpower CNC Machines Limited",
-      "sector": "Industrials",
-      "marketCapCr": 2627,
+      "symbol": "SAILIFE",
+      "name": "Sai Life Sciences Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 42658,
       "grade": "B",
-      "close": 2626.2,
-      "avgScore": 71.8,
+      "close": 2007.7,
+      "avgScore": 76.52,
       "swing": {
-        "score": 73.41,
+        "score": 78.5,
         "grade": "B",
         "setup": "breakout",
-        "setupNote": "Closed 1.7% above the 20-day high on 1.3× volume",
-        "trigger": 2650.29,
-        "stop": 2445.27,
-        "riskPct": 7.74
+        "setupNote": "Closed 0.6% above the 20-day high on 0.4× volume",
+        "trigger": 2022.54,
+        "stop": 1937.59,
+        "riskPct": 4.2
       },
       "positional": {
-        "score": 70.18,
+        "score": 74.53,
+        "grade": "B",
+        "setup": "pullback",
+        "setupNote": "36.49% pullback of a 43.67% rally, turned up last week",
+        "trigger": 1906.38,
+        "stop": 1738,
+        "riskPct": 8.83
+      },
+      "trigger": 2022.54,
+      "stop": 1937.59,
+      "riskPct": 4.2,
+      "target": 2277.4,
+      "rr": 3,
+      "swingComponents": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 20,
+          "max": 20,
+          "note": "88% of 26 weeks above 10w; all checks pass"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 13.76,
+          "max": 15,
+          "note": "+10.5% vs Nifty, +13.5% vs Healthcare"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 7.88,
+          "max": 10,
+          "note": "Healthcare +2.0% vs Nifty, 66% above 50-DMA; all checks pass"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 17.85,
+          "max": 25,
+          "note": "breakout: Closed 0.6% above the 20-day high on 0.4× volume"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 6.04,
+          "max": 15,
+          "note": "up-day volume 0.9×, up/down 2.34, delivery 44% vs 48% avg; weak: up-day volume 0.9×, delivery 44%"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 4.34,
+          "max": 5,
+          "note": "sales growth +23%, earnings growth +17%, ROE 15%, op. margin 22%, D/E 0.23"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 8.63,
+          "max": 10,
+          "note": "4.2% risk, 3.0R to blue-sky 3R target; all checks pass"
+        }
+      ],
+      "firstSeen": "2026-12-07",
+      "daysListed": 2
+    },
+    {
+      "rank": 2,
+      "symbol": "AETHER",
+      "name": "Aether Industries Limited",
+      "sector": "Basic Materials",
+      "marketCapCr": 26216,
+      "grade": "A",
+      "close": 1974.7,
+      "avgScore": 75.6,
+      "swing": {
+        "score": 80.04,
+        "grade": "A",
+        "setup": "breakout",
+        "setupNote": "Closed 1.5% above the 20-day high on 2.0× volume",
+        "trigger": 1988.77,
+        "stop": 1868.23,
+        "riskPct": 6.06
+      },
+      "positional": {
+        "score": 71.16,
         "grade": "B",
         "setup": "breakout",
-        "setupNote": "Closed 2.1% above the 2450 range high on 1.94× volume",
-        "trigger": 2594.21,
-        "stop": 2064,
-        "riskPct": 20.44
+        "setupNote": "Closed 3.18% above the 1814.1 range high on 1.57× volume",
+        "trigger": 1955.23,
+        "stop": 1762,
+        "riskPct": 9.88
       },
-      "trigger": 2650.29,
-      "stop": 2445.27,
-      "riskPct": 7.74,
-      "target": 3265.34,
+      "trigger": 1988.77,
+      "stop": 1868.23,
+      "riskPct": 6.06,
+      "target": 2350.38,
       "rr": 3,
       "swingComponents": [
         {
@@ -62,78 +148,164 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+22.4% vs Nifty, +30.9% vs Industrials"
+          "note": "+16.6% vs Nifty, +26.2% vs Basic Materials"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 3.26,
+          "points": 1.05,
           "max": 10,
-          "note": "Industrials -4.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
+          "note": "Basic Materials -2.7% vs Nifty, 41% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
         {
           "key": "setup",
           "label": "Setup quality",
-          "points": 18.71,
+          "points": 21.61,
           "max": 25,
-          "note": "breakout: Closed 1.7% above the 20-day high on 1.3× volume"
+          "note": "breakout: Closed 1.5% above the 20-day high on 2.0× volume"
         },
         {
           "key": "volume",
           "label": "Volume confirmation",
-          "points": 10.94,
+          "points": 10.93,
           "max": 15,
-          "note": "up-day volume 4.9×, up/down 1.68, delivery 37% vs 44% avg; weak: delivery 37%"
+          "note": "up-day volume 4.8×, up/down 4.47, delivery 37% vs 43% avg; weak: delivery 37%"
         },
         {
           "key": "fundamentals",
           "label": "Fundamental health",
-          "points": 4.73,
+          "points": 4.34,
           "max": 5,
-          "note": "sales growth +40%, earnings growth +44%, ROE 24%, op. margin 15%, D/E 0.04"
+          "note": "sales growth +26%, earnings growth +26%, ROE 10%, op. margin 25%, D/E 0.26"
         },
         {
           "key": "riskReward",
           "label": "Risk/reward",
-          "points": 5.95,
+          "points": 7.29,
           "max": 10,
-          "note": "7.7% risk, 3.0R to blue-sky 3R target; weak: 7.7% risk"
+          "note": "6.1% risk, 3.0R to blue-sky 3R target; weak: 6.1% risk"
         }
       ],
-      "firstSeen": "2026-12-07",
+      "firstSeen": "2026-12-08",
       "daysListed": 1
     },
     {
-      "rank": 2,
-      "symbol": "SAILIFE",
-      "name": "Sai Life Sciences Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 42118,
+      "rank": 3,
+      "symbol": "SHARDAMOTR",
+      "name": "Sharda Motor Industries Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 6696,
       "grade": "B",
-      "close": 1982.3,
-      "avgScore": 71.18,
+      "close": 1166.4,
+      "avgScore": 74.6,
       "swing": {
-        "score": 72.62,
+        "score": 74.08,
         "grade": "B",
         "setup": "breakout",
-        "setupNote": "Closed 1.4% above the 20-day high on 0.9× volume",
-        "trigger": 1998.99,
-        "stop": 1913.02,
-        "riskPct": 4.3
+        "setupNote": "Closed 1.5% above the 20-day high on 1.0× volume",
+        "trigger": 1178.25,
+        "stop": 1100.07,
+        "riskPct": 6.64
       },
       "positional": {
-        "score": 69.73,
-        "grade": "C",
-        "setup": "pullback",
-        "setupNote": "36.49% pullback of a 43.67% rally, turned up last week",
-        "trigger": 1906.38,
-        "stop": 1738,
-        "riskPct": 8.83
+        "score": 75.12,
+        "grade": "B",
+        "setup": "breakout",
+        "setupNote": "Closed 7.46% above the 1034.4 range high on 2.27× volume",
+        "trigger": 1155.15,
+        "stop": 1003,
+        "riskPct": 13.17
       },
-      "trigger": 1998.99,
-      "stop": 1913.02,
-      "riskPct": 4.3,
-      "target": 2256.9,
+      "trigger": 1178.25,
+      "stop": 1100.07,
+      "riskPct": 6.64,
+      "target": 1412.8,
+      "rr": 3,
+      "swingComponents": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 18.83,
+          "max": 20,
+          "note": "58% of 26 weeks above 10w; weak: consistent weekly trend"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 15,
+          "max": 15,
+          "note": "+26.2% vs Nifty, +31.8% vs Consumer Cyclical"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 4.74,
+          "max": 10,
+          "note": "Consumer Cyclical -1.3% vs Nifty, 54% above 50-DMA; weak: sector lagging Nifty"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 17.33,
+          "max": 25,
+          "note": "breakout: Closed 1.5% above the 20-day high on 1.0× volume"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 7,
+          "max": 15,
+          "note": "up-day volume 1.1×, up/down 5.10, delivery 45% vs 48% avg; weak: up-day volume 1.1×, delivery 45%"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 4.48,
+          "max": 5,
+          "note": "sales growth +54%, earnings growth +33%, ROE 28%, op. margin 10%, D/E 0.04"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 6.7,
+          "max": 10,
+          "note": "6.6% risk, 3.0R to blue-sky 3R target; weak: 6.6% risk"
+        }
+      ],
+      "firstSeen": "2026-12-08",
+      "daysListed": 1
+    },
+    {
+      "rank": 4,
+      "symbol": "TFCILTD",
+      "name": "Tourism Finance Corporation of India Limited",
+      "sector": "Financial Services",
+      "marketCapCr": 8172,
+      "grade": "A",
+      "close": 176.52,
+      "avgScore": 74.5,
+      "swing": {
+        "score": 82.94,
+        "grade": "A",
+        "setup": "consolidation",
+        "setupNote": "10-day range 3.3% wide, 0.1% below the 20-day high",
+        "trigger": 177.18,
+        "stop": 174.11,
+        "riskPct": 1.73
+      },
+      "positional": {
+        "score": 66.06,
+        "grade": "C",
+        "setup": null,
+        "setupNote": "",
+        "trigger": 176.76,
+        "stop": 152.93,
+        "riskPct": 13.48
+      },
+      "trigger": 177.18,
+      "stop": 174.11,
+      "riskPct": 1.73,
+      "target": 186.4,
       "rr": 3,
       "swingComponents": [
         {
@@ -141,160 +313,74 @@
           "label": "Trend strength",
           "points": 20,
           "max": 20,
-          "note": "88% of 26 weeks above 10w; all checks pass"
+          "note": "92% of 26 weeks above 10w; all checks pass"
         },
         {
           "key": "rs",
           "label": "Relative strength",
-          "points": 15,
+          "points": 14.13,
           "max": 15,
-          "note": "+17.6% vs Nifty, +21.2% vs Healthcare"
+          "note": "+11.0% vs Nifty, +19.0% vs Financial Services"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 6.2,
+          "points": 4.33,
           "max": 10,
-          "note": "Healthcare -0.6% vs Nifty, 64% above 50-DMA; weak: sector lagging Nifty"
+          "note": "Financial Services -2.7% vs Nifty, 53% above 50-DMA; weak: sector lagging Nifty"
         },
         {
           "key": "setup",
           "label": "Setup quality",
-          "points": 17.56,
+          "points": 21.65,
           "max": 25,
-          "note": "breakout: Closed 1.4% above the 20-day high on 0.9× volume"
+          "note": "consolidation: 10-day range 3.3% wide, 0.1% below the 20-day high"
         },
         {
           "key": "volume",
           "label": "Volume confirmation",
-          "points": 6.03,
+          "points": 8.46,
           "max": 15,
-          "note": "up-day volume 0.9×, up/down 4.02, delivery 45% vs 48% avg; weak: up-day volume 0.9×, delivery 45%"
+          "note": "up-day volume 0.4×, up/down 2.50, delivery 54% vs 43% avg; weak: up-day volume 0.4×"
         },
         {
           "key": "fundamentals",
           "label": "Fundamental health",
-          "points": 4.34,
+          "points": 4.37,
           "max": 5,
-          "note": "sales growth +23%, earnings growth +17%, ROE 15%, op. margin 22%, D/E 0.23"
+          "note": "sales growth +29%, earnings growth +32%, ROE 12%, op. margin 87%"
         },
         {
           "key": "riskReward",
           "label": "Risk/reward",
-          "points": 8.49,
+          "points": 10,
           "max": 10,
-          "note": "4.3% risk, 3.0R to blue-sky 3R target; all checks pass"
+          "note": "1.7% risk, 3.0R to blue-sky 3R target; all checks pass"
         }
       ],
-      "firstSeen": "2026-12-07",
-      "daysListed": 1
+      "firstSeen": "2026-12-03",
+      "daysListed": 4
     },
     {
-      "rank": 3,
-      "symbol": "AEROPLANE",
-      "name": "Amir Chand Jagdish Kumar (Exports) Limited",
-      "sector": "Consumer Defensive",
-      "marketCapCr": 2696,
-      "grade": "B",
-      "close": 260.32,
-      "avgScore": 70.32,
-      "swing": {
-        "score": 75.05,
-        "grade": "B",
-        "setup": "breakout",
-        "setupNote": "Closed 0.5% above the 20-day high on 2.1× volume",
-        "trigger": 264.18,
-        "stop": 248.58,
-        "riskPct": 5.9
-      },
-      "positional": {
-        "score": 65.6,
-        "grade": "C",
-        "setup": "breakout",
-        "setupNote": "Closed 2.4% above the 252 range high on 1.97× volume",
-        "trigger": 260.19,
-        "stop": 231,
-        "riskPct": 11.22
-      },
-      "trigger": 264.18,
-      "stop": 248.58,
-      "riskPct": 5.9,
-      "target": 310.98,
-      "rr": 3,
-      "swingComponents": [
-        {
-          "key": "trend",
-          "label": "Trend strength",
-          "points": 16.48,
-          "max": 20,
-          "note": "85% of 26 weeks above 10w; weak: close > 200 DMA"
-        },
-        {
-          "key": "rs",
-          "label": "Relative strength",
-          "points": 15,
-          "max": 15,
-          "note": "+12.1% vs Nifty, +17.9% vs Consumer Defensive"
-        },
-        {
-          "key": "sector",
-          "label": "Sector strength",
-          "points": 5.27,
-          "max": 10,
-          "note": "Consumer Defensive -2.6% vs Nifty, 63% above 50-DMA; weak: sector lagging Nifty"
-        },
-        {
-          "key": "setup",
-          "label": "Setup quality",
-          "points": 21.3,
-          "max": 25,
-          "note": "breakout: Closed 0.5% above the 20-day high on 2.1× volume"
-        },
-        {
-          "key": "volume",
-          "label": "Volume confirmation",
-          "points": 12.53,
-          "max": 15,
-          "note": "up-day volume 9.0×, up/down 3.25, delivery 51% vs 51% avg; weak: delivery 51%"
-        },
-        {
-          "key": "fundamentals",
-          "label": "Fundamental health",
-          "points": 2.51,
-          "max": 5,
-          "note": "sales growth +17%, earnings growth 0%, op. margin 10%, D/E 0.68 (4/5 fields)"
-        },
-        {
-          "key": "riskReward",
-          "label": "Risk/reward",
-          "points": 6.96,
-          "max": 10,
-          "note": "5.9% risk, 3.0R to blue-sky 3R target; weak: 5.9% risk"
-        }
-      ],
-      "firstSeen": "2026-12-04",
-      "daysListed": 2
-    },
-    {
-      "rank": 4,
+      "rank": 5,
       "symbol": "FINEORG",
       "name": "Fine Organic Industries Limited",
       "sector": "Basic Materials",
-      "marketCapCr": 19348,
+      "marketCapCr": 19845,
       "grade": "B",
-      "close": 6310.5,
-      "avgScore": 69.24,
+      "close": 6472.5,
+      "avgScore": 73.65,
       "swing": {
-        "score": 75.85,
+        "score": 79.04,
         "grade": "B",
         "setup": "breakout",
-        "setupNote": "Closed 3.0% above the 20-day high on 1.8× volume",
-        "trigger": 6353.18,
-        "stop": 6054.47,
-        "riskPct": 4.7
+        "setupNote": "Closed 2.1% above the 20-day high on 1.2× volume",
+        "trigger": 6511.5,
+        "stop": 6203.84,
+        "riskPct": 4.72
       },
       "positional": {
-        "score": 62.63,
+        "score": 68.26,
         "grade": "C",
         "setup": "breakout",
         "setupNote": "Closed 6.1% above the 5758 range high on 1.67× volume",
@@ -302,10 +388,10 @@
         "stop": 5700,
         "riskPct": 7.45
       },
-      "trigger": 6353.18,
-      "stop": 6054.47,
-      "riskPct": 4.7,
-      "target": 7249.32,
+      "trigger": 6511.5,
+      "stop": 6203.84,
+      "riskPct": 4.72,
+      "target": 7434.48,
       "rr": 3,
       "swingComponents": [
         {
@@ -320,28 +406,28 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+15.3% vs Nifty, +26.2% vs Basic Materials"
+          "note": "+19.4% vs Nifty, +28.9% vs Basic Materials"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.59,
+          "points": 1.05,
           "max": 10,
-          "note": "Basic Materials -6.2% vs Nifty, 36% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
+          "note": "Basic Materials -2.7% vs Nifty, 41% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
         {
           "key": "setup",
           "label": "Setup quality",
-          "points": 19.93,
+          "points": 17.65,
           "max": 25,
-          "note": "breakout: Closed 3.0% above the 20-day high on 1.8× volume"
+          "note": "breakout: Closed 2.1% above the 20-day high on 1.2× volume"
         },
         {
           "key": "volume",
           "label": "Volume confirmation",
-          "points": 12.53,
+          "points": 12.52,
           "max": 15,
-          "note": "up-day volume 2.6×, up/down 3.63, delivery 51% vs 50% avg; weak: delivery 51%"
+          "note": "up-day volume 2.7×, up/down 3.73, delivery 51% vs 50% avg; weak: delivery 51%"
         },
         {
           "key": "fundamentals",
@@ -353,217 +439,45 @@
         {
           "key": "riskReward",
           "label": "Risk/reward",
-          "points": 8.3,
+          "points": 8.32,
           "max": 10,
           "note": "4.7% risk, 3.0R to blue-sky 3R target; all checks pass"
         }
       ],
       "firstSeen": "2026-12-04",
-      "daysListed": 2
-    },
-    {
-      "rank": 5,
-      "symbol": "AUROPHARMA",
-      "name": "Aurobindo Pharma Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 110185,
-      "grade": "B",
-      "close": 1915,
-      "avgScore": 69.13,
-      "swing": {
-        "score": 67.81,
-        "grade": "C",
-        "setup": "breakout",
-        "setupNote": "Closed 0.7% above the 20-day high on 0.5× volume",
-        "trigger": 1918.83,
-        "stop": 1858.91,
-        "riskPct": 3.12
-      },
-      "positional": {
-        "score": 70.44,
-        "grade": "B",
-        "setup": "breakout",
-        "setupNote": "Closed 2.24% above the 1859.9 range high on 1.66× volume",
-        "trigger": 1912.11,
-        "stop": 1792,
-        "riskPct": 6.28
-      },
-      "trigger": 1918.83,
-      "stop": 1858.91,
-      "riskPct": 3.12,
-      "target": 2098.6,
-      "rr": 3,
-      "swingComponents": [
-        {
-          "key": "trend",
-          "label": "Trend strength",
-          "points": 20,
-          "max": 20,
-          "note": "92% of 26 weeks above 10w; all checks pass"
-        },
-        {
-          "key": "rs",
-          "label": "Relative strength",
-          "points": 8.09,
-          "max": 15,
-          "note": "+4.0% vs Nifty, +7.6% vs Healthcare"
-        },
-        {
-          "key": "sector",
-          "label": "Sector strength",
-          "points": 6.2,
-          "max": 10,
-          "note": "Healthcare -0.6% vs Nifty, 64% above 50-DMA; weak: sector lagging Nifty"
-        },
-        {
-          "key": "setup",
-          "label": "Setup quality",
-          "points": 18.34,
-          "max": 25,
-          "note": "breakout: Closed 0.7% above the 20-day high on 0.5× volume"
-        },
-        {
-          "key": "volume",
-          "label": "Volume confirmation",
-          "points": 6.47,
-          "max": 15,
-          "note": "up-day volume 1.3×, up/down 1.07, delivery 56% vs 54% avg; weak: up-day volume 1.3×, up/down volume 1.07"
-        },
-        {
-          "key": "fundamentals",
-          "label": "Fundamental health",
-          "points": 4.16,
-          "max": 5,
-          "note": "sales growth +24%, earnings growth +34%, ROE 11%, op. margin 16%, D/E 0.22"
-        },
-        {
-          "key": "riskReward",
-          "label": "Risk/reward",
-          "points": 9.55,
-          "max": 10,
-          "note": "3.1% risk, 3.0R to blue-sky 3R target; all checks pass"
-        }
-      ],
-      "firstSeen": "2026-12-04",
-      "daysListed": 2
-    },
-    {
-      "rank": 6,
-      "symbol": "TFCILTD",
-      "name": "Tourism Finance Corporation of India Limited",
-      "sector": "Financial Services",
-      "marketCapCr": 8140,
-      "grade": "B",
-      "close": 175.82,
-      "avgScore": 68.48,
-      "swing": {
-        "score": 76.2,
-        "grade": "B",
-        "setup": "consolidation",
-        "setupNote": "10-day range 3.2% wide, 0.0% below the 20-day high",
-        "trigger": 177.04,
-        "stop": 173.9,
-        "riskPct": 1.78
-      },
-      "positional": {
-        "score": 60.76,
-        "grade": "C",
-        "setup": null,
-        "setupNote": "",
-        "trigger": 176.76,
-        "stop": 152.93,
-        "riskPct": 13.48
-      },
-      "trigger": 177.04,
-      "stop": 173.9,
-      "riskPct": 1.78,
-      "target": 186.47,
-      "rr": 3,
-      "swingComponents": [
-        {
-          "key": "trend",
-          "label": "Trend strength",
-          "points": 20,
-          "max": 20,
-          "note": "92% of 26 weeks above 10w; all checks pass"
-        },
-        {
-          "key": "rs",
-          "label": "Relative strength",
-          "points": 12.99,
-          "max": 15,
-          "note": "+9.6% vs Nifty, +18.5% vs Financial Services"
-        },
-        {
-          "key": "sector",
-          "label": "Sector strength",
-          "points": 4,
-          "max": 10,
-          "note": "Financial Services -4.7% vs Nifty, 50% above 50-DMA; weak: sector lagging Nifty"
-        },
-        {
-          "key": "setup",
-          "label": "Setup quality",
-          "points": 21.79,
-          "max": 25,
-          "note": "consolidation: 10-day range 3.2% wide, 0.0% below the 20-day high"
-        },
-        {
-          "key": "volume",
-          "label": "Volume confirmation",
-          "points": 8.16,
-          "max": 15,
-          "note": "up-day volume 0.5×, up/down 2.68, delivery 53% vs 43% avg; weak: up-day volume 0.5×"
-        },
-        {
-          "key": "fundamentals",
-          "label": "Fundamental health",
-          "points": 4.37,
-          "max": 5,
-          "note": "sales growth +29%, earnings growth +32%, ROE 12%, op. margin 87%"
-        },
-        {
-          "key": "riskReward",
-          "label": "Risk/reward",
-          "points": 9.89,
-          "max": 10,
-          "note": "1.8% risk, 3.0R to blue-sky 3R target; all checks pass"
-        }
-      ],
-      "firstSeen": "2026-12-03",
       "daysListed": 3
     },
     {
-      "rank": 7,
-      "symbol": "APLLTD",
-      "name": "Alembic Pharmaceuticals Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 20639,
+      "rank": 6,
+      "symbol": "HCLTECH",
+      "name": "HCL Technologies Limited",
+      "sector": "Technology",
+      "marketCapCr": 420880,
       "grade": "B",
-      "close": 1050,
-      "avgScore": 66.53,
+      "close": 1555,
+      "avgScore": 71.97,
       "swing": {
-        "score": 71.69,
+        "score": 79.96,
         "grade": "B",
-        "setup": "consolidation",
-        "setupNote": "10-day range 6.2% wide, 2.4% below the 20-day high",
-        "trigger": 1070.84,
-        "stop": 1030.09,
-        "riskPct": 3.81
+        "setup": "breakout",
+        "setupNote": "Closed 2.5% above the 20-day high on 1.8× volume",
+        "trigger": 1561.92,
+        "stop": 1487.52,
+        "riskPct": 4.76
       },
       "positional": {
-        "score": 61.37,
+        "score": 63.99,
         "grade": "C",
-        "setup": null,
-        "setupNote": "",
-        "trigger": 1062.89,
-        "stop": 923.28,
-        "riskPct": 13.13
+        "setup": "base",
+        "setupNote": "7-week base, 12.19% deep, closing near its high",
+        "trigger": 1457.95,
+        "stop": 1309.4,
+        "riskPct": 10.19
       },
-      "trigger": 1070.84,
-      "stop": 1030.09,
-      "riskPct": 3.81,
-      "target": 1193.1,
+      "trigger": 1561.92,
+      "stop": 1487.52,
+      "riskPct": 4.76,
+      "target": 1785.12,
       "rr": 3,
       "swingComponents": [
         {
@@ -576,47 +490,1337 @@
         {
           "key": "rs",
           "label": "Relative strength",
-          "points": 15,
+          "points": 11.84,
           "max": 15,
-          "note": "+17.1% vs Nifty, +20.7% vs Healthcare"
+          "note": "+8.2% vs Nifty, +15.0% vs Technology"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 6.2,
+          "points": 5.11,
           "max": 10,
-          "note": "Healthcare -0.6% vs Nifty, 64% above 50-DMA; weak: sector lagging Nifty"
+          "note": "Technology -0.7% vs Nifty, 54% above 50-DMA; weak: sector lagging Nifty"
         },
         {
           "key": "setup",
           "label": "Setup quality",
-          "points": 16.77,
+          "points": 20.53,
           "max": 25,
-          "note": "consolidation: 10-day range 6.2% wide, 2.4% below the 20-day high"
+          "note": "breakout: Closed 2.5% above the 20-day high on 1.8× volume"
         },
         {
           "key": "volume",
           "label": "Volume confirmation",
-          "points": 7.08,
+          "points": 11.55,
           "max": 15,
-          "note": "up-day volume 0.7×, up/down 1.56, delivery 57% vs 53% avg; weak: up-day volume 0.7×"
+          "note": "up-day volume 2.1×, up/down 1.60, delivery 46% vs 50% avg; weak: delivery 46%"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 3.42,
+          "max": 5,
+          "note": "sales growth +2%, earnings growth +11%, ROE 25%, op. margin 18%, D/E 0.08"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 8.35,
+          "max": 10,
+          "note": "4.8% risk, 3.0R to 3R target; all checks pass"
+        }
+      ],
+      "firstSeen": "2026-12-08",
+      "daysListed": 1
+    },
+    {
+      "rank": 7,
+      "symbol": "ZENSARTECH",
+      "name": "Zensar Technologies Limited",
+      "sector": "Technology",
+      "marketCapCr": 13311,
+      "grade": "B",
+      "close": 586.05,
+      "avgScore": 70.94,
+      "swing": {
+        "score": 76.07,
+        "grade": "B",
+        "setup": "breakout",
+        "setupNote": "Closed 0.7% above the 20-day high on 1.4× volume",
+        "trigger": 590.18,
+        "stop": 560.89,
+        "riskPct": 4.96
+      },
+      "positional": {
+        "score": 65.8,
+        "grade": "C",
+        "setup": "pullback",
+        "setupNote": "43.41% pullback of a 39.85% rally, turned up last week",
+        "trigger": 562.8,
+        "stop": 510,
+        "riskPct": 9.38
+      },
+      "trigger": 590.18,
+      "stop": 560.89,
+      "riskPct": 4.96,
+      "target": 678.06,
+      "rr": 3,
+      "swingComponents": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 17.33,
+          "max": 20,
+          "note": "58% of 26 weeks above 10w; weak: 30w rising, consistent weekly trend"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 13.23,
+          "max": 15,
+          "note": "+9.9% vs Nifty, +16.6% vs Technology"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 5.11,
+          "max": 10,
+          "note": "Technology -0.7% vs Nifty, 54% above 50-DMA; weak: sector lagging Nifty"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 19.42,
+          "max": 25,
+          "note": "breakout: Closed 0.7% above the 20-day high on 1.4× volume"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 9.63,
+          "max": 15,
+          "note": "up-day volume 1.3×, up/down 2.03, delivery 43% vs 36% avg; weak: up-day volume 1.3×"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 3.26,
+          "max": 5,
+          "note": "sales growth +12%, earnings growth +4%, ROE 17%, op. margin 14%, D/E 0.01"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 8.09,
+          "max": 10,
+          "note": "5.0% risk, 3.0R to 3R target; all checks pass"
+        }
+      ],
+      "firstSeen": "2026-12-08",
+      "daysListed": 1
+    },
+    {
+      "rank": 8,
+      "symbol": "QPOWER",
+      "name": "Quality Power Electrical Equipments Limited",
+      "sector": "Industrials",
+      "marketCapCr": 14455,
+      "grade": "B",
+      "close": 1754.9,
+      "avgScore": 70.56,
+      "swing": {
+        "score": 76.02,
+        "grade": "B",
+        "setup": "breakout",
+        "setupNote": "Closed 0.1% above the 20-day high on 1.0× volume",
+        "trigger": 1791.58,
+        "stop": 1682,
+        "riskPct": 6.12
+      },
+      "positional": {
+        "score": 65.09,
+        "grade": "C",
+        "setup": null,
+        "setupNote": "",
+        "trigger": 1758.85,
+        "stop": 1383.79,
+        "riskPct": 21.32
+      },
+      "trigger": 1791.58,
+      "stop": 1682,
+      "riskPct": 6.12,
+      "target": 2120.32,
+      "rr": 3,
+      "swingComponents": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 19.32,
+          "max": 20,
+          "note": "69% of 26 weeks above 10w; all checks pass"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 15,
+          "max": 15,
+          "note": "+15.4% vs Nifty, +22.3% vs Industrials"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 4.48,
+          "max": 10,
+          "note": "Industrials -0.4% vs Nifty, 46% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 17.16,
+          "max": 25,
+          "note": "breakout: Closed 0.1% above the 20-day high on 1.0× volume"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 8.6,
+          "max": 15,
+          "note": "up-day volume 1.5×, up/down 1.92, delivery 42% vs 47% avg; weak: delivery 42%"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 5,
+          "max": 5,
+          "note": "sales growth +33%, earnings growth +75%, ROE 29%, op. margin 20%, D/E 0.05"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 6.46,
+          "max": 10,
+          "note": "6.1% risk, 3.0R to blue-sky 3R target; weak: 6.1% risk"
+        }
+      ],
+      "firstSeen": "2026-12-08",
+      "daysListed": 1
+    },
+    {
+      "rank": 9,
+      "symbol": "GCSL",
+      "name": "Gretex Corporate Services Limited",
+      "sector": "Financial Services",
+      "marketCapCr": 2217,
+      "grade": "B",
+      "close": 886.75,
+      "avgScore": 70.42,
+      "swing": {
+        "score": 78.59,
+        "grade": "B",
+        "setup": "breakout",
+        "setupNote": "Closed 0.2% above the 20-day high on 1.2× volume",
+        "trigger": 891.78,
+        "stop": 872.01,
+        "riskPct": 2.22
+      },
+      "positional": {
+        "score": 62.25,
+        "grade": "C",
+        "setup": null,
+        "setupNote": "",
+        "trigger": 876.61,
+        "stop": 802.6,
+        "riskPct": 8.44
+      },
+      "trigger": 891.78,
+      "stop": 872.01,
+      "riskPct": 2.22,
+      "target": 951.08,
+      "rr": 3,
+      "swingComponents": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 20,
+          "max": 20,
+          "note": "96% of 26 weeks above 10w; all checks pass"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 15,
+          "max": 15,
+          "note": "+23.8% vs Nifty, +31.9% vs Financial Services"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 4.33,
+          "max": 10,
+          "note": "Financial Services -2.7% vs Nifty, 53% above 50-DMA; weak: sector lagging Nifty"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 18.57,
+          "max": 25,
+          "note": "breakout: Closed 0.2% above the 20-day high on 1.2× volume"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 7.89,
+          "max": 15,
+          "note": "up-day volume 1.2×, up/down 6.53, delivery 34% vs 31% avg; weak: up-day volume 1.2×, delivery 34%"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 2.84,
+          "max": 5,
+          "note": "sales growth +13%, earnings growth -68%, ROE 14%, op. margin 25%"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 9.96,
+          "max": 10,
+          "note": "2.2% risk, 3.0R to blue-sky 3R target; all checks pass"
+        }
+      ],
+      "firstSeen": "2026-12-08",
+      "daysListed": 1
+    },
+    {
+      "rank": 10,
+      "symbol": "ANANDRATHI",
+      "name": "Anand Rathi Wealth Limited",
+      "sector": "Financial Services",
+      "marketCapCr": 40564,
+      "grade": "B",
+      "close": 2443,
+      "avgScore": 70.09,
+      "swing": {
+        "score": 68.14,
+        "grade": "C",
+        "setup": "consolidation",
+        "setupNote": "10-day range 5.2% wide, 1.4% below the 20-day high",
+        "trigger": 2483.36,
+        "stop": 2410.76,
+        "riskPct": 2.92
+      },
+      "positional": {
+        "score": 72.04,
+        "grade": "B",
+        "setup": "base",
+        "setupNote": "6-week base, 11.89% deep, closing near its high",
+        "trigger": 2490.79,
+        "stop": 2298.31,
+        "riskPct": 7.73
+      },
+      "trigger": 2483.36,
+      "stop": 2410.76,
+      "riskPct": 2.92,
+      "target": 2701.16,
+      "rr": 3,
+      "swingComponents": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 19.82,
+          "max": 20,
+          "note": "81% of 26 weeks above 10w; all checks pass"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 4.75,
+          "max": 15,
+          "note": "-0.4% vs Nifty, +7.6% vs Financial Services"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 4.33,
+          "max": 10,
+          "note": "Financial Services -2.7% vs Nifty, 53% above 50-DMA; weak: sector lagging Nifty"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 18.51,
+          "max": 25,
+          "note": "consolidation: 10-day range 5.2% wide, 1.4% below the 20-day high"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 8.19,
+          "max": 15,
+          "note": "up-day volume 0.9×, up/down 3.13, delivery 58% vs 53% avg; weak: up-day volume 0.9×"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 3.51,
+          "max": 5,
+          "note": "sales growth +16%, earnings growth -12%, ROE 43%, op. margin 42%"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 9.03,
+          "max": 10,
+          "note": "2.9% risk, 3.0R to blue-sky 3R target; all checks pass"
+        }
+      ],
+      "firstSeen": "2026-12-08",
+      "daysListed": 1
+    },
+    {
+      "rank": 11,
+      "symbol": "ASAHIINDIA",
+      "name": "Asahi India Glass Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 31603,
+      "grade": "B",
+      "close": 1239.7,
+      "avgScore": 69.97,
+      "swing": {
+        "score": 78.92,
+        "grade": "B",
+        "setup": "breakout",
+        "setupNote": "Closed 2.5% above the 20-day high on 1.7× volume",
+        "trigger": 1252.3,
+        "stop": 1199.82,
+        "riskPct": 4.19
+      },
+      "positional": {
+        "score": 61.03,
+        "grade": "C",
+        "setup": null,
+        "setupNote": "",
+        "trigger": 1214.94,
+        "stop": 1076.67,
+        "riskPct": 11.38
+      },
+      "trigger": 1252.3,
+      "stop": 1199.82,
+      "riskPct": 4.19,
+      "target": 1409.74,
+      "rr": 3,
+      "swingComponents": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 19.65,
+          "max": 20,
+          "note": "77% of 26 weeks above 10w; all checks pass"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 15,
+          "max": 15,
+          "note": "+18.1% vs Nifty, +23.7% vs Consumer Cyclical"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 4.74,
+          "max": 10,
+          "note": "Consumer Cyclical -1.3% vs Nifty, 54% above 50-DMA; weak: sector lagging Nifty"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 19.69,
+          "max": 25,
+          "note": "breakout: Closed 2.5% above the 20-day high on 1.7× volume"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 7.14,
+          "max": 15,
+          "note": "up-day volume 1.1×, up/down 4.12, delivery 45% vs 47% avg; weak: up-day volume 1.1×, delivery 45%"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 4.22,
+          "max": 5,
+          "note": "sales growth +38%, earnings growth +196%, ROE 14%, op. margin 17%, D/E 0.54"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 8.48,
+          "max": 10,
+          "note": "4.2% risk, 3.0R to blue-sky 3R target; all checks pass"
+        }
+      ],
+      "firstSeen": "2026-12-08",
+      "daysListed": 1
+    },
+    {
+      "rank": 12,
+      "symbol": "INDHOTEL",
+      "name": "The Indian Hotels Company Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 128749,
+      "grade": "B",
+      "close": 904.5,
+      "avgScore": 69.89,
+      "swing": {
+        "score": 72.12,
+        "grade": "B",
+        "setup": "consolidation",
+        "setupNote": "10-day range 5.5% wide, 2.3% below the 20-day high, NR7",
+        "trigger": 927.6,
+        "stop": 877.9,
+        "riskPct": 5.36
+      },
+      "positional": {
+        "score": 67.65,
+        "grade": "C",
+        "setup": null,
+        "setupNote": "",
+        "trigger": 925.6,
+        "stop": 827.67,
+        "riskPct": 10.58
+      },
+      "trigger": 927.6,
+      "stop": 877.9,
+      "riskPct": 5.36,
+      "target": 1076.7,
+      "rr": 3,
+      "swingComponents": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 19.49,
+          "max": 20,
+          "note": "73% of 26 weeks above 10w; all checks pass"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 10.89,
+          "max": 15,
+          "note": "+7.1% vs Nifty, +12.7% vs Consumer Cyclical"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 4.74,
+          "max": 10,
+          "note": "Consumer Cyclical -1.3% vs Nifty, 54% above 50-DMA; weak: sector lagging Nifty"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 20.61,
+          "max": 25,
+          "note": "consolidation: 10-day range 5.5% wide, 2.3% below the 20-day high, NR7"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 4.95,
+          "max": 15,
+          "note": "up-day volume 0.6×, up/down 1.26, delivery 61% vs 61% avg; weak: up-day volume 0.6×"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 4.69,
+          "max": 5,
+          "note": "sales growth +21%, earnings growth +23%, ROE 17%, op. margin 29%, D/E 0.22"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 6.75,
+          "max": 10,
+          "note": "5.4% risk, 3.0R to blue-sky 3R target; weak: 5.4% risk, 2.6% to trigger"
+        }
+      ],
+      "firstSeen": "2026-12-08",
+      "daysListed": 1
+    },
+    {
+      "rank": 13,
+      "symbol": "LTTS",
+      "name": "L&T Technology Services Limited",
+      "sector": "Technology",
+      "marketCapCr": 48690,
+      "grade": "B",
+      "close": 4589.3,
+      "avgScore": 69.27,
+      "swing": {
+        "score": 77.75,
+        "grade": "B",
+        "setup": "breakout",
+        "setupNote": "Closed 1.4% above the 20-day high on 1.2× volume",
+        "trigger": 4619.22,
+        "stop": 4426.36,
+        "riskPct": 4.18
+      },
+      "positional": {
+        "score": 60.78,
+        "grade": "C",
+        "setup": "base",
+        "setupNote": "6-week base, 14.66% deep, closing near its high",
+        "trigger": 4477.38,
+        "stop": 3885.4,
+        "riskPct": 13.22
+      },
+      "trigger": 4619.22,
+      "stop": 4426.36,
+      "riskPct": 4.18,
+      "target": 4773.26,
+      "rr": 0.8,
+      "swingComponents": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 18.99,
+          "max": 20,
+          "note": "62% of 26 weeks above 10w; weak: consistent weekly trend"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 15,
+          "max": 15,
+          "note": "+14.9% vs Nifty, +21.7% vs Technology"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 5.11,
+          "max": 10,
+          "note": "Technology -0.7% vs Nifty, 54% above 50-DMA; weak: sector lagging Nifty"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 18.19,
+          "max": 25,
+          "note": "breakout: Closed 1.4% above the 20-day high on 1.2× volume"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 11.89,
+          "max": 15,
+          "note": "up-day volume 2.1×, up/down 1.41, delivery 46% vs 40% avg; all checks pass"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 3.88,
+          "max": 5,
+          "note": "sales growth +2%, earnings growth +67%, ROE 20%, op. margin 16%, D/E 0.08"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 4.69,
+          "max": 10,
+          "note": "4.2% risk, 0.8R to 52-week high + 1%; weak: 0.8R to target"
+        }
+      ],
+      "firstSeen": "2026-12-08",
+      "daysListed": 1
+    },
+    {
+      "rank": 14,
+      "symbol": "SHREEJISPG",
+      "name": "Shreeji Shipping Global Limited",
+      "sector": "Industrials",
+      "marketCapCr": 15085,
+      "grade": "B",
+      "close": 925.9,
+      "avgScore": 69.05,
+      "swing": {
+        "score": 74.76,
+        "grade": "B",
+        "setup": "consolidation",
+        "setupNote": "10-day range 4.5% wide, 2.1% below the 20-day high",
+        "trigger": 946.79,
+        "stop": 911.53,
+        "riskPct": 3.72
+      },
+      "positional": {
+        "score": 63.33,
+        "grade": "C",
+        "setup": null,
+        "setupNote": "",
+        "trigger": 949.62,
+        "stop": 851.48,
+        "riskPct": 10.33
+      },
+      "trigger": 946.79,
+      "stop": 911.53,
+      "riskPct": 3.72,
+      "target": 1052.57,
+      "rr": 3,
+      "swingComponents": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 20,
+          "max": 20,
+          "note": "100% of 26 weeks above 10w; all checks pass"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 14.97,
+          "max": 15,
+          "note": "+12.0% vs Nifty, +18.9% vs Industrials"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 4.48,
+          "max": 10,
+          "note": "Industrials -0.4% vs Nifty, 46% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 18.9,
+          "max": 25,
+          "note": "consolidation: 10-day range 4.5% wide, 2.1% below the 20-day high"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 4.36,
+          "max": 15,
+          "note": "up-day volume 1.0×, up/down 1.15, delivery 40% vs 41% avg; weak: up-day volume 1.0×, up/down volume 1.15, delivery 40%"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 3.94,
+          "max": 5,
+          "note": "sales growth +40%, earnings growth -19%, ROE 19%, op. margin 25%, D/E 0.32"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 8.11,
+          "max": 10,
+          "note": "3.7% risk, 3.0R to blue-sky 3R target; weak: 2.3% to trigger"
+        }
+      ],
+      "firstSeen": "2026-12-08",
+      "daysListed": 1
+    },
+    {
+      "rank": 15,
+      "symbol": "KOTAKBANK",
+      "name": "Kotak Mahindra Bank Limited",
+      "sector": "Financial Services",
+      "marketCapCr": 516149,
+      "grade": "B",
+      "close": 518.8,
+      "avgScore": 68.38,
+      "swing": {
+        "score": 72.03,
+        "grade": "B",
+        "setup": "pullback",
+        "setupNote": "Within 3.0% of the rising 20 EMA, RSI 61",
+        "trigger": 526.95,
+        "stop": 513,
+        "riskPct": 2.65
+      },
+      "positional": {
+        "score": 64.74,
+        "grade": "C",
+        "setup": null,
+        "setupNote": "",
+        "trigger": 539.74,
+        "stop": 485.5,
+        "riskPct": 10.05
+      },
+      "trigger": 526.95,
+      "stop": 513,
+      "riskPct": 2.65,
+      "target": 568.8,
+      "rr": 3,
+      "swingComponents": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 19.49,
+          "max": 20,
+          "note": "73% of 26 weeks above 10w; all checks pass"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 12.7,
+          "max": 15,
+          "note": "+9.2% vs Nifty, +17.3% vs Financial Services"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 4.33,
+          "max": 10,
+          "note": "Financial Services -2.7% vs Nifty, 53% above 50-DMA; weak: sector lagging Nifty"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 13.64,
+          "max": 25,
+          "note": "pullback: Within 3.0% of the rising 20 EMA, RSI 61"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 8.27,
+          "max": 15,
+          "note": "up-day volume 1.1×, up/down 1.70, delivery 62% vs 66% avg; weak: up-day volume 1.1×, delivery 62%"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 4.32,
+          "max": 5,
+          "note": "sales growth +21%, earnings growth +26%, ROE 12%, op. margin 30%"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 9.28,
+          "max": 10,
+          "note": "2.6% risk, 3.0R to blue-sky 3R target; all checks pass"
+        }
+      ],
+      "firstSeen": "2026-12-08",
+      "daysListed": 1
+    },
+    {
+      "rank": 16,
+      "symbol": "THELEELA",
+      "name": "Leela Palaces Hotels & Resorts Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 23362,
+      "grade": "B",
+      "close": 699.55,
+      "avgScore": 67.79,
+      "swing": {
+        "score": 71.27,
+        "grade": "B",
+        "setup": "pullback",
+        "setupNote": "Within 2.1% of the rising 20 EMA, RSI 60",
+        "trigger": 709.42,
+        "stop": 682.1,
+        "riskPct": 3.85
+      },
+      "positional": {
+        "score": 64.31,
+        "grade": "C",
+        "setup": null,
+        "setupNote": "",
+        "trigger": 747.92,
+        "stop": 627.57,
+        "riskPct": 16.09
+      },
+      "trigger": 709.42,
+      "stop": 682.1,
+      "riskPct": 3.85,
+      "target": 751.64,
+      "rr": 1.55,
+      "swingComponents": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 20,
+          "max": 20,
+          "note": "100% of 26 weeks above 10w; all checks pass"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 11.94,
+          "max": 15,
+          "note": "+8.3% vs Nifty, +13.9% vs Consumer Cyclical"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 4.74,
+          "max": 10,
+          "note": "Consumer Cyclical -1.3% vs Nifty, 54% above 50-DMA; weak: sector lagging Nifty"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 12.33,
+          "max": 25,
+          "note": "pullback: Within 2.1% of the rising 20 EMA, RSI 60"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 12.34,
+          "max": 15,
+          "note": "up-day volume 1.8×, up/down 2.75, delivery 56% vs 53% avg; all checks pass"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 3.97,
+          "max": 5,
+          "note": "sales growth +33%, earnings growth +20%, ROE 7%, op. margin 42%, D/E 0.28"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 5.95,
+          "max": 10,
+          "note": "3.9% risk, 1.5R to 52-week high + 1%; weak: 1.5R to target"
+        }
+      ],
+      "firstSeen": "2026-12-08",
+      "daysListed": 1
+    },
+    {
+      "rank": 17,
+      "symbol": "MAHABANK",
+      "name": "Bank of Maharashtra",
+      "sector": "Financial Services",
+      "marketCapCr": 77008,
+      "grade": "B",
+      "close": 100.12,
+      "avgScore": 67.28,
+      "swing": {
+        "score": 70.74,
+        "grade": "B",
+        "setup": "consolidation",
+        "setupNote": "10-day range 9.4% wide, 1.3% below the 20-day high",
+        "trigger": 102.86,
+        "stop": 97.67,
+        "riskPct": 5.04
+      },
+      "positional": {
+        "score": 63.81,
+        "grade": "C",
+        "setup": null,
+        "setupNote": "",
+        "trigger": 101.93,
+        "stop": 88.31,
+        "riskPct": 13.36
+      },
+      "trigger": 102.86,
+      "stop": 97.67,
+      "riskPct": 5.04,
+      "target": 118.43,
+      "rr": 3,
+      "swingComponents": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 18.99,
+          "max": 20,
+          "note": "62% of 26 weeks above 10w; weak: consistent weekly trend"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 13.3,
+          "max": 15,
+          "note": "+10.0% vs Nifty, +18.0% vs Financial Services"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 4.33,
+          "max": 10,
+          "note": "Financial Services -2.7% vs Nifty, 53% above 50-DMA; weak: sector lagging Nifty"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 11.89,
+          "max": 25,
+          "note": "consolidation: 10-day range 9.4% wide, 1.3% below the 20-day high"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 10.36,
+          "max": 15,
+          "note": "up-day volume 1.5×, up/down 2.50, delivery 47% vs 44% avg; weak: delivery 47%"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 5,
+          "max": 5,
+          "note": "sales growth +33%, earnings growth +28%, ROE 23%, op. margin 56%"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 6.87,
+          "max": 10,
+          "note": "5.0% risk, 3.0R to blue-sky 3R target; weak: 2.7% to trigger"
+        }
+      ],
+      "firstSeen": "2026-12-08",
+      "daysListed": 1
+    },
+    {
+      "rank": 18,
+      "symbol": "UNOMINDA",
+      "name": "Uno Minda Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 82751,
+      "grade": "B",
+      "close": 1433,
+      "avgScore": 66.78,
+      "swing": {
+        "score": 71.16,
+        "grade": "B",
+        "setup": "consolidation",
+        "setupNote": "10-day range 7.6% wide, 0.9% below the 20-day high",
+        "trigger": 1459.41,
+        "stop": 1401.54,
+        "riskPct": 3.97
+      },
+      "positional": {
+        "score": 62.39,
+        "grade": "C",
+        "setup": null,
+        "setupNote": "",
+        "trigger": 1453.53,
+        "stop": 1262.31,
+        "riskPct": 13.16
+      },
+      "trigger": 1459.41,
+      "stop": 1401.54,
+      "riskPct": 3.97,
+      "target": 1633.01,
+      "rr": 3,
+      "swingComponents": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 19.32,
+          "max": 20,
+          "note": "69% of 26 weeks above 10w; all checks pass"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 9.4,
+          "max": 15,
+          "note": "+5.3% vs Nifty, +10.9% vs Consumer Cyclical"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 4.74,
+          "max": 10,
+          "note": "Consumer Cyclical -1.3% vs Nifty, 54% above 50-DMA; weak: sector lagging Nifty"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 14.07,
+          "max": 25,
+          "note": "consolidation: 10-day range 7.6% wide, 0.9% below the 20-day high"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 11.18,
+          "max": 15,
+          "note": "up-day volume 2.3×, up/down 2.79, delivery 41% vs 50% avg; weak: delivery 41%"
         },
         {
           "key": "fundamentals",
           "label": "Fundamental health",
           "points": 4.28,
           "max": 5,
-          "note": "sales growth +36%, earnings growth +81%, ROE 15%, op. margin 12%, D/E 0.26"
+          "note": "sales growth +38%, earnings growth +38%, ROE 19%, op. margin 8%, D/E 0.37"
         },
         {
           "key": "riskReward",
           "label": "Risk/reward",
-          "points": 8.2,
+          "points": 8.17,
           "max": 10,
-          "note": "3.8% risk, 3.0R to blue-sky 3R target; all checks pass"
+          "note": "4.0% risk, 3.0R to blue-sky 3R target; all checks pass"
         }
       ],
-      "firstSeen": "2026-12-07",
+      "firstSeen": "2026-12-08",
+      "daysListed": 1
+    },
+    {
+      "rank": 19,
+      "symbol": "VIJAYA",
+      "name": "Vijaya Diagnostic Centre Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 16888,
+      "grade": "B",
+      "close": 1639.5,
+      "avgScore": 66.69,
+      "swing": {
+        "score": 70.27,
+        "grade": "B",
+        "setup": "consolidation",
+        "setupNote": "10-day range 8.3% wide, 1.2% below the 20-day high, NR7",
+        "trigger": 1663.02,
+        "stop": 1571.25,
+        "riskPct": 5.52
+      },
+      "positional": {
+        "score": 63.1,
+        "grade": "C",
+        "setup": null,
+        "setupNote": "",
+        "trigger": 1645.99,
+        "stop": 1419.15,
+        "riskPct": 13.78
+      },
+      "trigger": 1663.02,
+      "stop": 1571.25,
+      "riskPct": 5.52,
+      "target": 1938.34,
+      "rr": 3,
+      "swingComponents": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 19.32,
+          "max": 20,
+          "note": "69% of 26 weeks above 10w; all checks pass"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 7.27,
+          "max": 15,
+          "note": "+3.7% vs Nifty, +6.7% vs Healthcare"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 7.88,
+          "max": 10,
+          "note": "Healthcare +2.0% vs Nifty, 66% above 50-DMA; all checks pass"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 18.37,
+          "max": 25,
+          "note": "consolidation: 10-day range 8.3% wide, 1.2% below the 20-day high, NR7"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 5.31,
+          "max": 15,
+          "note": "up-day volume 0.4×, up/down 3.81, delivery 41% vs 45% avg; weak: up-day volume 0.4×, delivery 41%"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 4.85,
+          "max": 5,
+          "note": "sales growth +27%, earnings growth +37%, ROE 21%, op. margin 32%, D/E 0.48"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 7.27,
+          "max": 10,
+          "note": "5.5% risk, 3.0R to blue-sky 3R target; weak: 5.5% risk"
+        }
+      ],
+      "firstSeen": "2026-12-08",
+      "daysListed": 1
+    },
+    {
+      "rank": 20,
+      "symbol": "COFORGE",
+      "name": "Coforge Limited",
+      "sector": "Technology",
+      "marketCapCr": 100520,
+      "grade": "B",
+      "close": 2268.5,
+      "avgScore": 66.36,
+      "swing": {
+        "score": 71.53,
+        "grade": "B",
+        "setup": "breakout",
+        "setupNote": "Closed 0.7% above the 20-day high on 0.5× volume",
+        "trigger": 2284.26,
+        "stop": 2150.93,
+        "riskPct": 5.84
+      },
+      "positional": {
+        "score": 61.18,
+        "grade": "C",
+        "setup": null,
+        "setupNote": "",
+        "trigger": 2134.32,
+        "stop": 1839.9,
+        "riskPct": 13.79
+      },
+      "trigger": 2284.26,
+      "stop": 2150.93,
+      "riskPct": 5.84,
+      "target": 2684.25,
+      "rr": 3,
+      "swingComponents": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 20,
+          "max": 20,
+          "note": "92% of 26 weeks above 10w; all checks pass"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 10.11,
+          "max": 15,
+          "note": "+6.1% vs Nifty, +12.9% vs Technology"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 5.11,
+          "max": 10,
+          "note": "Technology -0.7% vs Nifty, 54% above 50-DMA; weak: sector lagging Nifty"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 17.8,
+          "max": 25,
+          "note": "breakout: Closed 0.7% above the 20-day high on 0.5× volume"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 6.94,
+          "max": 15,
+          "note": "up-day volume 1.0×, up/down 2.96, delivery 47% vs 48% avg; weak: up-day volume 1.0×, delivery 47%"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 4.11,
+          "max": 5,
+          "note": "sales growth +55%, earnings growth +19%, ROE 13%, op. margin 16%, D/E 0.27"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 7.46,
+          "max": 10,
+          "note": "5.8% risk, 3.0R to blue-sky 3R target; weak: 5.8% risk"
+        }
+      ],
+      "firstSeen": "2026-12-08",
+      "daysListed": 1
+    },
+    {
+      "rank": 21,
+      "symbol": "UNIONBANK",
+      "name": "Union Bank of India",
+      "sector": "Financial Services",
+      "marketCapCr": 161985,
+      "grade": "B",
+      "close": 212.2,
+      "avgScore": 65.86,
+      "swing": {
+        "score": 71.45,
+        "grade": "B",
+        "setup": "pullback",
+        "setupNote": "Within 2.7% of the rising 20 EMA, RSI 54",
+        "trigger": 218.77,
+        "stop": 208.39,
+        "riskPct": 4.74
+      },
+      "positional": {
+        "score": 60.26,
+        "grade": "C",
+        "setup": null,
+        "setupNote": "",
+        "trigger": 219.84,
+        "stop": 194.52,
+        "riskPct": 11.52
+      },
+      "trigger": 218.77,
+      "stop": 208.39,
+      "riskPct": 4.74,
+      "target": 249.91,
+      "rr": 3,
+      "swingComponents": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 19.32,
+          "max": 20,
+          "note": "69% of 26 weeks above 10w; all checks pass"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 11.64,
+          "max": 15,
+          "note": "+8.0% vs Nifty, +16.0% vs Financial Services"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 4.33,
+          "max": 10,
+          "note": "Financial Services -2.7% vs Nifty, 53% above 50-DMA; weak: sector lagging Nifty"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 12.19,
+          "max": 25,
+          "note": "pullback: Within 2.7% of the rising 20 EMA, RSI 54"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 12.67,
+          "max": 15,
+          "note": "up-day volume 2.4×, up/down 3.35, delivery 50% vs 48% avg; weak: delivery 50%"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 4.42,
+          "max": 5,
+          "note": "sales growth +16%, earnings growth +29%, ROE 16%, op. margin 43%"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 6.88,
+          "max": 10,
+          "note": "4.7% risk, 3.0R to blue-sky 3R target; weak: 3.1% to trigger"
+        }
+      ],
+      "firstSeen": "2026-12-08",
       "daysListed": 1
     }
   ]
