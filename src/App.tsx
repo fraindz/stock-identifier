@@ -210,6 +210,12 @@ function App() {
 
   return (
     <main className="page">
+      <div className="follow-bar">
+        <span>Enjoying the screens? Follow along for updates and trade ideas.</span>
+        <a href="https://x.com/candleandcarry" target="_blank" rel="noreferrer">
+          Follow @candleandcarry on X
+        </a>
+      </div>
       <nav className="tabs">
         {topTabs.map((p) => (
           <a key={p.path} href={p.path} aria-current={p === page ? 'page' : undefined}>
