@@ -19,7 +19,7 @@ export const openR = (t: TrackedTrade) => {
   return t.partialBooked ? 1 + 0.5 * r : r
 }
 
-// Capital and risk-per-trade inputs, shared with the Top 10 page.
+// Capital and risk-per-trade inputs on the Top 10 page, kept between visits.
 export const readStored = (key: string, fallback: string) => {
   try {
     return window.localStorage.getItem(key) ?? fallback

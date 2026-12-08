@@ -1,7 +1,7 @@
 import { useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { formatDay, inr, signed, toneOf } from './format'
 import { RegimeBanner } from './TradeParts'
-import { openR, readStored, rText, store } from './tracking'
+import { openR, rText } from './tracking'
 import type { HotlistData, HotStock, Portfolio, TrackedTrade, TrackerData } from './types'
 
 function OrderStatus({ trade }: { trade: TrackedTrade | undefined }) {
@@ -34,13 +34,6 @@ function GradeCell({ levels }: { levels: HotStock['swing'] }) {
 }
 
 export default function HotlistPage({ data, tracker, portfolio }: { data: HotlistData; tracker: TrackerData | null; portfolio: Portfolio | null }) {
-  const [capital, setCapital] = useState(() => readStored('topTenCapital', ''))
-  const [riskPct, setRiskPct] = useState(() => readStored('topTenRiskPct', '1'))
-  // Half the usual risk outside a risk-on market.
-  const regimeFactor = data.regime.regime === 'risk-on' ? 1 : 0.5
-  const riskBudget = (Number(capital) || 0) * ((Number(riskPct) || 0) / 100) * regimeFactor
-  const qty = (s: HotStock) => (riskBudget > 0 ? inr.format(Math.floor(riskBudget / (s.trigger - s.stop))) : '—')
-
   const openTrades = useMemo(
     () => new Map((tracker?.trades ?? []).filter((t) => t.mode === 'hotlist' && (t.status === 'watch' || t.status === 'active')).map((t) => [t.symbol, t])),
     [tracker],
@@ -71,42 +64,6 @@ export default function HotlistPage({ data, tracker, portfolio }: { data: Hotlis
         </>
       )}
 
-      <div className="controls">
-        <label>
-          Capital (₹){' '}
-          <input
-            type="number"
-            min="0"
-            inputMode="numeric"
-            placeholder="e.g. 1000000"
-            value={capital}
-            onChange={(e) => {
-              setCapital(e.target.value)
-              store('topTenCapital', e.target.value)
-            }}
-          />
-        </label>
-        <label>
-          Risk per trade %{' '}
-          <input
-            type="number"
-            min="0"
-            step="0.25"
-            value={riskPct}
-            onChange={(e) => {
-              setRiskPct(e.target.value)
-              store('topTenRiskPct', e.target.value)
-            }}
-          />
-        </label>
-        {riskBudget > 0 && (
-          <span className="meta">
-            Risk per trade: ₹{inr.format(riskBudget)}
-            {regimeFactor < 1 && ' (halved: market not risk-on)'}
-          </span>
-        )}
-      </div>
-
       <div className="table-wrap">
         <table>
           <thead>
@@ -121,7 +78,6 @@ export default function HotlistPage({ data, tracker, portfolio }: { data: Hotlis
               <th className="num">Stop</th>
               <th className="num">Target</th>
               <th className="num">R:R</th>
-              <th className="num">Qty</th>
               <th>Order</th>
               <th className="num">Listed</th>
               <th>Sector</th>
@@ -155,7 +111,6 @@ export default function HotlistPage({ data, tracker, portfolio }: { data: Hotlis
                 </td>
                 <td className="num">{inr.format(s.target)}</td>
                 <td className="num">{s.rr.toFixed(1)}R</td>
-                <td className="num">{qty(s)}</td>
                 <td>
                   <OrderStatus trade={openTrades.get(s.symbol)} />
                 </td>
@@ -165,7 +120,7 @@ export default function HotlistPage({ data, tracker, portfolio }: { data: Hotlis
             ))}
             {stocks.length === 0 && (
               <tr>
-                <td colSpan={14} className="empty">
+                <td colSpan={13} className="empty">
                   Nothing qualifies today. That's normal in a weak market: wait rather than lower the bar.
                 </td>
               </tr>
@@ -180,7 +135,7 @@ export default function HotlistPage({ data, tracker, portfolio }: { data: Hotlis
         above, stop and target are the swing levels (target = the nearer of the 52-week high + 1% and 3R). Bought trades are
         managed with the positional rules, so a winner can run past the target: stop to entry at +1R, half booked at +2R, the rest trailing the 3-week low. Calls that are no longer valid are removed
         automatically: a pending call is cancelled when the stock drops off the hotlist and expires after 5 trading days.
-        Qty = risk per trade ÷ (buy above − stop). Every hotlist signal is recorded in the Grade tracker.
+        Every hotlist signal is recorded in the Grade tracker.
       </p>
     </>
   )
