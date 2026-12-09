@@ -10,7 +10,7 @@ import CandidatesPage from './CandidatesPage'
 import QualityPage from './QualityPage'
 import TrackerPage from './TrackerPage'
 import HotlistPage from './HotlistPage'
-import { EmailSignup, UnsubscribeNotice } from './EmailSignup'
+import { EmailSignup, SubscriptionNotice } from './EmailSignup'
 import { emptyHistory, loadHistory, previousList, saveList, type History } from './history'
 import type { BreakoutData, CandidatesData, Portfolio, PullbackData, QualityData, TrackerData, HotlistData, ScreenerData, SectorData, SwingData, Trend } from './types'
 import './App.css'
@@ -218,7 +218,7 @@ function App() {
         </a>
         <EmailSignup />
       </div>
-      <UnsubscribeNotice />
+      <SubscriptionNotice />
       <nav className="tabs">
         {topTabs.map((p) => (
           <a key={p.path} href={p.path} aria-current={p === page ? 'page' : undefined}>

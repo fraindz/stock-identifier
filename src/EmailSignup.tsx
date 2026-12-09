@@ -1,16 +1,27 @@
-import { deleteDoc, doc, serverTimestamp, setDoc } from 'firebase/firestore'
 import { useEffect, useRef, useState } from 'react'
-import { db } from './history'
 
-const COLLECTION = 'emailSubscribers'
+// Sign-up, confirmation and unsubscribing all go through the `api` Cloud Function (functions/),
+// served on this site at /api/*. The browser has no access to the subscriber list itself.
+async function callApi(route: 'subscribe' | 'confirm' | 'unsubscribe', body: Record<string, string>) {
+  const res = await fetch(`/api/${route}`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(body),
+  })
+  if (res.ok) return
+  const error = await res
+    .json()
+    .then((j: { error?: string }) => j.error)
+    .catch(() => undefined)
+  throw new Error(error ?? 'Something went wrong. Please try again.')
+}
+
 const EMAIL = /^[^@\s]+@[^@\s]+\.[^@\s]+$/
-
-// A random 32-character id: it is the subscriber's unsubscribe token, so it must not be guessable.
-const newId = () => crypto.randomUUID().replaceAll('-', '')
 
 type Status = { kind: 'idle' } | { kind: 'saving' } | { kind: 'done' } | { kind: 'error'; message: string }
 
 // "Remind on email" button for the follow bar: signs a visitor up for the daily hotlist email.
+// They get it only after confirming their address from the email this sends.
 export function EmailSignup() {
   const [open, setOpen] = useState(false)
   const [email, setEmail] = useState('')
@@ -39,11 +50,11 @@ export function EmailSignup() {
     }
     setStatus({ kind: 'saving' })
     try {
-      await setDoc(doc(db, COLLECTION, newId()), { email: value, createdAt: serverTimestamp() })
+      await callApi('subscribe', { email: value })
       setStatus({ kind: 'done' })
       setEmail('')
-    } catch {
-      setStatus({ kind: 'error', message: 'Could not sign you up. Please try again.' })
+    } catch (err) {
+      setStatus({ kind: 'error', message: (err as Error).message })
     }
   }
 
@@ -55,7 +66,10 @@ export function EmailSignup() {
       {open && (
         <form className="email-popover" onSubmit={submit}>
           {status.kind === 'done' ? (
-            <p>You're in. The hotlist will reach your inbox at 08:00 IST every trading day.</p>
+            <p>
+              Almost there. Open the email we just sent and confirm your address. If you don't see it in a minute, check
+              your spam folder.
+            </p>
           ) : (
             <>
               <label htmlFor="email-signup-input">Get the hotlist stocks by email at 08:00 IST every trading day.</label>
@@ -83,18 +97,34 @@ export function EmailSignup() {
   )
 }
 
-// The unsubscribe link in each email opens the site with ?unsubscribe=<id>.
-export function UnsubscribeNotice() {
-  const [id] = useState(() => new URLSearchParams(window.location.search).get('unsubscribe'))
-  const [message, setMessage] = useState<string | null>(id ? 'Unsubscribing…' : null)
+// The links in the emails open the site with ?confirm=<id> or ?unsubscribe=<id>. The page makes the
+// change with a POST, so mail scanners that open every link don't confirm or unsubscribe anyone.
+export function SubscriptionNotice() {
+  const [request] = useState(() => {
+    const params = new URLSearchParams(window.location.search)
+    for (const action of ['confirm', 'unsubscribe'] as const) {
+      const id = params.get(action)
+      if (id) return { action, id }
+    }
+    return null
+  })
+  const [message, setMessage] = useState<string | null>(
+    request && (request.action === 'confirm' ? 'Confirming your email…' : 'Unsubscribing…'),
+  )
 
   useEffect(() => {
-    if (!id) return
-    deleteDoc(doc(db, COLLECTION, id))
-      .then(() => setMessage("You're unsubscribed from the daily hotlist email."))
-      .catch(() => setMessage('Could not unsubscribe you. Please try the link again.'))
+    if (!request) return
+    callApi(request.action, { id: request.id })
+      .then(() =>
+        setMessage(
+          request.action === 'confirm'
+            ? "You're subscribed. The hotlist will reach your inbox at 08:00 IST every trading day."
+            : "You're unsubscribed from the daily hotlist email.",
+        ),
+      )
+      .catch((err: Error) => setMessage(err.message))
       .finally(() => window.history.replaceState(null, '', window.location.pathname + window.location.hash))
-  }, [id])
+  }, [request])
 
   return message && <p className="notice">{message}</p>
 }

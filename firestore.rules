@@ -12,18 +12,9 @@ service cloud.firestore {
         request.resource.data.symbols is list &&
         request.resource.data.symbols.size() <= 2000;
     }
-    // Daily hotlist email. Anyone can subscribe; nobody can read the list from the browser.
-    // The document id is a random token that only its subscriber receives (in each email),
-    // so knowing it is what lets someone unsubscribe.
-    match /emailSubscribers/{id} {
-      allow create: if
-        id.size() >= 32 &&
-        request.resource.data.keys().hasOnly(['email', 'createdAt']) &&
-        request.resource.data.email is string &&
-        request.resource.data.email.size() <= 254 &&
-        request.resource.data.email.matches('^[^@\\s]+@[^@\\s]+\\.[^@\\s]+$') &&
-        request.resource.data.createdAt == request.time;
-      allow delete: if true;
-    }
+    // Daily hotlist email: emailSubscribers and emailRuns. Nothing in the browser may read or write
+    // them; sign-up, confirmation and unsubscribing go through the `api` Cloud Function (functions/),
+    // and the daily send runs with a service account. Both bypass these rules, and every other client
+    // falls through to the default deny.
   }
 }

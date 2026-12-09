@@ -17,7 +17,8 @@
     "test:hotlist": "tsx --test scripts/hotlist.test.ts",
     "test:social": "tsx --test scripts/social.test.ts",
     "post:hotlist": "tsx scripts/post-hotlist.ts",
-    "email:hotlist": "tsx scripts/email-hotlist.ts"
+    "email:hotlist": "tsx scripts/email-hotlist.ts",
+    "deploy:functions": "npx -y firebase-tools@latest deploy --only functions,firestore:rules --project stock-identifier"
   },
   "dependencies": {
     "firebase": "^13.2.0",
