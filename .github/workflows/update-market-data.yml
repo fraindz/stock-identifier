@@ -5,7 +5,7 @@ on:
   # scheduled jobs 7-10 hours late, and runs after midnight IST got day-old bars from Yahoo.
   #   16:35 and 16:50 IST, Monday-Friday: daily update, done by 17:00 (the second is a retry).
   #   08:45 IST Saturday: weekly Top 10 review on Friday's completed candle.
-  # The last step schedules the hotlist on X for 08:00 IST the next trading morning, through
+  # The last step schedules one hotlist post on X for 08:00 IST the next trading morning, through
   # Buffer's own scheduler, so it doesn't depend on when this workflow runs. The hotlist email
   # goes out at the same time, scheduled through Resend.
   workflow_dispatch:
@@ -74,8 +74,8 @@ jobs:
           channelId: live
 
       # Schedules the hotlist on X (@candleandcarry) through Buffer for 08:00 IST the next
-      # trading morning. Skips when that morning's post is already in Buffer, so the 16:50
-      # retry and Saturday's weekly run don't post twice.
+      # trading morning: one post with the top names. Skips when a hotlist post is already in
+      # Buffer for that day, so the 16:50 retry and Saturday's weekly run don't post twice.
       - name: Schedule hotlist post on X
         run: npx tsx scripts/post-hotlist.ts
         env:

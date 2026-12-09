@@ -1,7 +1,7 @@
 // Run: npm run test:social
 import assert from 'node:assert/strict'
 import { test } from 'node:test'
-import { buildEmail, buildThread, candidates, nextMorning, X_LIMIT, xLength } from './social'
+import { buildEmail, buildPost, candidates, MAX_NAMES, nextMorning, X_LIMIT, xLength } from './social'
 
 const hot = (symbol: string, setupNote = 'Closed 1.7% above the 20-day high on 1.3× volume') => ({
   symbol,
@@ -36,13 +36,24 @@ test('counts X weights: URLs as 23, rupee and emoji as 2', () => {
   assert.equal(xLength('🧵'), 2)
 })
 
-test('one header plus one post per stock, all within the limit', () => {
-  const thread = buildThread([hot('A'), hot('B', 'x'.repeat(400))], '2026-12-07', { regime: 'caution' })
-  assert.equal(thread.length, 3)
-  assert.match(thread[0], /2 NSE stocks/)
-  assert.match(thread[2], /^2\/2 \$B/)
-  assert.match(thread[2], /…/)
-  for (const t of thread) assert.ok(xLength(t) <= X_LIMIT, `${xLength(t)}: ${t}`)
+test('one post with the top names in order, the rest counted, within the limit', () => {
+  const stocks = ['AAA', 'BBB', 'CCC', 'DDD', 'EEE', 'FFF', 'GGG'].map((s) => hot(s))
+  const post = buildPost(stocks, '2026-12-07', { regime: 'caution' })
+  assert.ok(xLength(post) <= X_LIMIT, `${xLength(post)}: ${post}`)
+  assert.match(post, /^Hotlist for Tue, 8 Dec: top NSE picks/)
+  assert.match(post, /\(size down\)/)
+  const shown = [...post.matchAll(/\$([A-Z]+) above/g)].map((m) => m[1])
+  assert.equal(shown.length, MAX_NAMES, shown.join(','))
+  assert.deepEqual(shown, stocks.slice(0, shown.length).map((s) => s.symbol))
+  assert.match(post, new RegExp(`\\+${stocks.length - shown.length} more`))
+})
+
+test('lists every name when few, with no "more" line', () => {
+  const post = buildPost([hot('AAA'), hot('BBB')], '2026-12-07', { regime: 'risk-on' })
+  assert.match(post, /\$AAA/)
+  assert.match(post, /\$BBB/)
+  assert.doesNotMatch(post, /more\./)
+  assert.doesNotMatch(post, /size down/)
 })
 
 test('email lists every stock, escapes HTML and carries the unsubscribe link', () => {

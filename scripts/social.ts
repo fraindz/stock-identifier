@@ -1,4 +1,4 @@
-// Formats the hotlist as an X (Twitter) thread for the morning post. Pure functions only;
+// Formats the hotlist as the single X (Twitter) morning post. Pure functions only;
 // post-hotlist.ts reads the files and talks to Buffer.
 import type { HotStock } from './hotlist'
 
@@ -48,34 +48,30 @@ export function nextMorning(asOf: string): Date {
 
 const dayLabel = (d: Date) => d.toLocaleDateString('en-IN', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'Asia/Kolkata' })
 
-function stockPost(s: Hot, i: number, total: number): string {
-  const lines = [
-    `${i + 1}/${total} $${s.symbol} · ${s.sector} · Grade ${s.grade}`,
-    '',
-    `Buy above ${price(s.trigger)}`,
-    `Stop ${price(s.stop)} (${s.riskPct.toFixed(1)}% risk)`,
-    `Target ${price(s.target)} · ${s.rr.toFixed(1)}R`,
-  ]
-  const setup = s.swing.setup ? `Setup: ${s.swing.setup}${s.swing.setupNote ? `. ${s.swing.setupNote}` : ''}` : ''
-  if (!setup) return lines.join('\n')
-  // The setup note is the only part long enough to break the limit: trim it if needed.
-  const room = X_LIMIT - xLength([...lines, '', ''].join('\n'))
-  let note = setup
-  while (xLength(note) > room) note = `${note.slice(0, note.length - 2).trimEnd()}…`
-  return [...lines.slice(0, 2), note, '', ...lines.slice(2)].join('\n')
-}
+// One post a day: the top names (the hotlist is sorted best first), as many as fit up to
+// MAX_NAMES, and a link to the site for the rest and the full entry, stop and target.
+export const MAX_NAMES = 5
+export const POST_PREFIX = 'Hotlist for'
 
-export function buildThread(stocks: Hot[], asOf: string, regime: { regime: string }): string[] {
+export function buildPost(stocks: Hot[], asOf: string, regime: { regime: string }): string {
   const when = dayLabel(nextMorning(asOf))
-  const header = [
-    `Hotlist for ${when}: ${stocks.length} NSE ${stocks.length === 1 ? 'stock' : 'stocks'} strong on both the daily and weekly charts.`,
-    '',
-    `Market: ${regime.regime}${regime.regime === 'risk-on' ? '' : ' (size down)'}. Entry, stop and target for each below 🧵`,
-    '',
-    `Full screen: ${SITE_URL}`,
-    'Not investment advice. Do your own research.',
-  ].join('\n')
-  return [header, ...stocks.map((s, i) => stockPost(s, i, stocks.length))]
+  const market = `${regime.regime}${regime.regime === 'risk-on' ? '' : ' (size down)'}`
+  const compose = (n: number) => {
+    const rest = stocks.length - n
+    return [
+      `${POST_PREFIX} ${when}: top NSE picks, strong on daily + weekly charts. Market: ${market}.`,
+      '',
+      ...stocks.slice(0, n).map((s) => `$${s.symbol} above ${price(s.trigger)}`),
+      '',
+      `${rest > 0 ? `+${rest} more. ` : ''}Entry, stop and target: ${SITE_URL}`,
+      'Not investment advice.',
+    ].join('\n')
+  }
+  for (let n = Math.min(MAX_NAMES, stocks.length); n > 1; n--) {
+    const post = compose(n)
+    if (xLength(post) <= X_LIMIT) return post
+  }
+  return compose(1)
 }
 
 // The same hotlist as a daily email. The unsubscribe URL is per subscriber.

@@ -1,10 +1,10 @@
-// Schedules the hotlist as an X thread through Buffer, for 08:00 IST on the next trading morning.
-// Runs at the end of the daily market data workflow. Safe to run again: it skips when a post is
-// already scheduled (or sent) for that morning.
+// Schedules one X post with the top hotlist names through Buffer, for 08:00 IST on the next
+// trading morning. Runs at the end of the daily market data workflow. At most one a day: it
+// skips when a hotlist post is already scheduled (or sent) for any time that IST day.
 //   BUFFER_API_KEY=... npx tsx scripts/post-hotlist.ts            schedule it
-//   npx tsx scripts/post-hotlist.ts --dry-run                     print the thread only
+//   npx tsx scripts/post-hotlist.ts --dry-run                     print the post only
 import { readFile } from 'node:fs/promises'
-import { buildThread, candidates, nextMorning, X_LIMIT, xLength } from './social'
+import { buildPost, candidates, nextMorning, POST_PREFIX, X_LIMIT, xLength } from './social'
 
 const API = 'https://api.buffer.com'
 const dryRun = process.argv.includes('--dry-run')
@@ -18,13 +18,11 @@ if (stocks.length === 0) {
   console.log(`Hotlist ${hotlist.asOf}: no candidates, nothing to post`)
   process.exit(0)
 }
-const thread = buildThread(stocks, hotlist.asOf, hotlist.regime)
-const tooLong = thread.filter((t) => xLength(t) > X_LIMIT)
-if (tooLong.length) throw new Error(`Post over ${X_LIMIT} characters:\n${tooLong.join('\n---\n')}`)
+const post = buildPost(stocks, hotlist.asOf, hotlist.regime)
+if (xLength(post) > X_LIMIT) throw new Error(`Post over ${X_LIMIT} characters:\n${post}`)
 
 if (dryRun) {
-  console.log(`Would schedule for ${dueAt.toISOString()}:\n`)
-  for (const t of thread) console.log(`${t}\n[${xLength(t)} chars]\n---`)
+  console.log(`Would schedule for ${dueAt.toISOString()}:\n\n${post}\n[${xLength(post)} chars]`)
   process.exit(0)
 }
 if (dueAt.getTime() < Date.now()) {
@@ -60,19 +58,23 @@ const wanted = process.env.BUFFER_CHANNEL_ID
 const channel = channels.find((c) => (wanted ? c.id === wanted : c.service === 'twitter' && !c.isDisconnected))
 if (!channel) throw new Error(`No connected X channel in Buffer (found: ${channels.map((c) => `${c.service}:${c.name}`).join(', ') || 'none'})`)
 
-// The 16:35 run and its 16:50 retry (and Saturday's weekly run) all reach this point for the same morning.
-const window = { start: new Date(dueAt.getTime() - 60_000).toISOString(), end: new Date(dueAt.getTime() + 60_000).toISOString() }
-const existing = await gql<{ posts: { edges: { node: { id: string; status: string } }[] } }>(
+// The 16:35 run and its 16:50 retry (and Saturday's weekly run) all reach this point for the same
+// morning. Look across that whole IST day, not just 08:00, so the cap holds even if the time moves.
+const IST_MS = 5.5 * 3600_000
+const dayStart = Math.floor((dueAt.getTime() + IST_MS) / 86_400_000) * 86_400_000 - IST_MS
+const window = { start: new Date(dayStart).toISOString(), end: new Date(dayStart + 86_400_000 - 1).toISOString() }
+const existing = await gql<{ posts: { edges: { node: { id: string; status: string; text: string | null } }[] } }>(
   `query ($org: OrganizationId!, $channel: ChannelId!, $start: DateTime, $end: DateTime) {
-    posts(first: 5, input: { organizationId: $org, filter: { channelIds: [$channel], dueAt: { start: $start, end: $end } } }) {
-      edges { node { id status } }
+    posts(first: 50, input: { organizationId: $org, filter: { channelIds: [$channel], dueAt: { start: $start, end: $end } } }) {
+      edges { node { id status text } }
     }
   }`,
   { org: channel.organizationId, channel: channel.id, ...window },
 )
-if (existing.posts.edges.length) {
-  const { id, status } = existing.posts.edges[0].node
-  console.log(`Hotlist ${hotlist.asOf}: already in Buffer for ${dueAt.toISOString()} (post ${id}, ${status}), skipping`)
+const already = existing.posts.edges.find(({ node }) => node.text?.startsWith(POST_PREFIX))
+if (already) {
+  const { id, status } = already.node
+  console.log(`Hotlist ${hotlist.asOf}: a hotlist post is already in Buffer for that day (post ${id}, ${status}), skipping`)
   process.exit(0)
 }
 
@@ -86,15 +88,14 @@ const result = await gql<{ createPost: { post?: { id: string; status: string }; 
   {
     input: {
       channelId: channel.id,
-      text: thread[0],
+      text: post,
       schedulingType: 'automatic',
       mode: 'customScheduled',
       dueAt: dueAt.toISOString(),
       assets: [],
       needsApproval: false,
-      metadata: { twitter: { thread: thread.map((text) => ({ text })) } },
     },
   },
 )
 if (!result.createPost.post) throw new Error(`Buffer refused the post: ${result.createPost.message}`)
-console.log(`Hotlist ${hotlist.asOf}: ${thread.length}-post thread scheduled on @${channel.name} for ${dueAt.toISOString()} (post ${result.createPost.post.id})`)
+console.log(`Hotlist ${hotlist.asOf}: post scheduled on @${channel.name} for ${dueAt.toISOString()} (post ${result.createPost.post.id})`)
