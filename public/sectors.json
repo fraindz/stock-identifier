@@ -1,1119 +1,19 @@
 {
-  "generatedAt": "2026-12-11T16:55:18.272Z",
+  "generatedAt": "2026-12-12T08:48:09.093Z",
   "weeks": {
-    "currentWeek": {
+    "currentWeek": null,
+    "lastWeek": {
       "start": "2026-12-07",
       "end": "2026-12-11"
-    },
-    "lastWeek": {
-      "start": "2026-11-30",
-      "end": "2026-12-04"
     }
   },
-  "universeSize": 1760,
+  "universeSize": 1758,
   "sectors": [
-    {
-      "name": "Healthcare",
-      "universeCount": 154,
-      "oneWeekBreadthPct": 53.25,
-      "lastWeekBreadthPct": 64.94,
-      "stocks": [
-        {
-          "symbol": "DIVISLAB",
-          "name": "Divi's Laboratories Limited",
-          "marketCapCr": 337703
-        },
-        {
-          "symbol": "LAURUSLABS",
-          "name": "Laurus Labs Limited",
-          "marketCapCr": 147181
-        },
-        {
-          "symbol": "CIPLA",
-          "name": "Cipla Limited",
-          "marketCapCr": 120861
-        },
-        {
-          "symbol": "MANKIND",
-          "name": "Mankind Pharma Limited",
-          "marketCapCr": 113367
-        },
-        {
-          "symbol": "MANIPALHOS",
-          "name": "Manipal Health Enterprises Limited",
-          "marketCapCr": 104382
-        },
-        {
-          "symbol": "LUPIN",
-          "name": "Lupin Limited",
-          "marketCapCr": 95127
-        },
-        {
-          "symbol": "GLENMARK",
-          "name": "Glenmark Pharmaceuticals Limited",
-          "marketCapCr": 85221
-        },
-        {
-          "symbol": "FORTIS",
-          "name": "Fortis Healthcare Limited",
-          "marketCapCr": 65576
-        },
-        {
-          "symbol": "ABBOTINDIA",
-          "name": "Abbott India Limited",
-          "marketCapCr": 58106
-        },
-        {
-          "symbol": "ANTHEM",
-          "name": "Anthem Biosciences Limited",
-          "marketCapCr": 57615
-        },
-        {
-          "symbol": "GLAND",
-          "name": "Gland Pharma Limited",
-          "marketCapCr": 54793
-        },
-        {
-          "symbol": "GLAXO",
-          "name": "GlaxoSmithKline Pharmaceuticals Limited",
-          "marketCapCr": 48870
-        },
-        {
-          "symbol": "SAILIFE",
-          "name": "Sai Life Sciences Limited",
-          "marketCapCr": 42796
-        },
-        {
-          "symbol": "NH",
-          "name": "Narayana Hrudayalaya Limited",
-          "marketCapCr": 42720
-        },
-        {
-          "symbol": "WOCKPHARMA",
-          "name": "Wockhardt Limited",
-          "marketCapCr": 37929
-        },
-        {
-          "symbol": "RUBICON",
-          "name": "Rubicon Research Limited",
-          "marketCapCr": 32773
-        },
-        {
-          "symbol": "NEULANDLAB",
-          "name": "Neuland Laboratories Limited",
-          "marketCapCr": 28207
-        },
-        {
-          "symbol": "COHANCE",
-          "name": "Cohance Lifesciences Limited",
-          "marketCapCr": 21930
-        },
-        {
-          "symbol": "JUBLPHARMA",
-          "name": "Jubilant Pharmova Limited",
-          "marketCapCr": 17631
-        },
-        {
-          "symbol": "SUDEEPPHRM",
-          "name": "Sudeep Pharma Limited",
-          "marketCapCr": 17219
-        },
-        {
-          "symbol": "INDGN",
-          "name": "Indegene Limited",
-          "marketCapCr": 16777
-        },
-        {
-          "symbol": "AKUMS",
-          "name": "Akums Drugs and Pharmaceuticals Limited",
-          "marketCapCr": 13787
-        },
-        {
-          "symbol": "RAINBOW",
-          "name": "Rainbow Children's Medicare Limited",
-          "marketCapCr": 13256
-        },
-        {
-          "symbol": "METROPOLIS",
-          "name": "Metropolis Healthcare Limited",
-          "marketCapCr": 12571
-        },
-        {
-          "symbol": "CONCORDBIO",
-          "name": "Concord Biotech Limited",
-          "marketCapCr": 12447
-        },
-        {
-          "symbol": "AARTIPHARM",
-          "name": "Aarti Pharmalabs Limited",
-          "marketCapCr": 10744
-        },
-        {
-          "symbol": "PARASHLTH",
-          "name": "Paras Healthcare Limited",
-          "marketCapCr": 10091
-        },
-        {
-          "symbol": "PGHL",
-          "name": "Procter & Gamble Health Limited",
-          "marketCapCr": 9612
-        },
-        {
-          "symbol": "STAR",
-          "name": "Strides Pharma Science Limited",
-          "marketCapCr": 8938
-        },
-        {
-          "symbol": "SANOFICONR",
-          "name": "Sanofi Consumer Healthcare India Limited",
-          "marketCapCr": 8285
-        },
-        {
-          "symbol": "SANOFI",
-          "name": "Sanofi India Limited",
-          "marketCapCr": 7612
-        },
-        {
-          "symbol": "NEPHROPLUS",
-          "name": "Nephrocare Health Services Limited",
-          "marketCapCr": 6827
-        },
-        {
-          "symbol": "SUPRIYA",
-          "name": "Supriya Lifescience Limited",
-          "marketCapCr": 5718
-        },
-        {
-          "symbol": "ORCHPHARMA",
-          "name": "Orchid Pharma Limited",
-          "marketCapCr": 5653
-        },
-        {
-          "symbol": "SENORES",
-          "name": "Senores Pharmaceuticals Limited",
-          "marketCapCr": 5449
-        },
-        {
-          "symbol": "INNOVACAP",
-          "name": "Innova Captab Limited",
-          "marketCapCr": 5446
-        },
-        {
-          "symbol": "AARTIDRUGS",
-          "name": "Aarti Drugs Limited",
-          "marketCapCr": 5003
-        },
-        {
-          "symbol": "EVONILE",
-          "name": "Evonile Pharma Limited",
-          "marketCapCr": 4962
-        },
-        {
-          "symbol": "ZOTA",
-          "name": "Zota Health Care Limited",
-          "marketCapCr": 4738
-        },
-        {
-          "symbol": "SMSPHARMA",
-          "name": "SMS Pharmaceuticals Limited",
-          "marketCapCr": 4586
-        },
-        {
-          "symbol": "JSLL",
-          "name": "Jeena Sikho Lifecare Limited",
-          "marketCapCr": 3891
-        },
-        {
-          "symbol": "FREDUN",
-          "name": "Fredun Pharmaceuticals Limited",
-          "marketCapCr": 2983
-        },
-        {
-          "symbol": "SYNCOMF",
-          "name": "Syncom Formulations (India) Limited",
-          "marketCapCr": 2585
-        },
-        {
-          "symbol": "INDOCO",
-          "name": "Indoco Remedies Limited",
-          "marketCapCr": 2189
-        },
-        {
-          "symbol": "BPLPHARMA",
-          "name": "Bharat Parenterals Limited",
-          "marketCapCr": 1900
-        },
-        {
-          "symbol": "BETA",
-          "name": "Beta Drugs Limited",
-          "marketCapCr": 1726
-        },
-        {
-          "symbol": "BAFNAPH",
-          "name": "Bafna Pharmaceuticals Limited",
-          "marketCapCr": 1590
-        },
-        {
-          "symbol": "AMRUTANJAN",
-          "name": "Amrutanjan Health Care Limited",
-          "marketCapCr": 1547
-        },
-        {
-          "symbol": "SHALBY",
-          "name": "Shalby Limited",
-          "marketCapCr": 1458
-        },
-        {
-          "symbol": "KOPRAN",
-          "name": "Kopran Limited",
-          "marketCapCr": 1383
-        },
-        {
-          "symbol": "BAJAJHCARE",
-          "name": "Bajaj HealthCare Limited",
-          "marketCapCr": 1150
-        },
-        {
-          "symbol": "SGRL",
-          "name": "Shree Ganesh Remedies Limited",
-          "marketCapCr": 1084
-        },
-        {
-          "symbol": "MAXIND",
-          "name": "Max India Limited",
-          "marketCapCr": 824
-        },
-        {
-          "symbol": "MOMSBELIEF",
-          "name": "RAYS OF BELIEF LIMITED",
-          "marketCapCr": 671
-        },
-        {
-          "symbol": "UNIVPHOTO",
-          "name": "Universus Photo Imagings Limited",
-          "marketCapCr": 597
-        },
-        {
-          "symbol": "HALEOSLABS",
-          "name": "Haleos Labs Limited",
-          "marketCapCr": 565
-        }
-      ]
-    },
-    {
-      "name": "Real Estate",
-      "universeCount": 56,
-      "oneWeekBreadthPct": 64.29,
-      "lastWeekBreadthPct": 50,
-      "stocks": [
-        {
-          "symbol": "PRESTIGE",
-          "name": "Prestige Estates Projects Limited",
-          "marketCapCr": 75765
-        },
-        {
-          "symbol": "OBEROIRLTY",
-          "name": "Oberoi Realty Limited",
-          "marketCapCr": 68648
-        },
-        {
-          "symbol": "SOBHA",
-          "name": "Sobha Limited",
-          "marketCapCr": 13911
-        },
-        {
-          "symbol": "ABREL",
-          "name": "Aditya Birla Real Estate Limited",
-          "marketCapCr": 13558
-        },
-        {
-          "symbol": "EMBDL",
-          "name": "Embassy Developments Limited",
-          "marketCapCr": 7083
-        },
-        {
-          "symbol": "SUNTECK",
-          "name": "Sunteck Realty Limited",
-          "marketCapCr": 4856
-        },
-        {
-          "symbol": "RUSTOMJEE",
-          "name": "Keystone Realtors Limited",
-          "marketCapCr": 4781
-        },
-        {
-          "symbol": "AGIIL",
-          "name": "AGI Infra Limited",
-          "marketCapCr": 4750
-        },
-        {
-          "symbol": "KOLTEPATIL",
-          "name": "Kolte-Patil Developers Limited",
-          "marketCapCr": 4189
-        },
-        {
-          "symbol": "INDIQUBE",
-          "name": "IndiQube Spaces Limited",
-          "marketCapCr": 3773
-        },
-        {
-          "symbol": "HUBTOWN",
-          "name": "Hubtown Limited",
-          "marketCapCr": 3384
-        },
-        {
-          "symbol": "EFCIL",
-          "name": "EFC (I) Limited",
-          "marketCapCr": 2621
-        },
-        {
-          "symbol": "SCILAL",
-          "name": "Shipping Corporation of India Land and Assets Limited",
-          "marketCapCr": 1643
-        },
-        {
-          "symbol": "MIIL",
-          "name": "Meghna Infracon Infrastructure Limited",
-          "marketCapCr": 1596
-        },
-        {
-          "symbol": "PROZONER",
-          "name": "Prozone Realty Limited",
-          "marketCapCr": 929
-        }
-      ]
-    },
-    {
-      "name": "Consumer Defensive",
-      "universeCount": 106,
-      "oneWeekBreadthPct": 50.94,
-      "lastWeekBreadthPct": 54.72,
-      "stocks": [
-        {
-          "symbol": "HINDUNILVR",
-          "name": "Hindustan Unilever Limited",
-          "marketCapCr": 516628
-        },
-        {
-          "symbol": "DMART",
-          "name": "Avenue Supermarts Limited",
-          "marketCapCr": 230600
-        },
-        {
-          "symbol": "MARICO",
-          "name": "Marico Limited",
-          "marketCapCr": 123682
-        },
-        {
-          "symbol": "CUPID",
-          "name": "Cupid Limited",
-          "marketCapCr": 62554
-        },
-        {
-          "symbol": "HATSUN",
-          "name": "Hatsun Agro Product Limited",
-          "marketCapCr": 25073
-        },
-        {
-          "symbol": "GILLETTE",
-          "name": "Gillette India Limited",
-          "marketCapCr": 24058
-        },
-        {
-          "symbol": "ABDL",
-          "name": "Allied Blenders and Distillers Limited",
-          "marketCapCr": 22928
-        },
-        {
-          "symbol": "BALRAMCHIN",
-          "name": "Balrampur Chini Mills Limited",
-          "marketCapCr": 14636
-        },
-        {
-          "symbol": "ZYDUSWELL",
-          "name": "Zydus Wellness Limited",
-          "marketCapCr": 13683
-        },
-        {
-          "symbol": "JYOTHYLAB",
-          "name": "Jyothy Labs Limited",
-          "marketCapCr": 7299
-        },
-        {
-          "symbol": "DODLA",
-          "name": "Dodla Dairy Limited",
-          "marketCapCr": 6474
-        },
-        {
-          "symbol": "TRIVENI",
-          "name": "Triveni Engineering & Industries Limited",
-          "marketCapCr": 5880
-        },
-        {
-          "symbol": "DALMIASUG",
-          "name": "Dalmia Bharat Sugar and Industries Limited",
-          "marketCapCr": 4358
-        },
-        {
-          "symbol": "RENUKA",
-          "name": "Shree Renuka Sugars Limited",
-          "marketCapCr": 4242
-        },
-        {
-          "symbol": "BAJAJHIND",
-          "name": "Bajaj Hindusthan Sugar Limited",
-          "marketCapCr": 4231
-        },
-        {
-          "symbol": "BANARISUG",
-          "name": "Bannari Amman Sugars Limited",
-          "marketCapCr": 3908
-        },
-        {
-          "symbol": "AEROPLANE",
-          "name": "Amir Chand Jagdish Kumar (Exports) Limited",
-          "marketCapCr": 2859
-        },
-        {
-          "symbol": "ADFFOODS",
-          "name": "ADF Foods Limited",
-          "marketCapCr": 2433
-        },
-        {
-          "symbol": "SUNDROP",
-          "name": "Sundrop Brands Limited",
-          "marketCapCr": 2357
-        },
-        {
-          "symbol": "HMAAGRO",
-          "name": "HMA Agro Industries Limited",
-          "marketCapCr": 2001
-        },
-        {
-          "symbol": "AVADHSUGAR",
-          "name": "Avadh Sugar & Energy Limited",
-          "marketCapCr": 1920
-        },
-        {
-          "symbol": "UTTAMSUGAR",
-          "name": "Uttam Sugar Mills Limited",
-          "marketCapCr": 1520
-        },
-        {
-          "symbol": "DHAMPURSUG",
-          "name": "Dhampur Sugar Mills Limited",
-          "marketCapCr": 1257
-        },
-        {
-          "symbol": "DBOL",
-          "name": "Dhampur Bio Organics Limited",
-          "marketCapCr": 1027
-        },
-        {
-          "symbol": "DWARKESH",
-          "name": "Dwarikesh Sugar Industries Limited",
-          "marketCapCr": 925
-        },
-        {
-          "symbol": "MAGADSUGAR",
-          "name": "Magadh Sugar & Energy Limited",
-          "marketCapCr": 838
-        },
-        {
-          "symbol": "SCPL",
-          "name": "Sheetal Cool Products Limited",
-          "marketCapCr": 778
-        },
-        {
-          "symbol": "MUKKA",
-          "name": "Mukka Proteins Limited",
-          "marketCapCr": 776
-        },
-        {
-          "symbol": "HEXAGON",
-          "name": "Hexagon Nutrition Limited",
-          "marketCapCr": 750
-        },
-        {
-          "symbol": "LOTUSCHO",
-          "name": "Lotus Chocolate Company Limited",
-          "marketCapCr": 702
-        },
-        {
-          "symbol": "MAWANASUG",
-          "name": "Mawana Sugars Limited",
-          "marketCapCr": 694
-        },
-        {
-          "symbol": "MGEL",
-          "name": "Mangalam Global Enterprise Limited",
-          "marketCapCr": 662
-        },
-        {
-          "symbol": "DCMSRIND",
-          "name": "DCM Shriram Industries Limited",
-          "marketCapCr": 619
-        },
-        {
-          "symbol": "SHINDL",
-          "name": "Sharat Industries Limited",
-          "marketCapCr": 614
-        },
-        {
-          "symbol": "KNAGRI",
-          "name": "KN Agri Resources Limited",
-          "marketCapCr": 612
-        }
-      ]
-    },
-    {
-      "name": "Industrials",
-      "universeCount": 388,
-      "oneWeekBreadthPct": 47.42,
-      "lastWeekBreadthPct": 56.96,
-      "stocks": [
-        {
-          "symbol": "HAL",
-          "name": "Hindustan Aeronautics Limited",
-          "marketCapCr": 366790
-        },
-        {
-          "symbol": "BEL",
-          "name": "Bharat Electronics Limited",
-          "marketCapCr": 307742
-        },
-        {
-          "symbol": "ABB",
-          "name": "ABB India Limited",
-          "marketCapCr": 155604
-        },
-        {
-          "symbol": "POWERINDIA",
-          "name": "Hitachi Energy India Limited",
-          "marketCapCr": 135723
-        },
-        {
-          "symbol": "SIEMENS",
-          "name": "Siemens Limited",
-          "marketCapCr": 129297
-        },
-        {
-          "symbol": "CGPOWER",
-          "name": "CG Power and Industrial Solutions Limited",
-          "marketCapCr": 123695
-        },
-        {
-          "symbol": "ENRIN",
-          "name": "Siemens Energy India Limited",
-          "marketCapCr": 121401
-        },
-        {
-          "symbol": "CUMMINSIND",
-          "name": "Cummins India Limited",
-          "marketCapCr": 117838
-        },
-        {
-          "symbol": "GVT&D",
-          "name": "GE Vernova T&D India Limited",
-          "marketCapCr": 106413
-        },
-        {
-          "symbol": "BHARATFORG",
-          "name": "Bharat Forge Limited",
-          "marketCapCr": 92945
-        },
-        {
-          "symbol": "SRF",
-          "name": "SRF Limited",
-          "marketCapCr": 79437
-        },
-        {
-          "symbol": "MAZDOCK",
-          "name": "Mazagon Dock Shipbuilders Limited",
-          "marketCapCr": 77368
-        },
-        {
-          "symbol": "INDOMIM",
-          "name": "INDO-MIM Limited",
-          "marketCapCr": 71195
-        },
-        {
-          "symbol": "BDL",
-          "name": "Bharat Dynamics Limited",
-          "marketCapCr": 41891
-        },
-        {
-          "symbol": "TIINDIA",
-          "name": "Tube Investments of India Limited",
-          "marketCapCr": 41465
-        },
-        {
-          "symbol": "PTCIL",
-          "name": "PTC Industries Limited",
-          "marketCapCr": 39555
-        },
-        {
-          "symbol": "ZETWERK",
-          "name": "Zetwerk Manufacturing Businesses Limited",
-          "marketCapCr": 38448
-        },
-        {
-          "symbol": "THERMAX",
-          "name": "Thermax Limited",
-          "marketCapCr": 30118
-        },
-        {
-          "symbol": "COCHINSHIP",
-          "name": "Cochin Shipyard Limited",
-          "marketCapCr": 29583
-        },
-        {
-          "symbol": "ESCORTS",
-          "name": "Escorts Kubota Limited",
-          "marketCapCr": 28325
-        },
-        {
-          "symbol": "JYOTICNC",
-          "name": "Jyoti CNC Automation Limited",
-          "marketCapCr": 27150
-        },
-        {
-          "symbol": "DATAPATTNS",
-          "name": "Data Patterns (India) Limited",
-          "marketCapCr": 26273
-        },
-        {
-          "symbol": "GRSE",
-          "name": "Garden Reach Shipbuilders & Engineers Limited",
-          "marketCapCr": 25465
-        },
-        {
-          "symbol": "KIRLOSENG",
-          "name": "Kirloskar Oil Engines Limited",
-          "marketCapCr": 23825
-        },
-        {
-          "symbol": "MTARTECH",
-          "name": "MTAR Technologies Limited",
-          "marketCapCr": 21896
-        },
-        {
-          "symbol": "INOXINDIA",
-          "name": "INOX India Limited",
-          "marketCapCr": 21277
-        },
-        {
-          "symbol": "GESHIP",
-          "name": "The Great Eastern Shipping Company Limited",
-          "marketCapCr": 21014
-        },
-        {
-          "symbol": "CARBORUNIV",
-          "name": "Carborundum Universal Limited",
-          "marketCapCr": 20745
-        },
-        {
-          "symbol": "BEML",
-          "name": "BEML Limited",
-          "marketCapCr": 19606
-        },
-        {
-          "symbol": "SIGMAADV",
-          "name": "Sigma Advanced Systems Limited",
-          "marketCapCr": 19202
-        },
-        {
-          "symbol": "SHADOWFAX",
-          "name": "Shadowfax Technologies Limited",
-          "marketCapCr": 19026
-        },
-        {
-          "symbol": "ZENTEC",
-          "name": "Zen Technologies Limited",
-          "marketCapCr": 17935
-        },
-        {
-          "symbol": "ELGIEQUIP",
-          "name": "Elgi Equipments Limited",
-          "marketCapCr": 17750
-        },
-        {
-          "symbol": "KAJARIACER",
-          "name": "Kajaria Ceramics Limited",
-          "marketCapCr": 17672
-        },
-        {
-          "symbol": "AZAD",
-          "name": "Azad Engineering Limited",
-          "marketCapCr": 17482
-        },
-        {
-          "symbol": "APOLLO",
-          "name": "Apollo Micro Systems Limited",
-          "marketCapCr": 16116
-        },
-        {
-          "symbol": "GRAPHITE",
-          "name": "Graphite India Limited",
-          "marketCapCr": 15953
-        },
-        {
-          "symbol": "RKFORGE",
-          "name": "Ramkrishna Forgings Limited",
-          "marketCapCr": 15576
-        },
-        {
-          "symbol": "SHREEJISPG",
-          "name": "Shreeji Shipping Global Limited",
-          "marketCapCr": 15045
-        },
-        {
-          "symbol": "CYIENT",
-          "name": "Cyient Limited",
-          "marketCapCr": 14996
-        },
-        {
-          "symbol": "PARAS",
-          "name": "Paras Defence and Space Technologies Limited",
-          "marketCapCr": 12335
-        },
-        {
-          "symbol": "HEGAM",
-          "name": "HEG Advanced Materials Limited",
-          "marketCapCr": 11947
-        },
-        {
-          "symbol": "BLUEDART",
-          "name": "Blue Dart Express Limited",
-          "marketCapCr": 10730
-        },
-        {
-          "symbol": "UNIMECH",
-          "name": "Unimech Aerospace and Manufacturing Limited",
-          "marketCapCr": 9652
-        },
-        {
-          "symbol": "KIRLPNU",
-          "name": "Kirloskar Pneumatic Company Limited",
-          "marketCapCr": 8822
-        },
-        {
-          "symbol": "RAYMOND",
-          "name": "Raymond Limited",
-          "marketCapCr": 8459
-        },
-        {
-          "symbol": "SETL",
-          "name": "Standard Engineering Technology Limited",
-          "marketCapCr": 8149
-        },
-        {
-          "symbol": "AXISCADES",
-          "name": "AXISCADES Technologies Limited",
-          "marketCapCr": 8040
-        },
-        {
-          "symbol": "GREAVESCOT",
-          "name": "Greaves Cotton Limited",
-          "marketCapCr": 7975
-        },
-        {
-          "symbol": "KSHINTL",
-          "name": "KSH International Limited",
-          "marketCapCr": 7475
-        },
-        {
-          "symbol": "SBCL",
-          "name": "Shivalik Bimetal Controls Limited",
-          "marketCapCr": 7277
-        },
-        {
-          "symbol": "PRECWIRE",
-          "name": "Precision Wires India Limited",
-          "marketCapCr": 7183
-        },
-        {
-          "symbol": "OMNI",
-          "name": "Omnitech Engineering Limited",
-          "marketCapCr": 7173
-        },
-        {
-          "symbol": "GMMPFAUDLR",
-          "name": "GMM Pfaudler Limited",
-          "marketCapCr": 6802
-        },
-        {
-          "symbol": "HNDFDS",
-          "name": "Hindustan Foods Limited",
-          "marketCapCr": 6741
-        },
-        {
-          "symbol": "PDSL",
-          "name": "PDS Limited",
-          "marketCapCr": 6501
-        },
-        {
-          "symbol": "MARINE",
-          "name": "Marine Electricals (India) Limited",
-          "marketCapCr": 6461
-        },
-        {
-          "symbol": "AEROFLEX",
-          "name": "Aeroflex Industries Limited",
-          "marketCapCr": 6212
-        },
-        {
-          "symbol": "SKIPPER",
-          "name": "Skipper Limited",
-          "marketCapCr": 6170
-        },
-        {
-          "symbol": "TRIVENIPT",
-          "name": "Triveni Power Transmission Limited",
-          "marketCapCr": 5157
-        },
-        {
-          "symbol": "SIS",
-          "name": "SIS Limited",
-          "marketCapCr": 4949
-        },
-        {
-          "symbol": "IDEAFORGE",
-          "name": "ideaForge Technology Limited",
-          "marketCapCr": 4622
-        },
-        {
-          "symbol": "PRAJIND",
-          "name": "Praj Industries Limited",
-          "marketCapCr": 4582
-        },
-        {
-          "symbol": "COCKERILL",
-          "name": "John Cockerill India Limited",
-          "marketCapCr": 4291
-        },
-        {
-          "symbol": "SWARAJENG",
-          "name": "Swaraj Engines Limited",
-          "marketCapCr": 4247
-        },
-        {
-          "symbol": "GVPIL",
-          "name": "GE Power India Limited",
-          "marketCapCr": 3586
-        },
-        {
-          "symbol": "CMSINFO",
-          "name": "CMS Info Systems Limited",
-          "marketCapCr": 3326
-        },
-        {
-          "symbol": "JAYKAY",
-          "name": "Jaykay Enterprises Limited",
-          "marketCapCr": 3231
-        },
-        {
-          "symbol": "UNIPARTS",
-          "name": "Uniparts India Limited",
-          "marketCapCr": 3133
-        },
-        {
-          "symbol": "MARSONS",
-          "name": "Marsons Limited",
-          "marketCapCr": 3012
-        },
-        {
-          "symbol": "BALMLAWRIE",
-          "name": "Balmer Lawrie & Co. Ltd.",
-          "marketCapCr": 2933
-        },
-        {
-          "symbol": "GATEWAY",
-          "name": "Gateway Distriparks Limited",
-          "marketCapCr": 2876
-        },
-        {
-          "symbol": "LASERPOWER",
-          "name": "Laser Power & Infra Limited",
-          "marketCapCr": 2821
-        },
-        {
-          "symbol": "RAMCOIND",
-          "name": "Ramco Industries Limited",
-          "marketCapCr": 2712
-        },
-        {
-          "symbol": "MACPOWER",
-          "name": "Macpower CNC Machines Limited",
-          "marketCapCr": 2505
-        },
-        {
-          "symbol": "ONEPOINT",
-          "name": "One Point One Solutions Limited",
-          "marketCapCr": 2412
-        },
-        {
-          "symbol": "PENIND",
-          "name": "Pennar Industries Limited",
-          "marketCapCr": 2408
-        },
-        {
-          "symbol": "TECHNOCRAF",
-          "name": "Technocraft Ventures Limited",
-          "marketCapCr": 2229
-        },
-        {
-          "symbol": "KRISHNADEF",
-          "name": "Krishna Defence and Allied Industries Limited",
-          "marketCapCr": 2222
-        },
-        {
-          "symbol": "ADVAIT",
-          "name": "Advait Energy Transitions Limited",
-          "marketCapCr": 2009
-        },
-        {
-          "symbol": "NIBE",
-          "name": "Nibe Limited",
-          "marketCapCr": 1784
-        },
-        {
-          "symbol": "DCXINDIA",
-          "name": "DCX Systems Limited",
-          "marketCapCr": 1743
-        },
-        {
-          "symbol": "FRONTSP",
-          "name": "Frontier Springs Limited",
-          "marketCapCr": 1743
-        },
-        {
-          "symbol": "DIFFNKG",
-          "name": "Diffusion Engineers Limited",
-          "marketCapCr": 1657
-        },
-        {
-          "symbol": "ARIS",
-          "name": "Arisinfra Solutions Limited",
-          "marketCapCr": 1656
-        },
-        {
-          "symbol": "TIL",
-          "name": "TIL Limited",
-          "marketCapCr": 1652
-        },
-        {
-          "symbol": "EIMCOELECO",
-          "name": "Eimco Elecon (India) Limited",
-          "marketCapCr": 1651
-        },
-        {
-          "symbol": "NELCAST",
-          "name": "Nelcast Limited",
-          "marketCapCr": 1631
-        },
-        {
-          "symbol": "TEAMLEASE",
-          "name": "TeamLease Services Limited",
-          "marketCapCr": 1564
-        },
-        {
-          "symbol": "AEROENTER",
-          "name": "Aeroflex Enterprises Limited",
-          "marketCapCr": 1461
-        },
-        {
-          "symbol": "YUKEN",
-          "name": "Yuken India Limited",
-          "marketCapCr": 1376
-        },
-        {
-          "symbol": "NAVKARCORP",
-          "name": "Navkar Corporation Limited",
-          "marketCapCr": 1260
-        },
-        {
-          "symbol": "ALLDIGI",
-          "name": "Alldigi Tech Limited",
-          "marketCapCr": 1248
-        },
-        {
-          "symbol": "MBECL",
-          "name": "McNally Bharat Engineering Company Limited",
-          "marketCapCr": 1178
-        },
-        {
-          "symbol": "CONTROLPR",
-          "name": "Control Print Limited",
-          "marketCapCr": 990
-        },
-        {
-          "symbol": "VELJAN",
-          "name": "Veljan Denison Limited",
-          "marketCapCr": 884
-        },
-        {
-          "symbol": "RMDRIP",
-          "name": "R M Drip and Sprinklers Systems Limited",
-          "marketCapCr": 835
-        },
-        {
-          "symbol": "PROSTARM",
-          "name": "Prostarm Info Systems Limited",
-          "marketCapCr": 791
-        },
-        {
-          "symbol": "STERTOOLS",
-          "name": "Sterling Tools Limited",
-          "marketCapCr": 719
-        },
-        {
-          "symbol": "LOKESHMACH",
-          "name": "Lokesh Machines Limited",
-          "marketCapCr": 708
-        },
-        {
-          "symbol": "ZUARIIND",
-          "name": "Zuari Industries Limited",
-          "marketCapCr": 691
-        },
-        {
-          "symbol": "OMINFRAL",
-          "name": "Om Infra Limited",
-          "marketCapCr": 652
-        },
-        {
-          "symbol": "STCINDIA",
-          "name": "The State Trading Corporation of India Limited",
-          "marketCapCr": 641
-        },
-        {
-          "symbol": "HILINFRA",
-          "name": "Highway Infrastructure Limited",
-          "marketCapCr": 624
-        },
-        {
-          "symbol": "AXTEL",
-          "name": "Axtel Industries Limited",
-          "marketCapCr": 573
-        },
-        {
-          "symbol": "MAZDA",
-          "name": "Mazda Limited",
-          "marketCapCr": 545
-        },
-        {
-          "symbol": "DHABRIYA",
-          "name": "Dhabriya Polywood Limited",
-          "marketCapCr": 526
-        }
-      ]
-    },
     {
       "name": "Technology",
       "universeCount": 138,
-      "oneWeekBreadthPct": 49.28,
-      "lastWeekBreadthPct": 52.9,
+      "oneWeekBreadthPct": 52.9,
+      "lastWeekBreadthPct": 54.35,
       "stocks": [
         {
           "symbol": "INFY",
@@ -1136,29 +36,29 @@
           "marketCapCr": 178399
         },
         {
-          "symbol": "PAYTM",
-          "name": "One97 Communications Limited",
-          "marketCapCr": 109558
+          "symbol": "COFORGE",
+          "name": "Coforge Limited",
+          "marketCapCr": 100542
         },
         {
           "symbol": "LTTS",
           "name": "L&T Technology Services Limited",
-          "marketCapCr": 47206
+          "marketCapCr": 47213
         },
         {
-          "symbol": "URBANCO",
-          "name": "Urban Company Limited",
-          "marketCapCr": 31190
+          "symbol": "PREMIERENE",
+          "name": "Premier Energies Limited",
+          "marketCapCr": 36824
         },
         {
-          "symbol": "NETWEB",
-          "name": "Netweb Technologies India Limited",
-          "marketCapCr": 25991
+          "symbol": "SYRMA",
+          "name": "Syrma SGS Technology Limited",
+          "marketCapCr": 31542
         },
         {
-          "symbol": "ITI",
-          "name": "ITI Limited",
-          "marketCapCr": 24476
+          "symbol": "HFCL",
+          "name": "HFCL Limited",
+          "marketCapCr": 27981
         },
         {
           "symbol": "FSL",
@@ -1166,99 +66,362 @@
           "marketCapCr": 20435
         },
         {
-          "symbol": "PINELABS",
-          "name": "Pine Labs Limited",
-          "marketCapCr": 19171
+          "symbol": "BBOX",
+          "name": "Black Box Limited",
+          "marketCapCr": 19159
         },
         {
           "symbol": "ASTRAMICRO",
           "name": "Astra Microwave Products Limited",
-          "marketCapCr": 17301
+          "marketCapCr": 17394
         },
         {
-          "symbol": "ECLERX",
-          "name": "eClerx Services Limited",
-          "marketCapCr": 14371
+          "symbol": "FRACTAL",
+          "name": "Fractal Analytics Limited",
+          "marketCapCr": 14806
         },
         {
           "symbol": "AVALON",
           "name": "Avalon Technologies Limited",
-          "marketCapCr": 14185
+          "marketCapCr": 14246
         },
         {
           "symbol": "ZENSARTECH",
           "name": "Zensar Technologies Limited",
-          "marketCapCr": 13350
+          "marketCapCr": 13353
         },
         {
-          "symbol": "E2E",
-          "name": "E2E Networks Limited",
-          "marketCapCr": 9498
+          "symbol": "CENTUM",
+          "name": "Centum Electronics Limited",
+          "marketCapCr": 6399
         },
         {
-          "symbol": "TEJASNET",
-          "name": "Tejas Networks Limited",
-          "marketCapCr": 7256
-        },
-        {
-          "symbol": "KRN",
-          "name": "KRN Heat Exchanger and Refrigeration Limited",
-          "marketCapCr": 6567
+          "symbol": "BORORENEW",
+          "name": "Borosil Renewables Limited",
+          "marketCapCr": 5980
         },
         {
           "symbol": "VIKRAMSOLR",
           "name": "Vikram Solar Limited",
-          "marketCapCr": 5766
+          "marketCapCr": 5793
         },
         {
           "symbol": "SAATVIKGL",
           "name": "Saatvik Green Energy Limited",
-          "marketCapCr": 5500
+          "marketCapCr": 5466
         },
         {
-          "symbol": "RPTECH",
-          "name": "Rashi Peripherals Limited",
-          "marketCapCr": 4367
+          "symbol": "EMUDHRA",
+          "name": "eMudhra Limited",
+          "marketCapCr": 4539
         },
         {
-          "symbol": "CCAVENUE",
-          "name": "AvenuesAI Limited",
-          "marketCapCr": 4110
+          "symbol": "63MOONS",
+          "name": "63 moons technologies limited",
+          "marketCapCr": 4458
+        },
+        {
+          "symbol": "CAPILLARY",
+          "name": "Capillary Technologies India Limited",
+          "marketCapCr": 4026
         },
         {
           "symbol": "SASKEN",
           "name": "Sasken Technologies Limited",
-          "marketCapCr": 3269
+          "marketCapCr": 3245
+        },
+        {
+          "symbol": "RSYSTEMS",
+          "name": "R Systems International Limited",
+          "marketCapCr": 3193
+        },
+        {
+          "symbol": "WEBELSOLAR",
+          "name": "Websol Energy System Limited",
+          "marketCapCr": 3143
         },
         {
           "symbol": "NINSYS",
           "name": "NINtec Systems Limited",
-          "marketCapCr": 2590
+          "marketCapCr": 2608
         },
         {
-          "symbol": "RAMCOSYS",
-          "name": "Ramco Systems Limited",
-          "marketCapCr": 2232
+          "symbol": "SAKSOFT",
+          "name": "Saksoft Limited",
+          "marketCapCr": 2127
         },
         {
-          "symbol": "VOEPL",
-          "name": "Virtuoso Optoelectronics Limited",
-          "marketCapCr": 1731
+          "symbol": "MOBIKWIK",
+          "name": "One MobiKwik Systems Limited",
+          "marketCapCr": 1788
         },
         {
-          "symbol": "SUBEXLTD",
-          "name": "Subex Limited",
-          "marketCapCr": 1090
+          "symbol": "SILVERTUC",
+          "name": "Silver Touch Technologies Limited",
+          "marketCapCr": 1788
         },
         {
-          "symbol": "UNIECOM",
-          "name": "Unicommerce eSolutions Limited",
-          "marketCapCr": 938
+          "symbol": "INA",
+          "name": "Insolation Energy Limited",
+          "marketCapCr": 1648
         },
         {
-          "symbol": "EXCELSOFT",
-          "name": "Excelsoft Technologies Limited",
-          "marketCapCr": 860
+          "symbol": "IVALUE",
+          "name": "iValue Infosolutions Limited",
+          "marketCapCr": 1576
+        },
+        {
+          "symbol": "DSSL",
+          "name": "Dynacons Systems & Solutions Limited",
+          "marketCapCr": 1541
+        },
+        {
+          "symbol": "INFOBEAN",
+          "name": "InfoBeans Technologies Limited",
+          "marketCapCr": 1493
+        },
+        {
+          "symbol": "MCLOUD",
+          "name": "Magellanic Cloud Limited",
+          "marketCapCr": 1396
+        },
+        {
+          "symbol": "QUICKHEAL",
+          "name": "Quick Heal Technologies Limited",
+          "marketCapCr": 1270
+        },
+        {
+          "symbol": "IZMO",
+          "name": "IZMO Limited",
+          "marketCapCr": 1177
+        },
+        {
+          "symbol": "ARMEE",
+          "name": "ArMee Infotech Limited",
+          "marketCapCr": 974
+        },
+        {
+          "symbol": "ONWARDTEC",
+          "name": "Onward Technologies Limited",
+          "marketCapCr": 833
+        },
+        {
+          "symbol": "KELLTONTEC",
+          "name": "Kellton Tech Solutions Limited",
+          "marketCapCr": 740
+        }
+      ]
+    },
+    {
+      "name": "Healthcare",
+      "universeCount": 154,
+      "oneWeekBreadthPct": 64.94,
+      "lastWeekBreadthPct": 40.91,
+      "stocks": [
+        {
+          "symbol": "LAURUSLABS",
+          "name": "Laurus Labs Limited",
+          "marketCapCr": 147181
+        },
+        {
+          "symbol": "APOLLOHOSP",
+          "name": "Apollo Hospitals Enterprise Limited",
+          "marketCapCr": 134582
+        },
+        {
+          "symbol": "ZYDUSLIFE",
+          "name": "Zydus Lifesciences Limited",
+          "marketCapCr": 125177
+        },
+        {
+          "symbol": "CIPLA",
+          "name": "Cipla Limited",
+          "marketCapCr": 120861
+        },
+        {
+          "symbol": "MANIPALHOS",
+          "name": "Manipal Health Enterprises Limited",
+          "marketCapCr": 104309
+        },
+        {
+          "symbol": "GLENMARK",
+          "name": "Glenmark Pharmaceuticals Limited",
+          "marketCapCr": 85221
+        },
+        {
+          "symbol": "ASTERDM",
+          "name": "Aster DM Quality Care Limited",
+          "marketCapCr": 69088
+        },
+        {
+          "symbol": "BIOCON",
+          "name": "Biocon Limited",
+          "marketCapCr": 66624
+        },
+        {
+          "symbol": "FORTIS",
+          "name": "Fortis Healthcare Limited",
+          "marketCapCr": 65576
+        },
+        {
+          "symbol": "IPCALAB",
+          "name": "Ipca Laboratories Limited",
+          "marketCapCr": 45920
+        },
+        {
+          "symbol": "SAILIFE",
+          "name": "Sai Life Sciences Limited",
+          "marketCapCr": 42966
+        },
+        {
+          "symbol": "NH",
+          "name": "Narayana Hrudayalaya Limited",
+          "marketCapCr": 42448
+        },
+        {
+          "symbol": "PPLPHARMA",
+          "name": "Piramal Pharma Limited",
+          "marketCapCr": 34624
+        },
+        {
+          "symbol": "LALPATHLAB",
+          "name": "Dr. Lal PathLabs Limited",
+          "marketCapCr": 33442
+        },
+        {
+          "symbol": "NEULANDLAB",
+          "name": "Neuland Laboratories Limited",
+          "marketCapCr": 28059
+        },
+        {
+          "symbol": "COHANCE",
+          "name": "Cohance Lifesciences Limited",
+          "marketCapCr": 21963
+        },
+        {
+          "symbol": "JUBLPHARMA",
+          "name": "Jubilant Pharmova Limited",
+          "marketCapCr": 17739
+        },
+        {
+          "symbol": "SUDEEPPHRM",
+          "name": "Sudeep Pharma Limited",
+          "marketCapCr": 17274
+        },
+        {
+          "symbol": "INDGN",
+          "name": "Indegene Limited",
+          "marketCapCr": 16737
+        },
+        {
+          "symbol": "AKUMS",
+          "name": "Akums Drugs and Pharmaceuticals Limited",
+          "marketCapCr": 13805
+        },
+        {
+          "symbol": "MARKSANS",
+          "name": "Marksans Pharma Limited",
+          "marketCapCr": 13035
+        },
+        {
+          "symbol": "CONCORDBIO",
+          "name": "Concord Biotech Limited",
+          "marketCapCr": 12382
+        },
+        {
+          "symbol": "AARTIPHARM",
+          "name": "Aarti Pharmalabs Limited",
+          "marketCapCr": 10748
+        },
+        {
+          "symbol": "VIYASH",
+          "name": "Viyash Scientific Limited",
+          "marketCapCr": 10335
+        },
+        {
+          "symbol": "PARASHLTH",
+          "name": "Paras Healthcare Limited",
+          "marketCapCr": 10095
+        },
+        {
+          "symbol": "KOVAI",
+          "name": "Kovai Medical Center and Hospital Limited",
+          "marketCapCr": 7982
+        },
+        {
+          "symbol": "SANOFI",
+          "name": "Sanofi India Limited",
+          "marketCapCr": 7621
+        },
+        {
+          "symbol": "SUPRIYA",
+          "name": "Supriya Lifescience Limited",
+          "marketCapCr": 5742
+        },
+        {
+          "symbol": "ORCHPHARMA",
+          "name": "Orchid Pharma Limited",
+          "marketCapCr": 5641
+        },
+        {
+          "symbol": "AARTIDRUGS",
+          "name": "Aarti Drugs Limited",
+          "marketCapCr": 4992
+        },
+        {
+          "symbol": "ZOTA",
+          "name": "Zota Health Care Limited",
+          "marketCapCr": 4741
+        },
+        {
+          "symbol": "KPL",
+          "name": "Kwality Pharmaceuticals Limited",
+          "marketCapCr": 4329
+        },
+        {
+          "symbol": "INDSWFTLAB",
+          "name": "Ind-Swift Laboratories Limited",
+          "marketCapCr": 2892
+        },
+        {
+          "symbol": "SAKAR",
+          "name": "Sakar Healthcare Limited",
+          "marketCapCr": 2371
+        },
+        {
+          "symbol": "DCAL",
+          "name": "Dishman Carbogen Amcis Limited",
+          "marketCapCr": 1805
+        },
+        {
+          "symbol": "SGRL",
+          "name": "Shree Ganesh Remedies Limited",
+          "marketCapCr": 1093
+        },
+        {
+          "symbol": "ZIMLAB",
+          "name": "ZIM Laboratories Limited",
+          "marketCapCr": 821
+        },
+        {
+          "symbol": "ONEGLOBAL",
+          "name": "One Global Service Provider Limited",
+          "marketCapCr": 774
+        },
+        {
+          "symbol": "MOMSBELIEF",
+          "name": "RAYS OF BELIEF LIMITED",
+          "marketCapCr": 662
+        },
+        {
+          "symbol": "ENNATURE",
+          "name": "Ennature Bio Pharma Limited",
+          "marketCapCr": 615
+        },
+        {
+          "symbol": "UNIVPHOTO",
+          "name": "Universus Photo Imagings Limited",
+          "marketCapCr": 597
         }
       ]
     }
