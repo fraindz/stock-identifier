@@ -17,9 +17,9 @@ function OrderStatus({ trade }: { trade: TrackedTrade | undefined }) {
   const r = openR(trade)
   return (
     <>
-      <span className={toneOf(r)}>Bought {rText(r)}</span>
+      <span className={toneOf(r)}>{rText(r)}</span> at {inr.format(trade.entry!)}
       <div className="name">
-        at {inr.format(trade.entry!)} · stop {inr.format(trade.stop)} · target {inr.format(trade.target)}
+        stop {inr.format(trade.stop)} · target {inr.format(trade.target)}
       </div>
     </>
   )

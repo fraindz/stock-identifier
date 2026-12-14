@@ -81,6 +81,15 @@ jobs:
         env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
 
+      # Schedules the weekly recap of open hotlist trades on X for 10:00 IST Saturday. Only
+      # Friday's data posts; the Friday run and Saturday's weekly run share one post through the
+      # same Buffer check. Runs even if the daily post failed.
+      - name: Schedule weekly active trades post on X
+        if: ${{ !cancelled() && steps.deploy.outcome == 'success' }}
+        run: npx tsx scripts/post-weekly.ts
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+
       # Emails the hotlist to the site's subscribers, scheduled through Resend for the same
       # 08:00 IST. Runs even if the X step failed; skips subscribers already scheduled for that
       # morning, so the 16:50 retry and Saturday's weekly run don't email twice.

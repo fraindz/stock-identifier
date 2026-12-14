@@ -74,6 +74,56 @@ export function buildPost(stocks: Hot[], asOf: string, regime: { regime: string 
   return compose(1)
 }
 
+// Weekly recap of the open hotlist trades, posted on Saturday morning from Friday's close.
+export const WEEKLY_PREFIX = 'Hotlist active trades'
+const WEEKLY_HOUR_UTC = { hours: 4, minutes: 30 } // 10:00 IST
+
+type ActiveTrade = { mode: string; symbol: string; status: string; entry?: number; r?: number; lastClose: number; partialBooked?: boolean }
+
+// Unrealised R at the latest close (half booked at +2R counts as +1R banked); matches src/tracking.ts.
+export const openR = (t: ActiveTrade) => {
+  const r = (t.lastClose - t.entry!) / t.r!
+  return t.partialBooked ? 1 + 0.5 * r : r
+}
+
+export const activeTrades = <T extends ActiveTrade>(trades: T[]): T[] => trades.filter((t) => t.mode === 'hotlist' && t.status === 'active')
+
+// Only Friday's data makes a weekly post (the Friday run and Saturday's weekly run both carry it);
+// it goes out at 10:00 IST the next day. Any other day returns null.
+export function weeklyMorning(asOf: string): Date | null {
+  const d = new Date(`${asOf}T00:00:00Z`)
+  if (d.getUTCDay() !== 5) return null
+  d.setUTCDate(d.getUTCDate() + 1)
+  d.setUTCHours(WEEKLY_HOUR_UTC.hours, WEEKLY_HOUR_UTC.minutes, 0, 0)
+  return d
+}
+
+const rLabel = (r: number) => `${r >= 0 ? '+' : '−'}${Math.abs(r).toFixed(1)}R`
+
+// One post: the count and how they stand, then the best names by R with their entry, as many as fit.
+export function buildWeeklyPost(trades: ActiveTrade[], asOf: string): string {
+  const ranked = trades.map((t) => ({ t, r: openR(t) })).sort((a, b) => b.r - a.r)
+  const winners = ranked.filter((x) => x.r > 0).length
+  const avg = ranked.reduce((sum, x) => sum + x.r, 0) / ranked.length
+  const week = new Date(`${asOf}T00:00:00Z`).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', timeZone: 'UTC' })
+  const compose = (n: number) => {
+    const rest = ranked.length - n
+    return [
+      `${WEEKLY_PREFIX}, week ending ${week}: ${ranked.length} open, ${winners} in profit, avg ${rLabel(avg)}.`,
+      '',
+      ...ranked.slice(0, n).map(({ t, r }) => `$${t.symbol} ${rLabel(r)} (in at ${price(t.entry!)})`),
+      '',
+      `${rest > 0 ? `+${rest} more. ` : ''}Stops and targets: ${SITE_URL}`,
+      'Not investment advice.',
+    ].join('\n')
+  }
+  for (let n = Math.min(MAX_NAMES, ranked.length); n > 1; n--) {
+    const post = compose(n)
+    if (xLength(post) <= X_LIMIT) return post
+  }
+  return compose(1)
+}
+
 // The same hotlist as a daily email. The unsubscribe URL is per subscriber.
 export function buildEmail(stocks: Hot[], asOf: string, regime: { regime: string }, unsubscribeUrl: string) {
   const when = dayLabel(nextMorning(asOf))
