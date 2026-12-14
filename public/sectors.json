@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T16:39:46.385Z",
+  "generatedAt": "2026-12-14T16:54:15.818Z",
   "weeks": {
     "currentWeek": {
       "start": "2026-12-14",
@@ -10,13 +10,13 @@
       "end": "2026-12-11"
     }
   },
-  "universeSize": 1774,
+  "universeSize": 1760,
   "sectors": [
     {
       "name": "Technology",
-      "universeCount": 139,
-      "oneWeekBreadthPct": 52.52,
-      "lastWeekBreadthPct": 54.68,
+      "universeCount": 138,
+      "oneWeekBreadthPct": 52.9,
+      "lastWeekBreadthPct": 54.35,
       "stocks": [
         {
           "symbol": "INFY",
@@ -218,8 +218,8 @@
     {
       "name": "Healthcare",
       "universeCount": 154,
-      "oneWeekBreadthPct": 65.58,
-      "lastWeekBreadthPct": 41.56,
+      "oneWeekBreadthPct": 64.94,
+      "lastWeekBreadthPct": 40.91,
       "stocks": [
         {
           "symbol": "LAURUSLABS",
@@ -337,11 +337,6 @@
           "marketCapCr": 11057
         },
         {
-          "symbol": "SYMBIOTEC",
-          "name": "SYMBIOTEC PHARMALAB LTD",
-          "marketCapCr": 10786
-        },
-        {
           "symbol": "PARASHLTH",
           "name": "Paras Healthcare Limited",
           "marketCapCr": 10434
@@ -409,7 +404,7 @@
         {
           "symbol": "ZIMLAB",
           "name": "ZIM Laboratories Limited",
-          "marketCapCr": 815
+          "marketCapCr": 813
         },
         {
           "symbol": "ONEGLOBAL",
@@ -430,399 +425,6 @@
           "symbol": "ENNATURE",
           "name": "Ennature Bio Pharma Limited",
           "marketCapCr": 596
-        }
-      ]
-    },
-    {
-      "name": "Consumer Cyclical",
-      "universeCount": 313,
-      "oneWeekBreadthPct": 50.48,
-      "lastWeekBreadthPct": 49.84,
-      "stocks": [
-        {
-          "symbol": "ETERNAL",
-          "name": "Eternal Limited",
-          "marketCapCr": 373394
-        },
-        {
-          "symbol": "EICHERMOT",
-          "name": "Eicher Motors Limited",
-          "marketCapCr": 228643
-        },
-        {
-          "symbol": "MOTHERSON",
-          "name": "Samvardhana Motherson International Limited",
-          "marketCapCr": 178329
-        },
-        {
-          "symbol": "BOSCHLTD",
-          "name": "Bosch Limited",
-          "marketCapCr": 170192
-        },
-        {
-          "symbol": "INDHOTEL",
-          "name": "The Indian Hotels Company Limited",
-          "marketCapCr": 130771
-        },
-        {
-          "symbol": "NYKAA",
-          "name": "FSN E-Commerce Ventures Limited",
-          "marketCapCr": 105999
-        },
-        {
-          "symbol": "TMPV",
-          "name": "Tata Motors Passenger Vehicles Limited",
-          "marketCapCr": 96790
-        },
-        {
-          "symbol": "UNOMINDA",
-          "name": "Uno Minda Limited",
-          "marketCapCr": 81849
-        },
-        {
-          "symbol": "ATHERENERG",
-          "name": "Ather Energy Limited",
-          "marketCapCr": 80667
-        },
-        {
-          "symbol": "KALYANKJIL",
-          "name": "Kalyan Jewellers India Limited",
-          "marketCapCr": 71160
-        },
-        {
-          "symbol": "SONACOMS",
-          "name": "Sona BLW Precision Forgings Limited",
-          "marketCapCr": 61335
-        },
-        {
-          "symbol": "SCHAEFFLER",
-          "name": "Schaeffler India Limited",
-          "marketCapCr": 59070
-        },
-        {
-          "symbol": "MRF",
-          "name": "MRF Limited",
-          "marketCapCr": 55175
-        },
-        {
-          "symbol": "ITCHOTELS",
-          "name": "ITC Hotels Limited",
-          "marketCapCr": 42256
-        },
-        {
-          "symbol": "VOLTAS",
-          "name": "Voltas Limited",
-          "marketCapCr": 40907
-        },
-        {
-          "symbol": "DHOOTTRANS",
-          "name": "Dhoot Transmission Limited",
-          "marketCapCr": 37286
-        },
-        {
-          "symbol": "PAGEIND",
-          "name": "Page Industries Limited",
-          "marketCapCr": 35302
-        },
-        {
-          "symbol": "CRAFTSMAN",
-          "name": "Craftsman Automation Limited",
-          "marketCapCr": 34589
-        },
-        {
-          "symbol": "FORCEMOT",
-          "name": "Force Motors Limited",
-          "marketCapCr": 33797
-        },
-        {
-          "symbol": "SANSERA",
-          "name": "Sansera Engineering Limited",
-          "marketCapCr": 33298
-        },
-        {
-          "symbol": "ASAHIINDIA",
-          "name": "Asahi India Glass Limited",
-          "marketCapCr": 30813
-        },
-        {
-          "symbol": "THELEELA",
-          "name": "Leela Palaces Hotels & Resorts Limited",
-          "marketCapCr": 25062
-        },
-        {
-          "symbol": "EIHOTEL",
-          "name": "EIH Limited",
-          "marketCapCr": 23129
-        },
-        {
-          "symbol": "SUNDRMFAST",
-          "name": "Sundram Fasteners Limited",
-          "marketCapCr": 22622
-        },
-        {
-          "symbol": "SHRIPISTON",
-          "name": "SPR Auto Technologies Limited",
-          "marketCapCr": 20324
-        },
-        {
-          "symbol": "TENNIND",
-          "name": "Tenneco Clean Air India Limited",
-          "marketCapCr": 19720
-        },
-        {
-          "symbol": "LUMAXTECH",
-          "name": "Lumax Auto Technologies Limited",
-          "marketCapCr": 16558
-        },
-        {
-          "symbol": "TBOTEK",
-          "name": "TBO Tek Limited",
-          "marketCapCr": 16188
-        },
-        {
-          "symbol": "SEDEMAC",
-          "name": "SEDEMAC Mechatronics Limited",
-          "marketCapCr": 15227
-        },
-        {
-          "symbol": "PGIL",
-          "name": "Pearl Global Industries Limited",
-          "marketCapCr": 14339
-        },
-        {
-          "symbol": "ICIL",
-          "name": "Indo Count Industries Limited",
-          "marketCapCr": 13760
-        },
-        {
-          "symbol": "TRIDENT",
-          "name": "Trident Limited",
-          "marketCapCr": 13452
-        },
-        {
-          "symbol": "JKTYRE",
-          "name": "JK Tyre & Industries Limited",
-          "marketCapCr": 11178
-        },
-        {
-          "symbol": "BANCOINDIA",
-          "name": "Banco Products (India) Limited",
-          "marketCapCr": 11035
-        },
-        {
-          "symbol": "WHIRLPOOL",
-          "name": "Whirlpool of India Limited",
-          "marketCapCr": 10512
-        },
-        {
-          "symbol": "LEMONTREE",
-          "name": "Lemon Tree Hotels Limited",
-          "marketCapCr": 9823
-        },
-        {
-          "symbol": "WESTLIFE",
-          "name": "Westlife Foodworld Limited",
-          "marketCapCr": 9690
-        },
-        {
-          "symbol": "EUREKAFORB",
-          "name": "Eureka Forbes Limited",
-          "marketCapCr": 7771
-        },
-        {
-          "symbol": "RBA",
-          "name": "Restaurant Brands Asia Limited",
-          "marketCapCr": 6952
-        },
-        {
-          "symbol": "SJS",
-          "name": "S.J.S. Enterprises Limited",
-          "marketCapCr": 6866
-        },
-        {
-          "symbol": "SHARDAMOTR",
-          "name": "Sharda Motor Industries Limited",
-          "marketCapCr": 6693
-        },
-        {
-          "symbol": "CAMPUS",
-          "name": "Campus Activewear Limited",
-          "marketCapCr": 6481
-        },
-        {
-          "symbol": "BENGALASM",
-          "name": "Bengal & Assam Company Limited",
-          "marketCapCr": 6419
-        },
-        {
-          "symbol": "THOMASCOOK",
-          "name": "Thomas Cook (India) Limited",
-          "marketCapCr": 6258
-        },
-        {
-          "symbol": "REDTAPE",
-          "name": "REDTAPE Limited",
-          "marketCapCr": 6022
-        },
-        {
-          "symbol": "STYLAMIND",
-          "name": "Stylam Industries Limited",
-          "marketCapCr": 5635
-        },
-        {
-          "symbol": "STYLEBAAZA",
-          "name": "Baazar Style Retail Limited",
-          "marketCapCr": 5139
-        },
-        {
-          "symbol": "NRBBEARING",
-          "name": "NRB Bearings Limited",
-          "marketCapCr": 5009
-        },
-        {
-          "symbol": "IFBIND",
-          "name": "IFB Industries Limited",
-          "marketCapCr": 4900
-        },
-        {
-          "symbol": "DPABHUSHAN",
-          "name": "D. P. Abhushan Limited",
-          "marketCapCr": 4687
-        },
-        {
-          "symbol": "SHOPERSTOP",
-          "name": "Shoppers Stop Limited",
-          "marketCapCr": 4402
-        },
-        {
-          "symbol": "NITINSPIN",
-          "name": "Nitin Spinners Limited",
-          "marketCapCr": 4162
-        },
-        {
-          "symbol": "SBC",
-          "name": "SBC Exports Limited",
-          "marketCapCr": 3840
-        },
-        {
-          "symbol": "SANGAMIND",
-          "name": "Sangam (India) Limited",
-          "marketCapCr": 3621
-        },
-        {
-          "symbol": "CARRARO",
-          "name": "Carraro India Limited",
-          "marketCapCr": 3601
-        },
-        {
-          "symbol": "LUXIND",
-          "name": "Lux Industries Limited",
-          "marketCapCr": 3552
-        },
-        {
-          "symbol": "TVSSRICHAK",
-          "name": "TVS Srichakra Limited",
-          "marketCapCr": 3436
-        },
-        {
-          "symbol": "ORIENTHOT",
-          "name": "Oriental Hotels Limited",
-          "marketCapCr": 3250
-        },
-        {
-          "symbol": "SPAL",
-          "name": "S.P. Apparels Limited",
-          "marketCapCr": 2635
-        },
-        {
-          "symbol": "TALBROAUTO",
-          "name": "Talbros Automotive Components Limited",
-          "marketCapCr": 2622
-        },
-        {
-          "symbol": "RACLGEAR",
-          "name": "RACL Geartech Limited",
-          "marketCapCr": 2351
-        },
-        {
-          "symbol": "DELTACORP",
-          "name": "Delta Corp Limited",
-          "marketCapCr": 2074
-        },
-        {
-          "symbol": "STUDDS",
-          "name": "Studds Accessories Limited",
-          "marketCapCr": 2074
-        },
-        {
-          "symbol": "MENONBE",
-          "name": "Menon Bearings Limited",
-          "marketCapCr": 1984
-        },
-        {
-          "symbol": "LGHL",
-          "name": "Laxmi Goldorna House Limited",
-          "marketCapCr": 1490
-        },
-        {
-          "symbol": "IMPAL",
-          "name": "India Motor Parts & Accessories Limited",
-          "marketCapCr": 1346
-        },
-        {
-          "symbol": "SWARAJ",
-          "name": "Swaraj Suiting Limited",
-          "marketCapCr": 1319
-        },
-        {
-          "symbol": "GRPLTD",
-          "name": "GRP Limited",
-          "marketCapCr": 959
-        },
-        {
-          "symbol": "ORICONENT",
-          "name": "Oricon Enterprises Limited",
-          "marketCapCr": 906
-        },
-        {
-          "symbol": "MAFATIND",
-          "name": "Mafatlal Industries Limited",
-          "marketCapCr": 893
-        },
-        {
-          "symbol": "HIMATSEIDE",
-          "name": "Himatsingka Seide Limited",
-          "marketCapCr": 861
-        },
-        {
-          "symbol": "SONA",
-          "name": "Sonaselection India Limited",
-          "marketCapCr": 843
-        },
-        {
-          "symbol": "PATELRMART",
-          "name": "Patel Retail Limited",
-          "marketCapCr": 788
-        },
-        {
-          "symbol": "ORBTEXP",
-          "name": "Orbit Exports Limited",
-          "marketCapCr": 669
-        },
-        {
-          "symbol": "STANLEY",
-          "name": "Stanley Lifestyles Limited",
-          "marketCapCr": 668
-        },
-        {
-          "symbol": "AHLWEST",
-          "name": "Asian Hotels (West) Limited",
-          "marketCapCr": 594
-        },
-        {
-          "symbol": "NAHARINDUS",
-          "name": "Nahar Industrial Enterprises Limited",
-          "marketCapCr": 556
         }
       ]
     }
