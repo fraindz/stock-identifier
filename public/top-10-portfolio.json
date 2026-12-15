@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T16:54:34.471Z",
-  "asOf": "2026-12-14",
+  "updatedAt": "2026-12-15T16:40:57.364Z",
+  "asOf": "2026-12-15",
   "lastReviewWeek": "2026-12-07",
   "rules": {
     "minMarketCapCr": 1000,
@@ -59,8 +59,8 @@
       "stop": 597.2,
       "riskPct": 11.78,
       "confidence": 62.6,
-      "lastDate": "2026-12-14",
-      "lastClose": 711.15,
+      "lastDate": "2026-12-15",
+      "lastClose": 718.65,
       "events": [
         {
           "date": "2026-11-13",
@@ -78,7 +78,7 @@
       "entryDate": "2026-11-16",
       "r": 83.7,
       "partialBooked": false,
-      "maxHigh": 715
+      "maxHigh": 721
     },
     {
       "id": "2026-11-09_RPEL",
@@ -97,8 +97,8 @@
       "stop": 1795.8,
       "riskPct": 10.11,
       "confidence": 55.08,
-      "lastDate": "2026-12-14",
-      "lastClose": 2151.2,
+      "lastDate": "2026-12-15",
+      "lastClose": 2096.6,
       "events": [
         {
           "date": "2026-11-13",
@@ -116,7 +116,7 @@
       "entryDate": "2026-11-17",
       "r": 202.04,
       "partialBooked": false,
-      "maxHigh": 2159
+      "maxHigh": 2176.7
     },
     {
       "id": "2026-11-09_CRAFTSMAN",
@@ -135,8 +135,8 @@
       "stop": 11304,
       "riskPct": 11.16,
       "confidence": 45.99,
-      "lastDate": "2026-12-14",
-      "lastClose": 13225,
+      "lastDate": "2026-12-15",
+      "lastClose": 12957,
       "events": [
         {
           "date": "2026-11-13",
@@ -278,8 +278,8 @@
       "riskPct": 8.74,
       "target": 894.5,
       "confidence": 63.96,
-      "lastDate": "2026-12-14",
-      "lastClose": 750.45,
+      "lastDate": "2026-12-15",
+      "lastClose": 756.85,
       "events": [
         {
           "date": "2026-11-20",
@@ -296,7 +296,7 @@
       "entryDate": "2026-11-30",
       "r": 61.93,
       "partialBooked": false,
-      "maxHigh": 760
+      "maxHigh": 765
     },
     {
       "id": "2026-11-16_LOTUSDEV",
@@ -351,8 +351,8 @@
       "riskPct": 7.65,
       "target": 6664.99,
       "confidence": 52.44,
-      "lastDate": "2026-12-14",
-      "lastClose": 6375,
+      "lastDate": "2026-12-15",
+      "lastClose": 6406.5,
       "events": [
         {
           "date": "2026-11-20",
@@ -389,8 +389,8 @@
       "riskPct": 10.67,
       "target": 519.89,
       "confidence": 64.69,
-      "lastDate": "2026-12-14",
-      "lastClose": 437.75,
+      "lastDate": "2026-12-15",
+      "lastClose": 442.25,
       "events": [
         {
           "date": "2026-11-27",
@@ -481,8 +481,8 @@
       "riskPct": 9.11,
       "target": 3128.74,
       "confidence": 54.79,
-      "lastDate": "2026-12-14",
-      "lastClose": 2440,
+      "lastDate": "2026-12-15",
+      "lastClose": 2414.4,
       "events": [
         {
           "date": "2026-11-27",
@@ -519,8 +519,8 @@
       "riskPct": 6.28,
       "target": 2272.45,
       "confidence": 69.88,
-      "lastDate": "2026-12-14",
-      "lastClose": 1900,
+      "lastDate": "2026-12-15",
+      "lastClose": 1917.1,
       "events": [
         {
           "date": "2026-12-04",
@@ -557,8 +557,8 @@
       "riskPct": 8.46,
       "target": 352.72,
       "confidence": 65.26,
-      "lastDate": "2026-12-14",
-      "lastClose": 267.43,
+      "lastDate": "2026-12-15",
+      "lastClose": 273.86,
       "events": [
         {
           "date": "2026-12-11",
@@ -578,22 +578,32 @@
       "reviewsWaiting": 0,
       "rankAtAdd": 10,
       "lastRank": 10,
-      "status": "watch",
+      "status": "active",
       "trigger": 977.66,
       "initialStop": 917,
       "stop": 917,
       "riskPct": 6.2,
       "target": 1159.66,
       "confidence": 63.71,
-      "lastDate": "2026-12-14",
-      "lastClose": 949,
+      "lastDate": "2026-12-15",
+      "lastClose": 958.35,
       "events": [
         {
           "date": "2026-12-11",
           "type": "added",
           "note": "Added to watch at #10, confidence 63.71, quality 68.28: buy above 977.66, stop 917 (6.2% risk), target 1159.66"
+        },
+        {
+          "date": "2026-12-15",
+          "type": "triggered",
+          "note": "Bought at 977.66; stop 917, 1R = 60.66"
         }
-      ]
+      ],
+      "entry": 977.66,
+      "entryDate": "2026-12-15",
+      "r": 60.66,
+      "partialBooked": false,
+      "maxHigh": 978.9
     }
   ]
 }
