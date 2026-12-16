@@ -14,7 +14,7 @@
   color: var(--muted);
 }
 
-.follow-bar a {
+.follow-bar > a {
   padding: 4px 12px;
   border: 1px solid var(--accent);
   border-radius: 999px;
@@ -23,7 +23,7 @@
   text-decoration: none;
 }
 
-.follow-bar a:hover,
+.follow-bar > a:hover,
 .email-signup > button:hover,
 .email-signup > button[aria-expanded='true'] {
   background: var(--accent);
@@ -32,6 +32,95 @@
 
 .email-signup {
   position: relative;
+}
+
+.notify {
+  position: relative;
+}
+
+.notify-bell {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: none;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.notify-bell:hover,
+.notify-bell[aria-expanded='true'] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.notify-count {
+  position: absolute;
+  top: -5px;
+  right: -6px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: var(--down);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 18px;
+  text-align: center;
+}
+
+.notify-popover {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 20;
+  width: 280px;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.12);
+  color: var(--text-h);
+  font-size: 13px;
+}
+
+.notify-title {
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+
+.notify-popover ul {
+  margin: 0 0 10px;
+  padding: 0;
+  list-style: none;
+}
+
+.notify-popover li {
+  display: grid;
+  grid-template-columns: 1fr auto 56px;
+  gap: 10px;
+  padding: 5px 0;
+  border-top: 1px solid var(--border);
+}
+
+.notify-popover li > span:last-child {
+  text-align: right;
+}
+
+.notify-empty {
+  margin: 0 0 10px;
+  color: var(--muted);
+}
+
+.notify-popover a {
+  color: var(--accent);
+  font-weight: 500;
+  text-decoration: none;
 }
 
 .email-signup > button {
@@ -104,36 +193,87 @@
 .tabs {
   display: flex;
   gap: 4px;
-  overflow-x: auto;
-  overflow-y: hidden;
   margin-bottom: 24px;
   /* Inset line instead of a border, so the active tab's underline covers it without overflowing. */
   box-shadow: inset 0 -1px var(--border);
 }
 
-.tabs a {
+.tabs > a,
+.nav-menu > button {
   flex: none;
   padding: 8px 14px;
+  border: 0;
   border-bottom: 2px solid transparent;
+  background: none;
   color: var(--muted);
+  font: inherit;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.tabs > a:hover,
+.nav-menu > button:hover,
+.nav-menu > button[aria-expanded='true'] {
+  color: var(--text-h);
+}
+
+.tabs > a[aria-current='page'],
+.nav-menu > button[aria-current='page'] {
+  border-bottom-color: var(--accent);
+  color: var(--accent);
+  /* Bolder without shifting the row: a text shadow instead of a heavier font-weight. */
+  text-shadow: 0 0 0.6px currentColor;
+}
+
+.nav-menu {
+  position: relative;
+  display: flex;
+}
+
+.nav-caret {
+  margin-left: 6px;
+  font-size: 0.8em;
+}
+
+.nav-menu-list {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 20;
+  display: flex;
+  flex-direction: column;
+  min-width: 220px;
+  padding: 6px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--bg);
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.12);
+}
+
+.nav-menu-list a {
+  padding: 8px 12px;
+  border-radius: 6px;
+  color: var(--text);
   font-weight: 500;
   text-decoration: none;
 }
 
-.tabs a:hover {
+.nav-menu-list a:hover {
+  background: var(--surface);
   color: var(--text-h);
 }
 
-.tabs a[aria-current='page'] {
-  border-bottom-color: var(--accent);
-  color: var(--text-h);
+.nav-menu-list a[aria-current='page'] {
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  color: var(--accent);
 }
 
 .tabs:has(+ .subtabs) {
   margin-bottom: 12px;
 }
 
-.subtabs a {
+.subtabs > a {
   padding: 6px 12px;
   font-size: 14px;
 }

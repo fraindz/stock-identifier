@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
 import { trackPageView } from './analytics'
 import BreakoutPage from './BreakoutPage'
 import PullbackPage from './PullbackPage'
@@ -10,6 +10,7 @@ import CandidatesPage from './CandidatesPage'
 import QualityPage from './QualityPage'
 import TrackerPage from './TrackerPage'
 import HotlistPage from './HotlistPage'
+import ExitNotifications from './ExitNotifications'
 import { EmailSignup, SubscriptionNotice } from './EmailSignup'
 import { emptyHistory, loadHistory, previousList, saveList, type History } from './history'
 import type { BreakoutData, CandidatesData, Portfolio, PullbackData, QualityData, TrackerData, HotlistData, ScreenerData, SectorData, SwingData, Trend } from './types'
@@ -22,14 +23,18 @@ type Page =
   | { path: string; label: string; kind: 'sectors' }
   | { path: string; label: string; kind: 'swing'; file: string; title: string; limit?: number; showLevelPercent?: boolean; group?: Group }
   | { path: string; label: string; kind: 'portfolio' }
-  | { path: string; label: string; kind: 'candidates' }
-  | { path: string; label: string; kind: 'quality'; file: string; title: string }
+  | { path: string; label: string; kind: 'candidates'; menu?: Menu }
+  | { path: string; label: string; kind: 'quality'; file: string; title: string; menu?: Menu }
   | { path: string; label: string; kind: 'tracker' }
   | { path: string; label: string; kind: 'hotlist' }
 
 // Grouped pages share one top-level tab (linking to the group's first page) and get a
 // second row of sub-tabs while one of them is open.
 type Group = 'Short-term scans'
+// Menu pages and groups sit in a dropdown, placed after the plain tabs on the top-level row.
+type Menu = 'Research'
+const GROUP_MENU: Record<Group, Menu | undefined> = { 'Short-term scans': 'Research' }
+type NavItem = { key: string; label: string; href: string; active: boolean; menu?: Menu }
 
 const PAGES: Page[] = [
   { path: '#/hotlist', label: 'Hotlist', kind: 'hotlist' },
@@ -46,9 +51,9 @@ const PAGES: Page[] = [
   { path: '#/breakout', label: 'Breakout', kind: 'breakout', group: 'Short-term scans' },
   { path: '#/pullback', label: 'Pullback', kind: 'pullback', group: 'Short-term scans' },
   { path: '#/top-10-bets', label: 'Top weekly bets', kind: 'portfolio' },
-  { path: '#/top-10-candidates', label: 'Top Weekly Candidates', kind: 'candidates' },
-  { path: '#/rolling-swing', label: 'Rolling swing', kind: 'quality', file: 'rolling-swing', title: 'Rolling swing' },
-  { path: '#/positional', label: 'Positional', kind: 'quality', file: 'positional', title: 'Positional trading' },
+  { path: '#/top-10-candidates', label: 'Top Weekly Candidates', kind: 'candidates', menu: 'Research' },
+  { path: '#/rolling-swing', label: 'Rolling swing', kind: 'quality', file: 'rolling-swing', title: 'Rolling swing', menu: 'Research' },
+  { path: '#/positional', label: 'Positional', kind: 'quality', file: 'positional', title: 'Positional trading', menu: 'Research' },
   { path: '#/grade-tracker', label: 'Grade tracker', kind: 'tracker' },
 ]
 // Hidden pages still open from a direct link. Weekly Breakout and Pullback are covered,
@@ -67,6 +72,51 @@ const HIDDEN_PATHS = new Set([
 const pageFromHash = (): Page => {
   const hash = window.location.hash === '#/top-bets' ? '#/top-10-bets' : window.location.hash
   return PAGES.find((p) => p.path === hash) ?? PAGES[0]
+}
+
+function NavMenu({ label, items }: { label: string; items: NavItem[] }) {
+  const [open, setOpen] = useState(false)
+  const ref = useRef<HTMLDivElement>(null)
+
+  useEffect(() => {
+    if (!open) return
+    const onPointer = (e: PointerEvent) => {
+      if (!ref.current?.contains(e.target as Node)) setOpen(false)
+    }
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setOpen(false)
+    }
+    document.addEventListener('pointerdown', onPointer)
+    document.addEventListener('keydown', onKey)
+    return () => {
+      document.removeEventListener('pointerdown', onPointer)
+      document.removeEventListener('keydown', onKey)
+    }
+  }, [open])
+
+  return (
+    <div className="nav-menu" ref={ref} onMouseEnter={() => setOpen(true)} onMouseLeave={() => setOpen(false)}>
+      <button
+        type="button"
+        aria-haspopup="true"
+        aria-expanded={open}
+        aria-current={items.some((i) => i.active) ? 'page' : undefined}
+        onClick={() => setOpen((o) => !o)}
+      >
+        {label}
+        <span className="nav-caret" aria-hidden="true">▾</span>
+      </button>
+      {open && (
+        <div className="nav-menu-list">
+          {items.map((i) => (
+            <a key={i.key} href={i.href} aria-current={i.active ? 'page' : undefined} onClick={() => setOpen(false)}>
+              {i.label}
+            </a>
+          ))}
+        </div>
+      )}
+    </div>
+  )
 }
 
 async function fetchJson<T>(path: string): Promise<T> {
@@ -202,8 +252,16 @@ function App() {
   const groupOf = (p: Page) => ('group' in p ? p.group : undefined)
   const activeGroup = groupOf(page)
   const visible = PAGES.filter((p) => !HIDDEN_PATHS.has(p.path))
-  const topTabs = visible.filter((p) => !groupOf(p))
-  const groups = [...new Set(visible.map(groupOf).filter((g): g is Group => g !== undefined))]
+  // One item per plain page and one per group (linking to its first page), in PAGES order.
+  const navItems: NavItem[] = []
+  for (const p of visible) {
+    const group = groupOf(p)
+    if (!group) navItems.push({ key: p.path, label: p.label, href: p.path, active: p.path === page.path, menu: 'menu' in p ? p.menu : undefined })
+    else if (!navItems.some((i) => i.key === group))
+      navItems.push({ key: group, label: group, href: p.path, active: group === activeGroup, menu: GROUP_MENU[group] })
+  }
+  const groups = new Set<string>(visible.map(groupOf).filter((g) => g !== undefined))
+  const menus = [...new Set(navItems.map((i) => i.menu).filter((m): m is Menu => m !== undefined))]
 
   return (
     <main className="page">
@@ -213,18 +271,20 @@ function App() {
           Follow on X
         </a>
         <EmailSignup />
+        <ExitNotifications tracker={tracker} />
       </div>
       <SubscriptionNotice />
       <nav className="tabs">
-        {topTabs.map((p) => (
-          <a key={p.path} href={p.path} aria-current={p === page ? 'page' : undefined}>
-            {p.label}
-          </a>
-        ))}
-        {groups.map((g) => (
-          <a key={g} href={visible.find((p) => groupOf(p) === g)!.path} aria-current={g === activeGroup ? 'page' : undefined}>
-            {g}
-          </a>
+        {navItems
+          .filter((i) => !i.menu)
+          .map((i) => (
+            <a key={i.key} href={i.href} aria-current={i.active ? 'page' : undefined}>
+              {i.label}
+            </a>
+          ))}
+        {menus.map((m) => (
+          // Pages first, then groups (which open their own sub-tab row).
+          <NavMenu key={m} label={m} items={navItems.filter((i) => i.menu === m && !groups.has(i.key)).concat(navItems.filter((i) => i.menu === m && groups.has(i.key)))} />
         ))}
       </nav>
       {activeGroup && (
@@ -232,7 +292,7 @@ function App() {
           {visible
             .filter((p) => groupOf(p) === activeGroup)
             .map((p) => (
-              <a key={p.path} href={p.path} aria-current={p === page ? 'page' : undefined}>
+              <a key={p.path} href={p.path} aria-current={p.path === page.path ? 'page' : undefined}>
                 {p.label}
               </a>
             ))}
