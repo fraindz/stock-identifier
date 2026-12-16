@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15T16:55:12.032Z",
-  "asOf": "2026-12-15",
+  "updatedAt": "2026-12-16T16:38:53.808Z",
+  "asOf": "2026-12-16",
   "lastReviewWeek": "2026-12-07",
   "rules": {
     "minMarketCapCr": 1000,
@@ -59,8 +59,8 @@
       "stop": 597.2,
       "riskPct": 11.78,
       "confidence": 62.6,
-      "lastDate": "2026-12-15",
-      "lastClose": 718.65,
+      "lastDate": "2026-12-16",
+      "lastClose": 713.35,
       "events": [
         {
           "date": "2026-11-13",
@@ -97,8 +97,8 @@
       "stop": 1795.8,
       "riskPct": 10.11,
       "confidence": 55.08,
-      "lastDate": "2026-12-15",
-      "lastClose": 2096.6,
+      "lastDate": "2026-12-16",
+      "lastClose": 1983,
       "events": [
         {
           "date": "2026-11-13",
@@ -135,8 +135,8 @@
       "stop": 11304,
       "riskPct": 11.16,
       "confidence": 45.99,
-      "lastDate": "2026-12-15",
-      "lastClose": 12957,
+      "lastDate": "2026-12-16",
+      "lastClose": 13296,
       "events": [
         {
           "date": "2026-11-13",
@@ -274,12 +274,12 @@
       "status": "active",
       "trigger": 708.73,
       "initialStop": 646.8,
-      "stop": 646.8,
+      "stop": 708.73,
       "riskPct": 8.74,
       "target": 894.5,
       "confidence": 63.96,
-      "lastDate": "2026-12-15",
-      "lastClose": 756.85,
+      "lastDate": "2026-12-16",
+      "lastClose": 768.75,
       "events": [
         {
           "date": "2026-11-20",
@@ -290,13 +290,18 @@
           "date": "2026-11-30",
           "type": "triggered",
           "note": "Bought at 708.73; stop 646.8, 1R = 61.93"
+        },
+        {
+          "date": "2026-12-16",
+          "type": "breakeven",
+          "note": "+1R reached: stop moved to entry 708.73"
         }
       ],
       "entry": 708.73,
       "entryDate": "2026-11-30",
       "r": 61.93,
       "partialBooked": false,
-      "maxHigh": 765
+      "maxHigh": 782
     },
     {
       "id": "2026-11-16_LOTUSDEV",
@@ -351,8 +356,8 @@
       "riskPct": 7.65,
       "target": 6664.99,
       "confidence": 52.44,
-      "lastDate": "2026-12-15",
-      "lastClose": 6406.5,
+      "lastDate": "2026-12-16",
+      "lastClose": 6292.5,
       "events": [
         {
           "date": "2026-11-20",
@@ -389,8 +394,8 @@
       "riskPct": 10.67,
       "target": 519.89,
       "confidence": 64.69,
-      "lastDate": "2026-12-15",
-      "lastClose": 442.25,
+      "lastDate": "2026-12-16",
+      "lastClose": 445.9,
       "events": [
         {
           "date": "2026-11-27",
@@ -481,8 +486,8 @@
       "riskPct": 9.11,
       "target": 3128.74,
       "confidence": 54.79,
-      "lastDate": "2026-12-15",
-      "lastClose": 2414.4,
+      "lastDate": "2026-12-16",
+      "lastClose": 2408,
       "events": [
         {
           "date": "2026-11-27",
@@ -519,8 +524,8 @@
       "riskPct": 6.28,
       "target": 2272.45,
       "confidence": 69.88,
-      "lastDate": "2026-12-15",
-      "lastClose": 1917.1,
+      "lastDate": "2026-12-16",
+      "lastClose": 1882,
       "events": [
         {
           "date": "2026-12-04",
@@ -557,8 +562,8 @@
       "riskPct": 8.46,
       "target": 352.72,
       "confidence": 65.26,
-      "lastDate": "2026-12-15",
-      "lastClose": 273.86,
+      "lastDate": "2026-12-16",
+      "lastClose": 275.53,
       "events": [
         {
           "date": "2026-12-11",
@@ -585,8 +590,8 @@
       "riskPct": 6.2,
       "target": 1159.66,
       "confidence": 63.71,
-      "lastDate": "2026-12-15",
-      "lastClose": 958.35,
+      "lastDate": "2026-12-16",
+      "lastClose": 945,
       "events": [
         {
           "date": "2026-12-11",
