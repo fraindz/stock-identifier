@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T16:38:53.789Z",
+  "generatedAt": "2026-12-16T16:55:52.543Z",
   "asOf": "2026-12-16",
   "regime": {
     "regime": "caution",
@@ -8,7 +8,7 @@
     "niftyVs50Pct": 5.27,
     "niftyVs200Pct": 6.89,
     "sma50Rising": true,
-    "breadthPct": 43.95,
+    "breadthPct": 43.91,
     "note": "Mixed market: 5 points deducted from every score"
   },
   "rules": {
@@ -25,9 +25,9 @@
       "marketCapCr": 7730,
       "grade": "B",
       "close": 675.6,
-      "avgScore": 70.01,
+      "avgScore": 70.04,
       "swing": {
-        "score": 75.9,
+        "score": 75.97,
         "grade": "B",
         "setup": "breakout",
         "setupNote": "Closed 0.8% above the 20-day high on 10.3× volume",
@@ -36,7 +36,7 @@
         "riskPct": 4.79
       },
       "positional": {
-        "score": 64.11,
+        "score": 64.1,
         "grade": "C",
         "setup": "pullback",
         "setupNote": "47.73% pullback of a 21.24% rally, turned up last week",
@@ -62,12 +62,12 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+12.4% vs Nifty, +19.6% vs Industrials"
+          "note": "+12.4% vs Nifty, +19.5% vs Industrials"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 3.04,
+          "points": 3.11,
           "max": 10,
           "note": "Industrials -1.7% vs Nifty, 39% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -111,9 +111,9 @@
       "marketCapCr": 176439,
       "grade": "B",
       "close": 945,
-      "avgScore": 69.04,
+      "avgScore": 68.97,
       "swing": {
-        "score": 70.89,
+        "score": 70.82,
         "grade": "B",
         "setup": "pullback",
         "setupNote": "Within 1.7% of the rising 20 EMA, RSI 54",
@@ -122,7 +122,7 @@
         "riskPct": 2.62
       },
       "positional": {
-        "score": 67.18,
+        "score": 67.13,
         "grade": "C",
         "setup": "breakout",
         "setupNote": "Closed 0.32% above the 952.45 range high on 1.66× volume",
@@ -148,14 +148,14 @@
           "label": "Relative strength",
           "points": 12.06,
           "max": 15,
-          "note": "+8.5% vs Nifty, +14.9% vs Technology"
+          "note": "+8.5% vs Nifty, +15.0% vs Technology"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.73,
+          "points": 4.66,
           "max": 10,
-          "note": "Technology +0.3% vs Nifty, 44% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
+          "note": "Technology +0.3% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
         {
           "key": "setup",
