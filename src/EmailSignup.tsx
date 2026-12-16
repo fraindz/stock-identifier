@@ -20,7 +20,7 @@ const EMAIL = /^[^@\s]+@[^@\s]+\.[^@\s]+$/
 
 type Status = { kind: 'idle' } | { kind: 'saving' } | { kind: 'done' } | { kind: 'error'; message: string }
 
-// "Remind on email" button for the follow bar: signs a visitor up for the daily hotlist email.
+// "Get Notified" button for the follow bar: signs a visitor up for the daily hotlist email.
 // They get it only after confirming their address from the email this sends.
 export function EmailSignup() {
   const [open, setOpen] = useState(false)
@@ -61,7 +61,7 @@ export function EmailSignup() {
   return (
     <div className="email-signup" ref={boxRef}>
       <button type="button" aria-expanded={open} onClick={() => setOpen(!open)}>
-        Remind on email
+        Get Notified
       </button>
       {open && (
         <form className="email-popover" onSubmit={submit}>

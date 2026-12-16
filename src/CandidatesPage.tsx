@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 import { formatDay, inr, signed, toneOf } from './format'
 import { StockCell } from './TableCells'
 import type { CandidatesData, Portfolio } from './types'
+import CautionNote from './CautionNote'
 
 export default function CandidatesPage({ data, portfolio }: { data: CandidatesData; portfolio: Portfolio | null }) {
   const [query, setQuery] = useState('')
@@ -21,6 +22,7 @@ export default function CandidatesPage({ data, portfolio }: { data: CandidatesDa
         <p className="meta">
           Top <strong>{data.candidates.length}</strong> of {data.eligibleCount} eligible ({data.trendUniverse} pass the trend
           filter) · week of {formatDay(data.reviewWeek)} · data as of {formatDay(data.asOf)}
+          <CautionNote />
         </p>
       </header>
       <div className="controls">

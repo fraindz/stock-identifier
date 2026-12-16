@@ -3,6 +3,7 @@ import { formatDay, inr, signed, toneOf } from './format'
 import { StockCell } from './TableCells'
 import { RegimeBanner } from './TradeParts'
 import type { Grade, QualityData, QualityStock } from './types'
+import CautionNote from './CautionNote'
 
 const GRADE_ACTIONS: Record<Grade, string> = {
   A: 'Detailed analysis and entry monitoring',
@@ -71,6 +72,7 @@ export default function QualityPage({ data, title }: { data: QualityData; title:
           <strong>{graded.length}</strong> graded of {data.scoredCount} stocks with market cap ≥ ₹{inr.format(data.minMarketCapCr ?? 1000)} Cr and
           20-day traded value ≥ ₹{inr.format(data.minTradedValueCr ?? 10)} Cr · A {counts.A} · B {counts.B} · C {counts.C} · data as of{' '}
           {formatDay(data.asOf)}
+          <CautionNote />
           {!data.deliveryAvailable && ' · delivery data unavailable today'}
         </p>
       </header>

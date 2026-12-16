@@ -64,10 +64,6 @@ const HIDDEN_PATHS = new Set([
   '#/still-uptrend',
 ])
 
-const CAUTION_KINDS = new Set<Page['kind']>(['hotlist', 'candidates', 'quality'])
-const CAUTION_TEXT =
-  'Caution: The list here is just to help find out potential candidates to start your analysis. No buy/sell recommendation. Do your own research'
-
 const pageFromHash = (): Page => {
   const hash = window.location.hash === '#/top-bets' ? '#/top-10-bets' : window.location.hash
   return PAGES.find((p) => p.path === hash) ?? PAGES[0]
@@ -214,7 +210,7 @@ function App() {
       <div className="follow-bar">
         <span>Enjoying the screens? Follow along for updates and trade ideas.</span>
         <a href="https://x.com/candleandcarry" target="_blank" rel="noreferrer">
-          Follow @candleandcarry on X
+          Follow on X
         </a>
         <EmailSignup />
       </div>
@@ -241,14 +237,6 @@ function App() {
               </a>
             ))}
         </nav>
-      )}
-      {CAUTION_KINDS.has(page.kind) && (
-        <div className="caution-ticker" role="note" aria-label={CAUTION_TEXT}>
-          <div className="caution-track" aria-hidden="true">
-            <span>{CAUTION_TEXT}</span>
-            <span>{CAUTION_TEXT}</span>
-          </div>
-        </div>
       )}
       {error ? (
         <p className="notice">{error}</p>

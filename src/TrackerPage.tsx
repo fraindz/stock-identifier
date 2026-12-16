@@ -5,6 +5,17 @@ import { EXIT_LABEL, MODE_LABEL, openR, rText, type TrackerMode } from './tracki
 import type { TrackedTrade, TrackerData, TrackerSummaryRow } from './types'
 
 type Mode = TrackerMode
+type SortKey = 'recent' | 'signalNewest' | 'signalOldest' | 'exitNewest' | 'exitOldest' | 'name'
+const lastActivity = (t: TrackedTrade) => t.exitDate ?? t.entryDate ?? t.addedDate
+const SORTERS: Record<SortKey, (a: TrackedTrade, b: TrackedTrade) => number> = {
+  recent: (a, b) => lastActivity(b).localeCompare(lastActivity(a)),
+  signalNewest: (a, b) => b.addedDate.localeCompare(a.addedDate) || a.name.localeCompare(b.name),
+  signalOldest: (a, b) => a.addedDate.localeCompare(b.addedDate) || a.name.localeCompare(b.name),
+  // Trades that haven't exited yet go last in both directions.
+  exitNewest: (a, b) => (b.exitDate ?? '').localeCompare(a.exitDate ?? '') || a.name.localeCompare(b.name),
+  exitOldest: (a, b) => (a.exitDate ?? '\uffff').localeCompare(b.exitDate ?? '\uffff') || a.name.localeCompare(b.name),
+  name: (a, b) => a.name.localeCompare(b.name) || b.addedDate.localeCompare(a.addedDate),
+}
 const STATUS_LABEL: Record<TrackedTrade['status'], string> = { watch: 'Watch', active: 'Active', closed: 'Closed', expired: 'Expired', cancelled: 'Cancelled' }
 // Fewer closed trades than this and the averages are mostly noise.
 const MIN_SAMPLE = 20
@@ -68,32 +79,66 @@ function SummaryTable({ rows }: { rows: TrackerSummaryRow[] }) {
   )
 }
 
+function StatCard({ value, label, tone }: { value: number; label: string; tone?: 'up' | 'down' }) {
+  return (
+    <div className="stat-card">
+      <div className={tone ? `stat-value ${tone}` : 'stat-value'}>{value}</div>
+      <div className="stat-label">{label}</div>
+    </div>
+  )
+}
+
 export default function TrackerPage({ data }: { data: TrackerData }) {
-  const [mode, setMode] = useState<Mode | 'all'>('all')
+  const [mode, setMode] = useState<Mode | 'all'>('hotlist')
   const [status, setStatus] = useState<TrackedTrade['status'] | 'all'>('all')
   const [query, setQuery] = useState('')
+  const [sort, setSort] = useState<SortKey>('recent')
 
   const trades = useMemo(() => {
     const q = query.trim().toLowerCase()
     return data.trades
       .filter((t) => (mode === 'all' || t.mode === mode) && (status === 'all' || t.status === status))
       .filter((t) => !q || t.symbol.toLowerCase().includes(q) || t.name.toLowerCase().includes(q))
-      .sort((a, b) => (b.exitDate ?? b.entryDate ?? b.addedDate).localeCompare(a.exitDate ?? a.entryDate ?? a.addedDate))
-  }, [data, mode, status, query])
+      .sort(SORTERS[sort])
+  }, [data, mode, status, query, sort])
 
-  const summary = data.summary.filter((r) => mode === 'all' || r.mode === mode)
-  const closedCount = data.trades.filter((t) => t.status === 'closed').length
+  // The stat cards count Hotlist trades only.
+  const hotlist = data.trades.filter((t) => t.mode === 'hotlist')
+  const closed = hotlist.filter((t) => t.status === 'closed')
+  // The Closed card counts every finished signal, including those that never triggered.
+  const closedCount = hotlist.filter((t) => t.status === 'closed' || t.status === 'cancelled' || t.status === 'expired').length
+  const activeCount = hotlist.filter((t) => t.status === 'active').length
+  const watchCount = hotlist.filter((t) => t.status === 'watch').length
+  // Same split as the summary's win rate: above 0R is a win, anything else (breakeven included) a loss.
+  const winCount = closed.filter((t) => t.rMultiple! > 0).length
+  const lossCount = closed.length - winCount
   const { rules } = data
 
   return (
     <>
       <header>
         <h1>Grade tracker</h1>
-        <p className="meta">
-          Every A/B stock on Rolling swing and Positional, and every Hotlist stock, as a paper trade · tracking since {formatDay(data.startedOn)} ·{' '}
-          <strong>{data.trades.length}</strong> signals, <strong>{closedCount}</strong> closed · prices as of {formatDay(data.asOf)}
-        </p>
+        <p className="meta">Prices as of {formatDay(data.asOf)}</p>
       </header>
+
+      <div className="stat-cards">
+        <div className="stat-group">
+          <div className="stat-group-label">Hotlist signals</div>
+          <div className="stat-group-cards">
+            <StatCard value={hotlist.length} label="Signals" />
+            <StatCard value={closedCount} label="Closed" />
+            <StatCard value={activeCount} label="Active" />
+            <StatCard value={watchCount} label="Watching" />
+          </div>
+        </div>
+        <div className="stat-group">
+          <div className="stat-group-label">Of {closed.length} traded and closed</div>
+          <div className="stat-group-cards">
+            <StatCard value={winCount} label="Wins" tone="up" />
+            <StatCard value={lossCount} label="Losses" tone="down" />
+          </div>
+        </div>
+      </div>
 
       <section aria-label="Order rules">
         <p className="meta performance-note">
@@ -104,7 +149,7 @@ export default function TrackerPage({ data }: { data: TrackerData }) {
       </section>
 
       <h2>Do higher grades do better?</h2>
-      <SummaryTable rows={summary} />
+      <SummaryTable rows={data.summary} />
       <p className="meta performance-note">
         Compare A with B on <strong>Avg R</strong> (average result per closed trade, in multiples of the initial risk) and on
         win rate. Treat any row with fewer than {MIN_SAMPLE} closed trades as anecdotal. Trigger rate counts only signals
@@ -127,6 +172,17 @@ export default function TrackerPage({ data }: { data: TrackerData }) {
           ))}
         </select>
         <input type="search" placeholder="Search symbol or name" value={query} onChange={(e) => setQuery(e.target.value)} />
+        <label>
+          Sort by
+          <select value={sort} onChange={(e) => setSort(e.target.value as SortKey)}>
+            <option value="recent">Latest activity</option>
+            <option value="signalNewest">Signal date (newest)</option>
+            <option value="signalOldest">Signal date (oldest)</option>
+            <option value="exitNewest">Exit date (newest)</option>
+            <option value="exitOldest">Exit date (oldest)</option>
+            <option value="name">Stock name (A–Z)</option>
+          </select>
+        </label>
       </div>
 
       <div className="table-wrap">

@@ -105,13 +105,14 @@
   display: flex;
   gap: 4px;
   overflow-x: auto;
+  overflow-y: hidden;
   margin-bottom: 24px;
-  border-bottom: 1px solid var(--border);
+  /* Inset line instead of a border, so the active tab's underline covers it without overflowing. */
+  box-shadow: inset 0 -1px var(--border);
 }
 
 .tabs a {
   flex: none;
-  margin-bottom: -1px;
   padding: 8px 14px;
   border-bottom: 2px solid transparent;
   color: var(--muted);
@@ -176,6 +177,51 @@ h1 {
 
 .meta strong {
   color: var(--text-h);
+}
+
+.stat-cards {
+  display: flex;
+  gap: 32px;
+  margin: 16px 0 24px;
+}
+
+.stat-group + .stat-group {
+  padding-left: 32px;
+  border-left: 1px solid var(--border);
+}
+
+.stat-group-label {
+  margin-bottom: 6px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.stat-group-cards {
+  display: flex;
+  gap: 12px;
+}
+
+.stat-card {
+  min-width: 110px;
+  padding: 10px 14px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+.stat-value {
+  color: var(--text-h);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.stat-label {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
 }
 
 .notice {
@@ -575,37 +621,7 @@ tr.expanded td {
   white-space: nowrap;
 }
 
-.caution-ticker {
-  overflow: hidden;
-  margin: 12px 0 16px;
-  padding: 8px 0;
-  border: 1px solid var(--caution);
-  border-radius: 6px;
-  background: color-mix(in srgb, var(--caution) 10%, transparent);
+.caution-note {
   color: var(--caution);
   font-weight: 600;
-  white-space: nowrap;
-}
-
-.caution-track {
-  display: inline-flex;
-  animation: caution-scroll 30s linear infinite;
-}
-
-.caution-track span {
-  padding-right: 6rem;
-}
-
-.caution-ticker:hover .caution-track {
-  animation-play-state: paused;
-}
-
-@keyframes caution-scroll {
-  from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .caution-track { animation: none; }
-  .caution-track span + span { display: none; }
 }

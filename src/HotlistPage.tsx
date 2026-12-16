@@ -3,6 +3,7 @@ import { formatDay, inr, signed, toneOf } from './format'
 import { RegimeBanner } from './TradeParts'
 import { openR, rText } from './tracking'
 import type { HotlistData, HotStock, Portfolio, TrackedTrade, TrackerData } from './types'
+import CautionNote from './CautionNote'
 
 function OrderStatus({ trade }: { trade: TrackedTrade | undefined }) {
   if (!trade) return <span className="muted">—</span>
@@ -52,6 +53,7 @@ export default function HotlistPage({ data, tracker, portfolio }: { data: Hotlis
         <h1>Hotlist</h1>
         <p className="meta">
           <strong>{stocks.length}</strong> stocks strong on both Rolling swing and Positional · data as of {formatDay(data.asOf)}
+          <CautionNote />
         </p>
       </header>
 
