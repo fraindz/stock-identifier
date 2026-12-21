@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T16:37:22.295Z",
+  "generatedAt": "2026-12-21T16:53:17.463Z",
   "asOf": "2026-12-21",
-  "universeSize": 1741,
+  "universeSize": 1737,
   "stocks": [
     {
       "symbol": "BELRISE",
@@ -104,26 +104,6 @@
       "score": 99.48
     },
     {
-      "symbol": "DCMSRIND",
-      "name": "DCM Shriram Industries Limited",
-      "sector": "Consumer Defensive",
-      "marketCapCr": 578,
-      "suggestionDate": "2026-12-21",
-      "close": 66.43,
-      "change5Pct": -7.21,
-      "change20Pct": 19.14,
-      "rsi": 55.32,
-      "ema20": 66.33,
-      "ema50": 59.7,
-      "volumeRatio": 0.36,
-      "high20": 74.21,
-      "atr": 3.8,
-      "entry": 66.43,
-      "stop": 60.73,
-      "target": 83.52,
-      "score": 98.97
-    },
-    {
       "symbol": "BAJAJHCARE",
       "name": "Bajaj HealthCare Limited",
       "sector": "Healthcare",
@@ -141,7 +121,27 @@
       "entry": 458.1,
       "stop": 420.1,
       "target": 502.98,
-      "score": 98.96
+      "score": 98.95
+    },
+    {
+      "symbol": "DCMSRIND",
+      "name": "DCM Shriram Industries Limited",
+      "sector": "Consumer Defensive",
+      "marketCapCr": 578,
+      "suggestionDate": "2026-12-21",
+      "close": 66.43,
+      "change5Pct": -7.21,
+      "change20Pct": 19.14,
+      "rsi": 55.32,
+      "ema20": 66.33,
+      "ema50": 59.7,
+      "volumeRatio": 0.36,
+      "high20": 74.21,
+      "atr": 3.8,
+      "entry": 66.43,
+      "stop": 60.73,
+      "target": 83.52,
+      "score": 98.95
     },
     {
       "symbol": "HITECHCORP",
@@ -161,7 +161,7 @@
       "entry": 420.2,
       "stop": 407.94,
       "target": 456.99,
-      "score": 98.51
+      "score": 98.48
     },
     {
       "symbol": "MACPOWER",
@@ -181,7 +181,7 @@
       "entry": 2464.9,
       "stop": 2251.13,
       "target": 2794.06,
-      "score": 98.45
+      "score": 98.43
     },
     {
       "symbol": "IVALUE",
@@ -201,7 +201,7 @@
       "entry": 315.72,
       "stop": 273.88,
       "target": 332.29,
-      "score": 98.45
+      "score": 98.43
     },
     {
       "symbol": "CUPID",
@@ -221,7 +221,7 @@
       "entry": 431.7,
       "stop": 400.68,
       "target": 479.75,
-      "score": 97.94
+      "score": 97.91
     },
     {
       "symbol": "SYSTMTXC",
@@ -241,7 +241,7 @@
       "entry": 91.79,
       "stop": 83.79,
       "target": 115.79,
-      "score": 97.93
+      "score": 97.91
     },
     {
       "symbol": "WCIL",
@@ -261,7 +261,7 @@
       "entry": 89.73,
       "stop": 84.23,
       "target": 106.22,
-      "score": 97.76
+      "score": 97.73
     },
     {
       "symbol": "SWARAJ",
@@ -281,7 +281,7 @@
       "entry": 412.3,
       "stop": 383.16,
       "target": 454.4,
-      "score": 97.42
+      "score": 97.38
     },
     {
       "symbol": "ABINFRA",
@@ -301,7 +301,7 @@
       "entry": 16.09,
       "stop": 14.5,
       "target": 20.86,
-      "score": 97.41
+      "score": 97.38
     },
     {
       "symbol": "LAURUSLABS",
@@ -321,7 +321,7 @@
       "entry": 2690.6,
       "stop": 2570.42,
       "target": 2874.46,
-      "score": 96.91
+      "score": 96.86
     },
     {
       "symbol": "KITEX",
@@ -341,27 +341,7 @@
       "entry": 179.59,
       "stop": 160.32,
       "target": 233.21,
-      "score": 96.89
-    },
-    {
-      "symbol": "INA",
-      "name": "Insolation Energy Limited",
-      "sector": "Technology",
-      "marketCapCr": 1740,
-      "suggestionDate": "2026-12-21",
-      "close": 78.91,
-      "change5Pct": 5.73,
-      "change20Pct": 16.01,
-      "rsi": 57.99,
-      "ema20": 77.04,
-      "ema50": 76.97,
-      "volumeRatio": 0.67,
-      "high20": 94.25,
-      "atr": 5.47,
-      "entry": 78.91,
-      "stop": 70.7,
-      "target": 103.54,
-      "score": 96.39
+      "score": 96.86
     },
     {
       "symbol": "GMMPFAUDLR",
@@ -381,7 +361,27 @@
       "entry": 1594.6,
       "stop": 1479.37,
       "target": 1660.04,
-      "score": 96.37
+      "score": 96.34
+    },
+    {
+      "symbol": "INA",
+      "name": "Insolation Energy Limited",
+      "sector": "Technology",
+      "marketCapCr": 1740,
+      "suggestionDate": "2026-12-21",
+      "close": 78.91,
+      "change5Pct": 5.73,
+      "change20Pct": 16.01,
+      "rsi": 57.99,
+      "ema20": 77.04,
+      "ema50": 76.97,
+      "volumeRatio": 0.67,
+      "high20": 94.25,
+      "atr": 5.47,
+      "entry": 78.91,
+      "stop": 70.7,
+      "target": 103.54,
+      "score": 96.34
     },
     {
       "symbol": "DIAMONDYD",
@@ -401,27 +401,7 @@
       "entry": 1046.7,
       "stop": 1004.49,
       "target": 1173.34,
-      "score": 96.27
-    },
-    {
-      "symbol": "EFCIL",
-      "name": "EFC (I) Limited",
-      "sector": "Real Estate",
-      "marketCapCr": 2586,
-      "suggestionDate": "2026-12-21",
-      "close": 174.77,
-      "change5Pct": -1.59,
-      "change20Pct": 12.99,
-      "rsi": 60.53,
-      "ema20": 174,
-      "ema50": 172.95,
-      "volumeRatio": 1.69,
-      "high20": 183.39,
-      "atr": 5.01,
-      "entry": 174.77,
-      "stop": 167.26,
-      "target": 197.31,
-      "score": 95.88
+      "score": 96.21
     },
     {
       "symbol": "CHEMPLASTS",
@@ -441,7 +421,27 @@
       "entry": 338.4,
       "stop": 301.91,
       "target": 365.62,
-      "score": 95.85
+      "score": 95.81
+    },
+    {
+      "symbol": "EFCIL",
+      "name": "EFC (I) Limited",
+      "sector": "Real Estate",
+      "marketCapCr": 2586,
+      "suggestionDate": "2026-12-21",
+      "close": 174.77,
+      "change5Pct": -1.59,
+      "change20Pct": 12.99,
+      "rsi": 60.53,
+      "ema20": 174,
+      "ema50": 172.95,
+      "volumeRatio": 1.69,
+      "high20": 183.39,
+      "atr": 5.01,
+      "entry": 174.77,
+      "stop": 167.26,
+      "target": 197.31,
+      "score": 95.81
     },
     {
       "symbol": "RUSTOMJEE",
@@ -461,27 +461,7 @@
       "entry": 418.9,
       "stop": 393.27,
       "target": 495.79,
-      "score": 95.52
-    },
-    {
-      "symbol": "SHRINGARMS",
-      "name": "Shringar House of Mangalsutra Limited",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 2582,
-      "suggestionDate": "2026-12-21",
-      "close": 267.75,
-      "change5Pct": 0.6,
-      "change20Pct": 13.33,
-      "rsi": 51.79,
-      "ema20": 269.88,
-      "ema50": 266.4,
-      "volumeRatio": 0.38,
-      "high20": 300,
-      "atr": 13.31,
-      "entry": 267.75,
-      "stop": 247.78,
-      "target": 327.65,
-      "score": 95.36
+      "score": 95.45
     },
     {
       "symbol": "SYNCOMF",
@@ -501,87 +481,27 @@
       "entry": 29.2,
       "stop": 25.93,
       "target": 31.91,
-      "score": 95.34
+      "score": 95.29
     },
     {
-      "symbol": "MCX",
-      "name": "Multi Commodity Exchange of India Limited",
-      "sector": "Financial Services",
-      "marketCapCr": 103185,
+      "symbol": "SHRINGARMS",
+      "name": "Shringar House of Mangalsutra Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 2582,
       "suggestionDate": "2026-12-21",
-      "close": 4054.2,
-      "change5Pct": -1.76,
-      "change20Pct": 14.69,
-      "rsi": 53.67,
-      "ema20": 3966.38,
-      "ema50": 3714.07,
-      "volumeRatio": 0.84,
-      "high20": 4178.9,
-      "atr": 130.46,
-      "entry": 4054.2,
-      "stop": 3858.5,
-      "target": 4220.69,
-      "score": 94.85
-    },
-    {
-      "symbol": "ADVENZYMES",
-      "name": "Advanced Enzyme Technologies Limited",
-      "sector": "Basic Materials",
-      "marketCapCr": 3301,
-      "suggestionDate": "2026-12-21",
-      "close": 305.8,
-      "change5Pct": 8,
-      "change20Pct": 5.28,
-      "rsi": 67.18,
-      "ema20": 289.12,
-      "ema50": 286.12,
-      "volumeRatio": 6.42,
-      "high20": 310.5,
-      "atr": 9.07,
-      "entry": 305.8,
-      "stop": 292.19,
-      "target": 346.62,
-      "score": 94.78
-    },
-    {
-      "symbol": "AVALON",
-      "name": "Avalon Technologies Limited",
-      "sector": "Technology",
-      "marketCapCr": 15250,
-      "suggestionDate": "2026-12-21",
-      "close": 2279.6,
-      "change5Pct": 3.75,
-      "change20Pct": 31.9,
-      "rsi": 68.99,
-      "ema20": 2091.94,
-      "ema50": 2057.04,
-      "volumeRatio": 0.97,
-      "high20": 2299.8,
-      "atr": 101.26,
-      "entry": 2279.6,
-      "stop": 2127.7,
-      "target": 2644.18,
-      "score": 94.56
-    },
-    {
-      "symbol": "ARIS",
-      "name": "Arisinfra Solutions Limited",
-      "sector": "Industrials",
-      "marketCapCr": 1788,
-      "suggestionDate": "2026-12-21",
-      "close": 218.61,
-      "change5Pct": 2.83,
-      "change20Pct": 32.52,
-      "rsi": 63.67,
-      "ema20": 197.15,
-      "ema50": 174.88,
-      "volumeRatio": 0.66,
-      "high20": 220.97,
-      "atr": 11.79,
-      "entry": 218.61,
-      "stop": 200.93,
-      "target": 271.66,
-      "score": 94.56
+      "close": 267.75,
+      "change5Pct": 0.6,
+      "change20Pct": 13.33,
+      "rsi": 51.79,
+      "ema20": 269.88,
+      "ema50": 266.4,
+      "volumeRatio": 0.38,
+      "high20": 300,
+      "atr": 13.31,
+      "entry": 267.75,
+      "stop": 247.78,
+      "target": 327.65,
+      "score": 95.29
     },
     {
       "symbol": "SHARDAMOTR",
@@ -601,27 +521,67 @@
       "entry": 1119.3,
       "stop": 1057.35,
       "target": 1196.24,
-      "score": 94.33
+      "score": 94.76
     },
     {
-      "symbol": "GKWLIMITED",
-      "name": "GKW Limited",
-      "sector": "Industrials",
-      "marketCapCr": 985,
+      "symbol": "ADVENZYMES",
+      "name": "Advanced Enzyme Technologies Limited",
+      "sector": "Basic Materials",
+      "marketCapCr": 3301,
       "suggestionDate": "2026-12-21",
-      "close": 1651.3,
-      "change5Pct": 0.08,
-      "change20Pct": -2.27,
-      "rsi": 50.27,
-      "ema20": 1650.51,
-      "ema50": 1634.69,
-      "volumeRatio": 7.73,
-      "high20": 1700,
-      "atr": 34.98,
-      "entry": 1651.3,
-      "stop": 1598.83,
-      "target": 1808.7,
-      "score": 94.03
+      "close": 305.8,
+      "change5Pct": 8,
+      "change20Pct": 5.28,
+      "rsi": 67.18,
+      "ema20": 289.12,
+      "ema50": 286.12,
+      "volumeRatio": 6.42,
+      "high20": 310.5,
+      "atr": 9.07,
+      "entry": 305.8,
+      "stop": 292.19,
+      "target": 346.62,
+      "score": 94.7
+    },
+    {
+      "symbol": "AVALON",
+      "name": "Avalon Technologies Limited",
+      "sector": "Technology",
+      "marketCapCr": 15250,
+      "suggestionDate": "2026-12-21",
+      "close": 2279.6,
+      "change5Pct": 3.75,
+      "change20Pct": 31.9,
+      "rsi": 68.99,
+      "ema20": 2091.94,
+      "ema50": 2057.04,
+      "volumeRatio": 0.97,
+      "high20": 2299.8,
+      "atr": 101.26,
+      "entry": 2279.6,
+      "stop": 2127.7,
+      "target": 2644.18,
+      "score": 94.5
+    },
+    {
+      "symbol": "ARIS",
+      "name": "Arisinfra Solutions Limited",
+      "sector": "Industrials",
+      "marketCapCr": 1788,
+      "suggestionDate": "2026-12-21",
+      "close": 218.61,
+      "change5Pct": 2.83,
+      "change20Pct": 32.52,
+      "rsi": 63.67,
+      "ema20": 197.15,
+      "ema50": 174.88,
+      "volumeRatio": 0.66,
+      "high20": 220.97,
+      "atr": 11.79,
+      "entry": 218.61,
+      "stop": 200.93,
+      "target": 271.66,
+      "score": 94.5
     },
     {
       "symbol": "COCKERILL",
@@ -641,7 +601,27 @@
       "entry": 7616,
       "stop": 7161.93,
       "target": 8978.21,
-      "score": 93.81
+      "score": 94.24
+    },
+    {
+      "symbol": "GKWLIMITED",
+      "name": "GKW Limited",
+      "sector": "Industrials",
+      "marketCapCr": 985,
+      "suggestionDate": "2026-12-21",
+      "close": 1651.3,
+      "change5Pct": 0.08,
+      "change20Pct": -2.27,
+      "rsi": 50.27,
+      "ema20": 1650.51,
+      "ema50": 1634.69,
+      "volumeRatio": 7.73,
+      "high20": 1700,
+      "atr": 34.98,
+      "entry": 1651.3,
+      "stop": 1598.83,
+      "target": 1808.7,
+      "score": 93.94
     },
     {
       "symbol": "PARAS",
@@ -661,7 +641,7 @@
       "entry": 1613.4,
       "stop": 1477.94,
       "target": 2019.78,
-      "score": 93.78
+      "score": 93.72
     },
     {
       "symbol": "SAATVIKGL",
@@ -681,47 +661,7 @@
       "entry": 400.35,
       "stop": 371.39,
       "target": 487.22,
-      "score": 93.3
-    },
-    {
-      "symbol": "SUNSHIEL",
-      "name": "Sunshield Chemicals Limited",
-      "sector": "Basic Materials",
-      "marketCapCr": 936,
-      "suggestionDate": "2026-12-21",
-      "close": 1064.25,
-      "change5Pct": 12.03,
-      "change20Pct": 13.36,
-      "rsi": 73.43,
-      "ema20": 963.4,
-      "ema50": 994.1,
-      "volumeRatio": 6.79,
-      "high20": 1088,
-      "atr": 33.77,
-      "entry": 1064.25,
-      "stop": 1013.6,
-      "target": 1216.21,
-      "score": 93.28
-    },
-    {
-      "symbol": "GSPCROP",
-      "name": "GSP Crop Science Limited",
-      "sector": "Basic Materials",
-      "marketCapCr": 2454,
-      "suggestionDate": "2026-12-21",
-      "close": 527.45,
-      "change5Pct": 7.5,
-      "change20Pct": 29.13,
-      "rsi": 62.36,
-      "ema20": 487.83,
-      "ema50": 478.21,
-      "volumeRatio": 1.54,
-      "high20": 530,
-      "atr": 22.4,
-      "entry": 527.45,
-      "stop": 493.84,
-      "target": 628.27,
-      "score": 93.26
+      "score": 93.72
     },
     {
       "symbol": "ACE",
@@ -741,7 +681,47 @@
       "entry": 1318.2,
       "stop": 1253.64,
       "target": 1421.07,
-      "score": 92.78
+      "score": 93.19
+    },
+    {
+      "symbol": "GSPCROP",
+      "name": "GSP Crop Science Limited",
+      "sector": "Basic Materials",
+      "marketCapCr": 2454,
+      "suggestionDate": "2026-12-21",
+      "close": 527.45,
+      "change5Pct": 7.5,
+      "change20Pct": 29.13,
+      "rsi": 62.36,
+      "ema20": 487.83,
+      "ema50": 478.21,
+      "volumeRatio": 1.54,
+      "high20": 530,
+      "atr": 22.4,
+      "entry": 527.45,
+      "stop": 493.84,
+      "target": 628.27,
+      "score": 93.19
+    },
+    {
+      "symbol": "SUNSHIEL",
+      "name": "Sunshield Chemicals Limited",
+      "sector": "Basic Materials",
+      "marketCapCr": 936,
+      "suggestionDate": "2026-12-21",
+      "close": 1064.25,
+      "change5Pct": 12.03,
+      "change20Pct": 13.36,
+      "rsi": 73.43,
+      "ema20": 963.4,
+      "ema50": 994.1,
+      "volumeRatio": 6.79,
+      "high20": 1088,
+      "atr": 33.77,
+      "entry": 1064.25,
+      "stop": 1013.6,
+      "target": 1216.21,
+      "score": 93.18
     },
     {
       "symbol": "SUDEEPPHRM",
@@ -761,27 +741,7 @@
       "entry": 1551.3,
       "stop": 1419.42,
       "target": 1666.6,
-      "score": 92.75
-    },
-    {
-      "symbol": "ONIXSOLAR",
-      "name": "Onix Solar Energy Limited",
-      "sector": "Technology",
-      "marketCapCr": 1162,
-      "suggestionDate": "2026-12-21",
-      "close": 315.15,
-      "change5Pct": 10.79,
-      "change20Pct": 25.96,
-      "rsi": 59.53,
-      "ema20": 292.47,
-      "ema50": 302.9,
-      "volumeRatio": 4.29,
-      "high20": 315.35,
-      "atr": 14.44,
-      "entry": 315.15,
-      "stop": 293.49,
-      "target": 380.13,
-      "score": 92.54
+      "score": 92.67
     },
     {
       "symbol": "GATEWAY",
@@ -801,47 +761,27 @@
       "entry": 53.22,
       "stop": 49.29,
       "target": 65.01,
-      "score": 92.27
+      "score": 92.67
     },
     {
-      "symbol": "SHUKRAMED",
-      "name": "SHUKRA MEDTECH LIMITED",
-      "sector": "Healthcare",
-      "marketCapCr": 4880,
+      "symbol": "ONIXSOLAR",
+      "name": "Onix Solar Energy Limited",
+      "sector": "Technology",
+      "marketCapCr": 1162,
       "suggestionDate": "2026-12-21",
-      "close": 110.27,
-      "change5Pct": 3.05,
-      "change20Pct": 31.02,
-      "rsi": 55.6,
-      "ema20": 99.89,
-      "ema50": 86.69,
-      "volumeRatio": 0.23,
-      "high20": 112.45,
-      "atr": 5.69,
-      "entry": 110.27,
-      "stop": 101.74,
-      "target": 135.86,
-      "score": 92.23
-    },
-    {
-      "symbol": "BOROLTD",
-      "name": "Borosil Limited",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 4039,
-      "suggestionDate": "2026-12-21",
-      "close": 337.75,
-      "change5Pct": 5.99,
-      "change20Pct": 3.26,
-      "rsi": 65.5,
-      "ema20": 318.48,
-      "ema50": 303.57,
-      "volumeRatio": 4.76,
-      "high20": 339.8,
-      "atr": 10.75,
-      "entry": 337.75,
-      "stop": 321.62,
-      "target": 350.42,
-      "score": 91.79
+      "close": 315.15,
+      "change5Pct": 10.79,
+      "change20Pct": 25.96,
+      "rsi": 59.53,
+      "ema20": 292.47,
+      "ema50": 302.9,
+      "volumeRatio": 4.29,
+      "high20": 315.35,
+      "atr": 14.44,
+      "entry": 315.15,
+      "stop": 293.49,
+      "target": 380.13,
+      "score": 92.42
     },
     {
       "symbol": "ZENTEC",
@@ -861,27 +801,47 @@
       "entry": 1916.7,
       "stop": 1794.07,
       "target": 2145.24,
-      "score": 91.75
+      "score": 92.15
     },
     {
-      "symbol": "SASKEN",
-      "name": "Sasken Technologies Limited",
-      "sector": "Technology",
-      "marketCapCr": 3545,
+      "symbol": "SHUKRAMED",
+      "name": "SHUKRA MEDTECH LIMITED",
+      "sector": "Healthcare",
+      "marketCapCr": 4880,
       "suggestionDate": "2026-12-21",
-      "close": 2333.6,
-      "change5Pct": 9.44,
-      "change20Pct": 26.54,
-      "rsi": 76.74,
-      "ema20": 2070.32,
-      "ema50": 1936.35,
-      "volumeRatio": 2.44,
-      "high20": 2369,
-      "atr": 108.52,
-      "entry": 2333.6,
-      "stop": 2170.82,
-      "target": 2808,
-      "score": 91.71
+      "close": 110.27,
+      "change5Pct": 3.05,
+      "change20Pct": 31.02,
+      "rsi": 55.6,
+      "ema20": 99.89,
+      "ema50": 86.69,
+      "volumeRatio": 0.23,
+      "high20": 112.45,
+      "atr": 5.69,
+      "entry": 110.27,
+      "stop": 101.74,
+      "target": 135.86,
+      "score": 92.15
+    },
+    {
+      "symbol": "BOROLTD",
+      "name": "Borosil Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 4039,
+      "suggestionDate": "2026-12-21",
+      "close": 337.75,
+      "change5Pct": 5.99,
+      "change20Pct": 3.26,
+      "rsi": 65.5,
+      "ema20": 318.48,
+      "ema50": 303.57,
+      "volumeRatio": 4.76,
+      "high20": 339.8,
+      "atr": 10.75,
+      "entry": 337.75,
+      "stop": 321.62,
+      "target": 350.42,
+      "score": 91.67
     },
     {
       "symbol": "ORCHPHARMA",
@@ -901,47 +861,27 @@
       "entry": 1081.3,
       "stop": 987.14,
       "target": 1194.58,
-      "score": 91.24
+      "score": 91.62
     },
     {
-      "symbol": "APEX",
-      "name": "Apex Frozen Foods Limited",
-      "sector": "Consumer Defensive",
-      "marketCapCr": 1150,
+      "symbol": "SASKEN",
+      "name": "Sasken Technologies Limited",
+      "sector": "Technology",
+      "marketCapCr": 3545,
       "suggestionDate": "2026-12-21",
-      "close": 367.95,
-      "change5Pct": 8.46,
-      "change20Pct": 29.7,
-      "rsi": 67.42,
-      "ema20": 334.33,
-      "ema50": 328.68,
-      "volumeRatio": 0.85,
-      "high20": 389.75,
-      "atr": 22.39,
-      "entry": 367.95,
-      "stop": 334.37,
-      "target": 468.7,
-      "score": 91.19
-    },
-    {
-      "symbol": "UNIVPHOTO",
-      "name": "Universus Photo Imagings Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 712,
-      "suggestionDate": "2026-12-21",
-      "close": 650.8,
-      "change5Pct": 13.99,
-      "change20Pct": 44.62,
-      "rsi": 93.41,
-      "ema20": 550.66,
-      "ema50": 510.84,
-      "volumeRatio": 3.97,
-      "high20": 652,
-      "atr": 25.67,
-      "entry": 650.8,
-      "stop": 612.29,
-      "target": 766.32,
-      "score": 91.04
+      "close": 2333.6,
+      "change5Pct": 9.44,
+      "change20Pct": 26.54,
+      "rsi": 76.74,
+      "ema20": 2070.32,
+      "ema50": 1936.35,
+      "volumeRatio": 2.44,
+      "high20": 2369,
+      "atr": 108.52,
+      "entry": 2333.6,
+      "stop": 2170.82,
+      "target": 2808,
+      "score": 91.62
     },
     {
       "symbol": "STUDDS",
@@ -961,7 +901,47 @@
       "entry": 457.95,
       "stop": 415.33,
       "target": 569.54,
-      "score": 90.72
+      "score": 91.1
+    },
+    {
+      "symbol": "APEX",
+      "name": "Apex Frozen Foods Limited",
+      "sector": "Consumer Defensive",
+      "marketCapCr": 1150,
+      "suggestionDate": "2026-12-21",
+      "close": 367.95,
+      "change5Pct": 8.46,
+      "change20Pct": 29.7,
+      "rsi": 67.42,
+      "ema20": 334.33,
+      "ema50": 328.68,
+      "volumeRatio": 0.85,
+      "high20": 389.75,
+      "atr": 22.39,
+      "entry": 367.95,
+      "stop": 334.37,
+      "target": 468.7,
+      "score": 91.1
+    },
+    {
+      "symbol": "UNIVPHOTO",
+      "name": "Universus Photo Imagings Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 712,
+      "suggestionDate": "2026-12-21",
+      "close": 650.8,
+      "change5Pct": 13.99,
+      "change20Pct": 44.62,
+      "rsi": 93.41,
+      "ema20": 550.66,
+      "ema50": 510.84,
+      "volumeRatio": 3.97,
+      "high20": 652,
+      "atr": 25.67,
+      "entry": 650.8,
+      "stop": 612.29,
+      "target": 766.32,
+      "score": 90.91
     },
     {
       "symbol": "MTARTECH",
@@ -981,27 +961,7 @@
       "entry": 7299,
       "stop": 6915,
       "target": 8451,
-      "score": 90.67
-    },
-    {
-      "symbol": "PRIVISCL",
-      "name": "Privi Speciality Chemicals Limited",
-      "sector": "Basic Materials",
-      "marketCapCr": 16333,
-      "suggestionDate": "2026-12-21",
-      "close": 4181.2,
-      "change5Pct": 6.71,
-      "change20Pct": 17.27,
-      "rsi": 87.97,
-      "ema20": 3829.44,
-      "ema50": 3658.16,
-      "volumeRatio": 3.76,
-      "high20": 4196,
-      "atr": 93.96,
-      "entry": 4181.2,
-      "stop": 4040.26,
-      "target": 4604.01,
-      "score": 90.3
+      "score": 90.58
     },
     {
       "symbol": "PROZONER",
@@ -1021,7 +981,27 @@
       "entry": 61,
       "stop": 57.81,
       "target": 69.69,
-      "score": 90.21
+      "score": 90.58
+    },
+    {
+      "symbol": "PRIVISCL",
+      "name": "Privi Speciality Chemicals Limited",
+      "sector": "Basic Materials",
+      "marketCapCr": 16333,
+      "suggestionDate": "2026-12-21",
+      "close": 4181.2,
+      "change5Pct": 6.71,
+      "change20Pct": 17.27,
+      "rsi": 87.97,
+      "ema20": 3829.44,
+      "ema50": 3658.16,
+      "volumeRatio": 3.76,
+      "high20": 4196,
+      "atr": 93.96,
+      "entry": 4181.2,
+      "stop": 4040.26,
+      "target": 4604.01,
+      "score": 90.15
     },
     {
       "symbol": "CARRARO",
@@ -1041,7 +1021,7 @@
       "entry": 598.25,
       "stop": 542.3,
       "target": 696.8,
-      "score": 90.16
+      "score": 90.05
     },
     {
       "symbol": "KELLTONTEC",
@@ -1061,7 +1041,7 @@
       "entry": 12.81,
       "stop": 11.63,
       "target": 16.36,
-      "score": 89.69
+      "score": 90.05
     },
     {
       "symbol": "SCPL",
@@ -1081,27 +1061,7 @@
       "entry": 806.15,
       "stop": 760.68,
       "target": 849.41,
-      "score": 89.64
-    },
-    {
-      "symbol": "ASTRAMICRO",
-      "name": "Astra Microwave Products Limited",
-      "sector": "Technology",
-      "marketCapCr": 17715,
-      "suggestionDate": "2026-12-21",
-      "close": 1827.1,
-      "change5Pct": 3.2,
-      "change20Pct": 11.23,
-      "rsi": 57.14,
-      "ema20": 1738.84,
-      "ema50": 1692.51,
-      "volumeRatio": 2.75,
-      "high20": 1829.7,
-      "atr": 66.44,
-      "entry": 1827.1,
-      "stop": 1727.44,
-      "target": 1979.6,
-      "score": 89.55
+      "score": 89.53
     },
     {
       "symbol": "HALEOSLABS",
@@ -1121,7 +1081,27 @@
       "entry": 1820.2,
       "stop": 1589.24,
       "target": 2513.07,
-      "score": 89.18
+      "score": 89.53
+    },
+    {
+      "symbol": "ASTRAMICRO",
+      "name": "Astra Microwave Products Limited",
+      "sector": "Technology",
+      "marketCapCr": 17715,
+      "suggestionDate": "2026-12-21",
+      "close": 1827.1,
+      "change5Pct": 3.2,
+      "change20Pct": 11.23,
+      "rsi": 57.14,
+      "ema20": 1738.84,
+      "ema50": 1692.51,
+      "volumeRatio": 2.75,
+      "high20": 1829.7,
+      "atr": 66.44,
+      "entry": 1827.1,
+      "stop": 1727.44,
+      "target": 1979.6,
+      "score": 89.39
     },
     {
       "symbol": "MENONBE",
@@ -1141,27 +1121,7 @@
       "entry": 398.25,
       "stop": 365.79,
       "target": 413.8,
-      "score": 89.12
-    },
-    {
-      "symbol": "APLLTD",
-      "name": "Alembic Pharmaceuticals Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 23171,
-      "suggestionDate": "2026-12-21",
-      "close": 1178.8,
-      "change5Pct": 6.4,
-      "change20Pct": 13.24,
-      "rsi": 74.08,
-      "ema20": 1061.35,
-      "ema50": 984.13,
-      "volumeRatio": 3.34,
-      "high20": 1188.9,
-      "atr": 40.25,
-      "entry": 1178.8,
-      "stop": 1118.43,
-      "target": 1359.93,
-      "score": 88.81
+      "score": 89.01
     },
     {
       "symbol": "MAWANASUG",
@@ -1181,27 +1141,27 @@
       "entry": 158.49,
       "stop": 145.02,
       "target": 191.4,
-      "score": 88.66
+      "score": 89.01
     },
     {
-      "symbol": "IDEAFORGE",
-      "name": "ideaForge Technology Limited",
-      "sector": "Industrials",
-      "marketCapCr": 4399,
+      "symbol": "APLLTD",
+      "name": "Alembic Pharmaceuticals Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 23171,
       "suggestionDate": "2026-12-21",
-      "close": 877.45,
-      "change5Pct": 3.16,
-      "change20Pct": 26.63,
-      "rsi": 55.67,
-      "ema20": 836.78,
-      "ema50": 788.71,
-      "volumeRatio": 1.42,
-      "high20": 950.9,
-      "atr": 53.48,
-      "entry": 877.45,
-      "stop": 797.23,
-      "target": 1002.17,
-      "score": 88.6
+      "close": 1178.8,
+      "change5Pct": 6.4,
+      "change20Pct": 13.24,
+      "rsi": 74.08,
+      "ema20": 1061.35,
+      "ema50": 984.13,
+      "volumeRatio": 3.34,
+      "high20": 1188.9,
+      "atr": 40.25,
+      "entry": 1178.8,
+      "stop": 1118.43,
+      "target": 1359.93,
+      "score": 88.64
     },
     {
       "symbol": "DIVISLAB",
@@ -1221,7 +1181,47 @@
       "entry": 12600,
       "stop": 12168.75,
       "target": 13169.39,
-      "score": 88.14
+      "score": 88.48
+    },
+    {
+      "symbol": "IDEAFORGE",
+      "name": "ideaForge Technology Limited",
+      "sector": "Industrials",
+      "marketCapCr": 4399,
+      "suggestionDate": "2026-12-21",
+      "close": 877.45,
+      "change5Pct": 3.16,
+      "change20Pct": 26.63,
+      "rsi": 55.67,
+      "ema20": 836.78,
+      "ema50": 788.71,
+      "volumeRatio": 1.42,
+      "high20": 950.9,
+      "atr": 53.48,
+      "entry": 877.45,
+      "stop": 797.23,
+      "target": 1002.17,
+      "score": 88.48
+    },
+    {
+      "symbol": "THOMASCOOK",
+      "name": "Thomas Cook (India) Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 6010,
+      "suggestionDate": "2026-12-21",
+      "close": 127.76,
+      "change5Pct": -4.86,
+      "change20Pct": 11.43,
+      "rsi": 45.06,
+      "ema20": 129.08,
+      "ema50": 119.17,
+      "volumeRatio": 0.16,
+      "high20": 155,
+      "atr": 6.16,
+      "entry": 127.76,
+      "stop": 118.52,
+      "target": 155.47,
+      "score": 87.96
     },
     {
       "symbol": "AGIIL",
@@ -1241,7 +1241,7 @@
       "entry": 383,
       "stop": 356.33,
       "target": 438.74,
-      "score": 88.08
+      "score": 87.96
     },
     {
       "symbol": "KIRANVYPAR",
@@ -1261,27 +1261,7 @@
       "entry": 214.34,
       "stop": 198.28,
       "target": 230.28,
-      "score": 88.06
-    },
-    {
-      "symbol": "THOMASCOOK",
-      "name": "Thomas Cook (India) Limited",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 5953,
-      "suggestionDate": "2026-12-21",
-      "close": 127.76,
-      "change5Pct": -4.86,
-      "change20Pct": 11.43,
-      "rsi": 45.06,
-      "ema20": 129.08,
-      "ema50": 119.17,
-      "volumeRatio": 0.16,
-      "high20": 155,
-      "atr": 6.16,
-      "entry": 127.76,
-      "stop": 118.52,
-      "target": 155.47,
-      "score": 87.63
+      "score": 87.88
     },
     {
       "symbol": "ACI",
@@ -1301,27 +1281,7 @@
       "entry": 555.95,
       "stop": 513.22,
       "target": 646.2,
-      "score": 87.56
-    },
-    {
-      "symbol": "LOTUSDEV",
-      "name": "Sri Lotus Developers and Realty Limited",
-      "sector": "Industrials",
-      "marketCapCr": 11499,
-      "suggestionDate": "2026-12-21",
-      "close": 235.28,
-      "change5Pct": 0.86,
-      "change20Pct": -0.08,
-      "rsi": 54.84,
-      "ema20": 231.89,
-      "ema50": 227.72,
-      "volumeRatio": 5.7,
-      "high20": 243.85,
-      "atr": 8.82,
-      "entry": 235.28,
-      "stop": 222.04,
-      "target": 254.92,
-      "score": 87.31
+      "score": 87.43
     },
     {
       "symbol": "RACLGEAR",
@@ -1341,7 +1301,27 @@
       "entry": 1730.5,
       "stop": 1579.43,
       "target": 2045.76,
-      "score": 87.11
+      "score": 87.43
+    },
+    {
+      "symbol": "LOTUSDEV",
+      "name": "Sri Lotus Developers and Realty Limited",
+      "sector": "Industrials",
+      "marketCapCr": 11499,
+      "suggestionDate": "2026-12-21",
+      "close": 235.28,
+      "change5Pct": 0.86,
+      "change20Pct": -0.08,
+      "rsi": 54.84,
+      "ema20": 231.89,
+      "ema50": 227.72,
+      "volumeRatio": 5.7,
+      "high20": 243.85,
+      "atr": 8.82,
+      "entry": 235.28,
+      "stop": 222.04,
+      "target": 254.92,
+      "score": 87.12
     },
     {
       "symbol": "DSSL",
@@ -1361,27 +1341,7 @@
       "entry": 1154.4,
       "stop": 1054.62,
       "target": 1453.75,
-      "score": 86.6
-    },
-    {
-      "symbol": "METROPOLIS",
-      "name": "Metropolis Healthcare Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 13759,
-      "suggestionDate": "2026-12-21",
-      "close": 662.8,
-      "change5Pct": 7.35,
-      "change20Pct": 17.1,
-      "rsi": 73.32,
-      "ema20": 613.32,
-      "ema50": 590.45,
-      "volumeRatio": 3.39,
-      "high20": 671.4,
-      "atr": 18.8,
-      "entry": 662.8,
-      "stop": 634.6,
-      "target": 747.4,
-      "score": 86.57
+      "score": 86.91
     },
     {
       "symbol": "AETHER",
@@ -1401,7 +1361,7 @@
       "entry": 2030.4,
       "stop": 1919.36,
       "target": 2126.05,
-      "score": 86.53
+      "score": 86.39
     },
     {
       "symbol": "ORBTEXP",
@@ -1421,7 +1381,27 @@
       "entry": 262.6,
       "stop": 241.11,
       "target": 291.89,
-      "score": 86.08
+      "score": 86.39
+    },
+    {
+      "symbol": "METROPOLIS",
+      "name": "Metropolis Healthcare Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 13759,
+      "suggestionDate": "2026-12-21",
+      "close": 662.8,
+      "change5Pct": 7.35,
+      "change20Pct": 17.1,
+      "rsi": 73.32,
+      "ema20": 613.32,
+      "ema50": 590.45,
+      "volumeRatio": 3.39,
+      "high20": 671.4,
+      "atr": 18.8,
+      "entry": 662.8,
+      "stop": 634.6,
+      "target": 747.4,
+      "score": 86.36
     },
     {
       "symbol": "GLENMARK",
@@ -1441,27 +1421,7 @@
       "entry": 3290,
       "stop": 3131.1,
       "target": 3766.71,
-      "score": 86.01
-    },
-    {
-      "symbol": "LINCOLN",
-      "name": "Lincoln Pharmaceuticals Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 1162,
-      "suggestionDate": "2026-12-21",
-      "close": 580.1,
-      "change5Pct": 10.86,
-      "change20Pct": 13.32,
-      "rsi": 80.68,
-      "ema20": 533.84,
-      "ema50": 536.3,
-      "volumeRatio": 3.49,
-      "high20": 589.5,
-      "atr": 18.87,
-      "entry": 580.1,
-      "stop": 551.79,
-      "target": 665.02,
-      "score": 85.82
+      "score": 85.86
     },
     {
       "symbol": "SPORTKING",
@@ -1481,7 +1441,27 @@
       "entry": 248.25,
       "stop": 227.56,
       "target": 275.32,
-      "score": 85.57
+      "score": 85.86
+    },
+    {
+      "symbol": "LINCOLN",
+      "name": "Lincoln Pharmaceuticals Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 1162,
+      "suggestionDate": "2026-12-21",
+      "close": 580.1,
+      "change5Pct": 10.86,
+      "change20Pct": 13.32,
+      "rsi": 80.68,
+      "ema20": 533.84,
+      "ema50": 536.3,
+      "volumeRatio": 3.49,
+      "high20": 589.5,
+      "atr": 18.87,
+      "entry": 580.1,
+      "stop": 551.79,
+      "target": 665.02,
+      "score": 85.61
     },
     {
       "symbol": "MANAKCOAT",
@@ -1501,27 +1481,7 @@
       "entry": 200.39,
       "stop": 182.24,
       "target": 216.16,
-      "score": 85.49
-    },
-    {
-      "symbol": "ACSTECH",
-      "name": "ACS Technologies Limited",
-      "sector": "Technology",
-      "marketCapCr": 735,
-      "suggestionDate": "2026-12-21",
-      "close": 89.65,
-      "change5Pct": 27.56,
-      "change20Pct": 29.55,
-      "rsi": 82.39,
-      "ema20": 74.19,
-      "ema50": 70.09,
-      "volumeRatio": 3.28,
-      "high20": 91,
-      "atr": 4.92,
-      "entry": 89.65,
-      "stop": 82.27,
-      "target": 111.78,
-      "score": 85.07
+      "score": 85.34
     },
     {
       "symbol": "KOPRAN",
@@ -1541,7 +1501,27 @@
       "entry": 289.1,
       "stop": 263.08,
       "target": 318.1,
-      "score": 85.05
+      "score": 85.34
+    },
+    {
+      "symbol": "ACSTECH",
+      "name": "ACS Technologies Limited",
+      "sector": "Technology",
+      "marketCapCr": 735,
+      "suggestionDate": "2026-12-21",
+      "close": 89.65,
+      "change5Pct": 27.56,
+      "change20Pct": 29.55,
+      "rsi": 82.39,
+      "ema20": 74.19,
+      "ema50": 70.09,
+      "volumeRatio": 3.28,
+      "high20": 91,
+      "atr": 4.92,
+      "entry": 89.65,
+      "stop": 82.27,
+      "target": 111.78,
+      "score": 84.85
     },
     {
       "symbol": "CYIENT",
@@ -1561,7 +1541,7 @@
       "entry": 1464.8,
       "stop": 1378.36,
       "target": 1724.13,
-      "score": 84.97
+      "score": 84.82
     },
     {
       "symbol": "EIMCOELECO",
@@ -1581,47 +1561,7 @@
       "entry": 2725.5,
       "stop": 2543.97,
       "target": 2995.16,
-      "score": 84.54
-    },
-    {
-      "symbol": "VINYLINDIA",
-      "name": "Vinyl Chemicals (India) Limited",
-      "sector": "Basic Materials",
-      "marketCapCr": 567,
-      "suggestionDate": "2026-12-21",
-      "close": 309.24,
-      "change5Pct": -2.32,
-      "change20Pct": 26.96,
-      "rsi": 71.63,
-      "ema20": 282.69,
-      "ema50": 258.17,
-      "volumeRatio": 0.09,
-      "high20": 344,
-      "atr": 18.6,
-      "entry": 309.24,
-      "stop": 281.34,
-      "target": 347.44,
-      "score": 84.46
-    },
-    {
-      "symbol": "ANURAS",
-      "name": "Anupam Rasayan India Ltd",
-      "sector": "Basic Materials",
-      "marketCapCr": 16402,
-      "suggestionDate": "2026-12-21",
-      "close": 1440.7,
-      "change5Pct": 1.27,
-      "change20Pct": 8.37,
-      "rsi": 90.78,
-      "ema20": 1384.15,
-      "ema50": 1310.9,
-      "volumeRatio": 2.53,
-      "high20": 1451.5,
-      "atr": 23.46,
-      "entry": 1440.7,
-      "stop": 1405.5,
-      "target": 1546.29,
-      "score": 84.33
+      "score": 84.82
     },
     {
       "symbol": "MOMSBELIEF",
@@ -1641,7 +1581,47 @@
       "entry": 294.45,
       "stop": 263.39,
       "target": 338.35,
-      "score": 84.02
+      "score": 84.29
+    },
+    {
+      "symbol": "VINYLINDIA",
+      "name": "Vinyl Chemicals (India) Limited",
+      "sector": "Basic Materials",
+      "marketCapCr": 567,
+      "suggestionDate": "2026-12-21",
+      "close": 309.24,
+      "change5Pct": -2.32,
+      "change20Pct": 26.96,
+      "rsi": 71.63,
+      "ema20": 282.69,
+      "ema50": 258.17,
+      "volumeRatio": 0.09,
+      "high20": 344,
+      "atr": 18.6,
+      "entry": 309.24,
+      "stop": 281.34,
+      "target": 347.44,
+      "score": 84.29
+    },
+    {
+      "symbol": "ANURAS",
+      "name": "Anupam Rasayan India Ltd",
+      "sector": "Basic Materials",
+      "marketCapCr": 16402,
+      "suggestionDate": "2026-12-21",
+      "close": 1440.7,
+      "change5Pct": 1.27,
+      "change20Pct": 8.37,
+      "rsi": 90.78,
+      "ema20": 1384.15,
+      "ema50": 1310.9,
+      "volumeRatio": 2.53,
+      "high20": 1451.5,
+      "atr": 23.46,
+      "entry": 1440.7,
+      "stop": 1405.5,
+      "target": 1546.29,
+      "score": 84.09
     },
     {
       "symbol": "HPL",
@@ -1661,27 +1641,7 @@
       "entry": 311.45,
       "stop": 279.72,
       "target": 406.63,
-      "score": 83.94
-    },
-    {
-      "symbol": "CROMPTON",
-      "name": "Crompton Greaves Consumer Electricals Limited",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 14585,
-      "suggestionDate": "2026-12-21",
-      "close": 226.5,
-      "change5Pct": 9.04,
-      "change20Pct": 1.39,
-      "rsi": 58.16,
-      "ema20": 208.42,
-      "ema50": 211.06,
-      "volumeRatio": 2.69,
-      "high20": 228.72,
-      "atr": 9.21,
-      "entry": 226.5,
-      "stop": 212.68,
-      "target": 267.95,
-      "score": 83.58
+      "score": 83.77
     },
     {
       "symbol": "SUBEXLTD",
@@ -1701,47 +1661,27 @@
       "entry": 19.55,
       "stop": 17.51,
       "target": 23.03,
-      "score": 83.51
+      "score": 83.77
     },
     {
-      "symbol": "AEGISLOG",
-      "name": "Aegis Logistics Limited",
-      "sector": "Energy",
-      "marketCapCr": 56191,
+      "symbol": "CROMPTON",
+      "name": "Crompton Greaves Consumer Electricals Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 14585,
       "suggestionDate": "2026-12-21",
-      "close": 1479,
-      "change5Pct": 8.38,
-      "change20Pct": 24.83,
-      "rsi": 76.23,
-      "ema20": 1361.54,
-      "ema50": 1316.56,
-      "volumeRatio": 0.88,
-      "high20": 1490,
-      "atr": 56.73,
-      "entry": 1479,
-      "stop": 1393.91,
-      "target": 1543.99,
-      "score": 83.16
-    },
-    {
-      "symbol": "BBOX",
-      "name": "Black Box Limited",
-      "sector": "Technology",
-      "marketCapCr": 19937,
-      "suggestionDate": "2026-12-21",
-      "close": 1122.6,
-      "change5Pct": 5.36,
-      "change20Pct": 25.23,
-      "rsi": 67.89,
-      "ema20": 1011.24,
-      "ema50": 934.48,
-      "volumeRatio": 0.68,
-      "high20": 1165,
-      "atr": 74.23,
-      "entry": 1122.6,
-      "stop": 1011.25,
-      "target": 1176.65,
-      "score": 83.16
+      "close": 226.5,
+      "change5Pct": 9.04,
+      "change20Pct": 1.39,
+      "rsi": 58.16,
+      "ema20": 208.42,
+      "ema50": 211.06,
+      "volumeRatio": 2.69,
+      "high20": 228.72,
+      "atr": 9.21,
+      "entry": 226.5,
+      "stop": 212.68,
+      "target": 267.95,
+      "score": 83.33
     },
     {
       "symbol": "IGIL",
@@ -1761,27 +1701,47 @@
       "entry": 460.85,
       "stop": 428.53,
       "target": 512.42,
-      "score": 82.99
+      "score": 83.25
     },
     {
-      "symbol": "POLYMED",
-      "name": "Poly Medicure Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 19115,
+      "symbol": "AEGISLOG",
+      "name": "Aegis Logistics Limited",
+      "sector": "Energy",
+      "marketCapCr": 56191,
       "suggestionDate": "2026-12-21",
-      "close": 1885.8,
-      "change5Pct": 17.14,
-      "change20Pct": 15.29,
-      "rsi": 78.06,
-      "ema20": 1665.86,
-      "ema50": 1635.81,
-      "volumeRatio": 4.68,
-      "high20": 1943.7,
-      "atr": 70.22,
-      "entry": 1885.8,
-      "stop": 1780.47,
-      "target": 1963.14,
-      "score": 82.84
+      "close": 1479,
+      "change5Pct": 8.38,
+      "change20Pct": 24.83,
+      "rsi": 76.23,
+      "ema20": 1361.54,
+      "ema50": 1316.56,
+      "volumeRatio": 0.88,
+      "high20": 1490,
+      "atr": 56.73,
+      "entry": 1479,
+      "stop": 1393.91,
+      "target": 1543.99,
+      "score": 82.98
+    },
+    {
+      "symbol": "BBOX",
+      "name": "Black Box Limited",
+      "sector": "Technology",
+      "marketCapCr": 19937,
+      "suggestionDate": "2026-12-21",
+      "close": 1122.6,
+      "change5Pct": 5.36,
+      "change20Pct": 25.23,
+      "rsi": 67.89,
+      "ema20": 1011.24,
+      "ema50": 934.48,
+      "volumeRatio": 0.68,
+      "high20": 1165,
+      "atr": 74.23,
+      "entry": 1122.6,
+      "stop": 1011.25,
+      "target": 1176.65,
+      "score": 82.98
     },
     {
       "symbol": "KNAGRI",
@@ -1801,7 +1761,27 @@
       "entry": 236.97,
       "stop": 222.49,
       "target": 260.58,
-      "score": 82.47
+      "score": 82.72
+    },
+    {
+      "symbol": "POLYMED",
+      "name": "Poly Medicure Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 19115,
+      "suggestionDate": "2026-12-21",
+      "close": 1885.8,
+      "change5Pct": 17.14,
+      "change20Pct": 15.29,
+      "rsi": 78.06,
+      "ema20": 1665.86,
+      "ema50": 1635.81,
+      "volumeRatio": 4.68,
+      "high20": 1943.7,
+      "atr": 70.22,
+      "entry": 1885.8,
+      "stop": 1780.47,
+      "target": 1963.14,
+      "score": 82.58
     },
     {
       "symbol": "HAL",
@@ -1821,27 +1801,7 @@
       "entry": 5762.5,
       "stop": 5541.04,
       "target": 6024.65,
-      "score": 82.38
-    },
-    {
-      "symbol": "NIRLON",
-      "name": "Nirlon Limited",
-      "sector": "Real Estate",
-      "marketCapCr": 5771,
-      "suggestionDate": "2026-12-21",
-      "close": 640.35,
-      "change5Pct": 0.05,
-      "change20Pct": -0.01,
-      "rsi": 47.09,
-      "ema20": 640,
-      "ema50": 635.48,
-      "volumeRatio": 3,
-      "high20": 648.95,
-      "atr": 5.46,
-      "entry": 640.35,
-      "stop": 632.15,
-      "target": 664.94,
-      "score": 82.09
+      "score": 82.2
     },
     {
       "symbol": "SKFINDUS",
@@ -1861,7 +1821,27 @@
       "entry": 2714.2,
       "stop": 2580.66,
       "target": 3114.83,
-      "score": 81.96
+      "score": 82.2
+    },
+    {
+      "symbol": "NIRLON",
+      "name": "Nirlon Limited",
+      "sector": "Real Estate",
+      "marketCapCr": 5771,
+      "suggestionDate": "2026-12-21",
+      "close": 640.35,
+      "change5Pct": 0.05,
+      "change20Pct": -0.01,
+      "rsi": 47.09,
+      "ema20": 640,
+      "ema50": 635.48,
+      "volumeRatio": 3,
+      "high20": 648.95,
+      "atr": 5.46,
+      "entry": 640.35,
+      "stop": 632.15,
+      "target": 664.94,
+      "score": 81.82
     },
     {
       "symbol": "INDOMIM",
@@ -1881,7 +1861,7 @@
       "entry": 1569.1,
       "stop": 1477.99,
       "target": 1655.29,
-      "score": 81.87
+      "score": 81.68
     },
     {
       "symbol": "JYOTICNC",
@@ -1901,47 +1881,7 @@
       "entry": 1163.2,
       "stop": 1098.09,
       "target": 1235.13,
-      "score": 81.44
-    },
-    {
-      "symbol": "DATAPATTNS",
-      "name": "Data Patterns (India) Limited",
-      "sector": "Industrials",
-      "marketCapCr": 29060,
-      "suggestionDate": "2026-12-21",
-      "close": 5190.7,
-      "change5Pct": 11.39,
-      "change20Pct": 23.15,
-      "rsi": 75.92,
-      "ema20": 4657.51,
-      "ema50": 4431.77,
-      "volumeRatio": 1.24,
-      "high20": 5293.5,
-      "atr": 222.15,
-      "entry": 5190.7,
-      "stop": 4857.48,
-      "target": 6190.38,
-      "score": 81.35
-    },
-    {
-      "symbol": "MANAKSTEEL",
-      "name": "Manaksia Steels Limited",
-      "sector": "Basic Materials",
-      "marketCapCr": 1238,
-      "suggestionDate": "2026-12-21",
-      "close": 188.84,
-      "change5Pct": 20.08,
-      "change20Pct": 53.28,
-      "rsi": 85.52,
-      "ema20": 153.28,
-      "ema50": 133.77,
-      "volumeRatio": 1.47,
-      "high20": 188.84,
-      "atr": 9.12,
-      "entry": 188.84,
-      "stop": 175.16,
-      "target": 229.87,
-      "score": 81.34
+      "score": 81.68
     },
     {
       "symbol": "LTTS",
@@ -1961,47 +1901,47 @@
       "entry": 4508.6,
       "stop": 4345.15,
       "target": 4767.1,
-      "score": 80.93
+      "score": 81.15
     },
     {
-      "symbol": "SOLARA",
-      "name": "Solara Active Pharma Sciences Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 3742,
-      "suggestionDate": "2026-12-21",
-      "close": 775.3,
-      "change5Pct": 15.23,
-      "change20Pct": 23.41,
-      "rsi": 77.8,
-      "ema20": 688,
-      "ema50": 664.13,
-      "volumeRatio": 1.08,
-      "high20": 800,
-      "atr": 31.22,
-      "entry": 775.3,
-      "stop": 728.47,
-      "target": 808,
-      "score": 80.83
-    },
-    {
-      "symbol": "AZAD",
-      "name": "Azad Engineering Limited",
+      "symbol": "DATAPATTNS",
+      "name": "Data Patterns (India) Limited",
       "sector": "Industrials",
-      "marketCapCr": 18501,
+      "marketCapCr": 29060,
       "suggestionDate": "2026-12-21",
-      "close": 2864.8,
-      "change5Pct": 6.46,
-      "change20Pct": 22.36,
-      "rsi": 81.61,
-      "ema20": 2639.23,
-      "ema50": 2603.12,
-      "volumeRatio": 4.28,
-      "high20": 2948.9,
-      "atr": 91.85,
-      "entry": 2864.8,
-      "stop": 2727.03,
-      "target": 3159.18,
-      "score": 80.6
+      "close": 5190.7,
+      "change5Pct": 11.39,
+      "change20Pct": 23.15,
+      "rsi": 75.92,
+      "ema20": 4657.51,
+      "ema50": 4431.77,
+      "volumeRatio": 1.24,
+      "high20": 5293.5,
+      "atr": 222.15,
+      "entry": 5190.7,
+      "stop": 4857.48,
+      "target": 6190.38,
+      "score": 81.15
+    },
+    {
+      "symbol": "MANAKSTEEL",
+      "name": "Manaksia Steels Limited",
+      "sector": "Basic Materials",
+      "marketCapCr": 1238,
+      "suggestionDate": "2026-12-21",
+      "close": 188.84,
+      "change5Pct": 20.08,
+      "change20Pct": 53.28,
+      "rsi": 85.52,
+      "ema20": 153.28,
+      "ema50": 133.77,
+      "volumeRatio": 1.47,
+      "high20": 188.84,
+      "atr": 9.12,
+      "entry": 188.84,
+      "stop": 175.16,
+      "target": 229.87,
+      "score": 81.06
     },
     {
       "symbol": "BDL",
@@ -2021,27 +1961,47 @@
       "entry": 1139.6,
       "stop": 1092.51,
       "target": 1280.87,
-      "score": 80.41
+      "score": 80.63
     },
     {
-      "symbol": "JAYKAY",
-      "name": "Jaykay Enterprises Limited",
-      "sector": "Industrials",
-      "marketCapCr": 3331,
+      "symbol": "SOLARA",
+      "name": "Solara Active Pharma Sciences Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 3742,
       "suggestionDate": "2026-12-21",
-      "close": 220.77,
-      "change5Pct": 5.88,
-      "change20Pct": 24.31,
-      "rsi": 69.47,
-      "ema20": 205.48,
-      "ema50": 198.85,
-      "volumeRatio": 0.61,
-      "high20": 228.76,
-      "atr": 13.7,
-      "entry": 220.77,
-      "stop": 200.22,
-      "target": 275.73,
-      "score": 80.31
+      "close": 775.3,
+      "change5Pct": 15.23,
+      "change20Pct": 23.41,
+      "rsi": 77.8,
+      "ema20": 688,
+      "ema50": 664.13,
+      "volumeRatio": 1.08,
+      "high20": 800,
+      "atr": 31.22,
+      "entry": 775.3,
+      "stop": 728.47,
+      "target": 808,
+      "score": 80.63
+    },
+    {
+      "symbol": "AZAD",
+      "name": "Azad Engineering Limited",
+      "sector": "Industrials",
+      "marketCapCr": 18501,
+      "suggestionDate": "2026-12-21",
+      "close": 2864.8,
+      "change5Pct": 6.46,
+      "change20Pct": 22.36,
+      "rsi": 81.61,
+      "ema20": 2639.23,
+      "ema50": 2603.12,
+      "volumeRatio": 4.28,
+      "high20": 2948.9,
+      "atr": 91.85,
+      "entry": 2864.8,
+      "stop": 2727.03,
+      "target": 3159.18,
+      "score": 80.3
     },
     {
       "symbol": "SIGMAADV",
@@ -2061,67 +2021,27 @@
       "entry": 995.4,
       "stop": 922.69,
       "target": 1176.65,
-      "score": 79.9
+      "score": 80.1
     },
     {
-      "symbol": "KRISHNADEF",
-      "name": "Krishna Defence and Allied Industries Limited",
+      "symbol": "JAYKAY",
+      "name": "Jaykay Enterprises Limited",
       "sector": "Industrials",
-      "marketCapCr": 2244,
+      "marketCapCr": 3331,
       "suggestionDate": "2026-12-21",
-      "close": 1502.4,
-      "change5Pct": 3.85,
-      "change20Pct": 23.88,
-      "rsi": 61.44,
-      "ema20": 1425.63,
-      "ema50": 1324.1,
-      "volumeRatio": 0.81,
-      "high20": 1629,
-      "atr": 78.15,
-      "entry": 1502.4,
-      "stop": 1385.18,
-      "target": 1645.29,
-      "score": 79.79
-    },
-    {
-      "symbol": "NITINSPIN",
-      "name": "Nitin Spinners Limited",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 4372,
-      "suggestionDate": "2026-12-21",
-      "close": 777.7,
-      "change5Pct": 5.06,
-      "change20Pct": 10.36,
-      "rsi": 67.54,
-      "ema20": 730.52,
-      "ema50": 692.04,
-      "volumeRatio": 3.55,
-      "high20": 794.95,
-      "atr": 24.28,
-      "entry": 777.7,
-      "stop": 741.28,
-      "target": 802.9,
-      "score": 79.48
-    },
-    {
-      "symbol": "MANAKSIA",
-      "name": "Manaksia Limited",
-      "sector": "Industrials",
-      "marketCapCr": 622,
-      "suggestionDate": "2026-12-21",
-      "close": 94.95,
-      "change5Pct": 78.65,
-      "change20Pct": 77.18,
-      "rsi": 91.34,
-      "ema20": 64.78,
-      "ema50": 60.45,
-      "volumeRatio": 1.38,
-      "high20": 94.95,
-      "atr": 4.76,
-      "entry": 94.95,
-      "stop": 87.81,
-      "target": 116.37,
-      "score": 79.48
+      "close": 220.77,
+      "change5Pct": 5.88,
+      "change20Pct": 24.31,
+      "rsi": 69.47,
+      "ema20": 205.48,
+      "ema50": 198.85,
+      "volumeRatio": 0.61,
+      "high20": 228.76,
+      "atr": 13.7,
+      "entry": 220.77,
+      "stop": 200.22,
+      "target": 275.73,
+      "score": 80.1
     },
     {
       "symbol": "RENTOMOJO",
@@ -2141,27 +2061,67 @@
       "entry": 604.2,
       "stop": 565.46,
       "target": 664.53,
-      "score": 79.38
+      "score": 79.58
     },
     {
-      "symbol": "MBECL",
-      "name": "McNally Bharat Engineering Company Limited",
+      "symbol": "KRISHNADEF",
+      "name": "Krishna Defence and Allied Industries Limited",
       "sector": "Industrials",
-      "marketCapCr": 1138,
+      "marketCapCr": 2244,
       "suggestionDate": "2026-12-21",
-      "close": 341.4,
-      "change5Pct": -5.31,
-      "change20Pct": 22.32,
-      "rsi": 74.14,
-      "ema20": 333.58,
-      "ema50": 326.83,
-      "volumeRatio": 1.51,
-      "high20": 360.55,
-      "atr": 7.62,
-      "entry": 341.4,
-      "stop": 329.97,
-      "target": 375.68,
-      "score": 79.27
+      "close": 1502.4,
+      "change5Pct": 3.85,
+      "change20Pct": 23.88,
+      "rsi": 61.44,
+      "ema20": 1425.63,
+      "ema50": 1324.1,
+      "volumeRatio": 0.81,
+      "high20": 1629,
+      "atr": 78.15,
+      "entry": 1502.4,
+      "stop": 1385.18,
+      "target": 1645.29,
+      "score": 79.58
+    },
+    {
+      "symbol": "NITINSPIN",
+      "name": "Nitin Spinners Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 4372,
+      "suggestionDate": "2026-12-21",
+      "close": 777.7,
+      "change5Pct": 5.06,
+      "change20Pct": 10.36,
+      "rsi": 67.54,
+      "ema20": 730.52,
+      "ema50": 692.04,
+      "volumeRatio": 3.55,
+      "high20": 794.95,
+      "atr": 24.28,
+      "entry": 777.7,
+      "stop": 741.28,
+      "target": 802.9,
+      "score": 79.17
+    },
+    {
+      "symbol": "MANAKSIA",
+      "name": "Manaksia Limited",
+      "sector": "Industrials",
+      "marketCapCr": 622,
+      "suggestionDate": "2026-12-21",
+      "close": 94.95,
+      "change5Pct": 78.65,
+      "change20Pct": 77.18,
+      "rsi": 91.34,
+      "ema20": 64.78,
+      "ema50": 60.45,
+      "volumeRatio": 1.38,
+      "high20": 94.95,
+      "atr": 4.76,
+      "entry": 94.95,
+      "stop": 87.81,
+      "target": 116.37,
+      "score": 79.17
     },
     {
       "symbol": "SONACOMS",
@@ -2181,7 +2141,27 @@
       "entry": 985,
       "stop": 946.93,
       "target": 1023.53,
-      "score": 78.87
+      "score": 79.06
+    },
+    {
+      "symbol": "MBECL",
+      "name": "McNally Bharat Engineering Company Limited",
+      "sector": "Industrials",
+      "marketCapCr": 1138,
+      "suggestionDate": "2026-12-21",
+      "close": 341.4,
+      "change5Pct": -5.31,
+      "change20Pct": 22.32,
+      "rsi": 74.14,
+      "ema20": 333.58,
+      "ema50": 326.83,
+      "volumeRatio": 1.51,
+      "high20": 360.55,
+      "atr": 7.62,
+      "entry": 341.4,
+      "stop": 329.97,
+      "target": 375.68,
+      "score": 79.06
     },
     {
       "symbol": "SHAILY",
@@ -2201,7 +2181,7 @@
       "entry": 3851.2,
       "stop": 3644.37,
       "target": 4471.69,
-      "score": 78.76
+      "score": 78.53
     },
     {
       "symbol": "INDIGOPNTS",
@@ -2221,67 +2201,7 @@
       "entry": 1086.6,
       "stop": 1045.85,
       "target": 1208.86,
-      "score": 78.35
-    },
-    {
-      "symbol": "SPAL",
-      "name": "S.P. Apparels Limited",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 2886,
-      "suggestionDate": "2026-12-21",
-      "close": 229.6,
-      "change5Pct": 9.54,
-      "change20Pct": 23.67,
-      "rsi": 64.74,
-      "ema20": 208.86,
-      "ema50": 197.03,
-      "volumeRatio": 0.65,
-      "high20": 258.9,
-      "atr": 17.58,
-      "entry": 229.6,
-      "stop": 203.23,
-      "target": 261.49,
-      "score": 78.24
-    },
-    {
-      "symbol": "BIOCON",
-      "name": "Biocon Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 71210,
-      "suggestionDate": "2026-12-21",
-      "close": 434.8,
-      "change5Pct": 5.79,
-      "change20Pct": 19.32,
-      "rsi": 88.88,
-      "ema20": 399.68,
-      "ema50": 383.73,
-      "volumeRatio": 1.54,
-      "high20": 436.4,
-      "atr": 11.36,
-      "entry": 434.8,
-      "stop": 417.76,
-      "target": 451.62,
-      "score": 77.99
-    },
-    {
-      "symbol": "VENUSPIPES",
-      "name": "Venus Pipes and Tubes Limited",
-      "sector": "Basic Materials",
-      "marketCapCr": 4165,
-      "suggestionDate": "2026-12-21",
-      "close": 1815.3,
-      "change5Pct": 8.69,
-      "change20Pct": 6.05,
-      "rsi": 62.6,
-      "ema20": 1734.45,
-      "ema50": 1778.19,
-      "volumeRatio": 1.91,
-      "high20": 1828.9,
-      "atr": 55.22,
-      "entry": 1815.3,
-      "stop": 1732.47,
-      "target": 2063.8,
-      "score": 77.99
+      "score": 78.53
     },
     {
       "symbol": "TORNTPHARM",
@@ -2301,7 +2221,67 @@
       "entry": 5124.5,
       "stop": 4958.75,
       "target": 5372.7,
-      "score": 77.84
+      "score": 78.01
+    },
+    {
+      "symbol": "SPAL",
+      "name": "S.P. Apparels Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 2886,
+      "suggestionDate": "2026-12-21",
+      "close": 229.6,
+      "change5Pct": 9.54,
+      "change20Pct": 23.67,
+      "rsi": 64.74,
+      "ema20": 208.86,
+      "ema50": 197.03,
+      "volumeRatio": 0.65,
+      "high20": 258.9,
+      "atr": 17.58,
+      "entry": 229.6,
+      "stop": 203.23,
+      "target": 261.49,
+      "score": 78.01
+    },
+    {
+      "symbol": "BIOCON",
+      "name": "Biocon Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 71210,
+      "suggestionDate": "2026-12-21",
+      "close": 434.8,
+      "change5Pct": 5.79,
+      "change20Pct": 19.32,
+      "rsi": 88.88,
+      "ema20": 399.68,
+      "ema50": 383.73,
+      "volumeRatio": 1.54,
+      "high20": 436.4,
+      "atr": 11.36,
+      "entry": 434.8,
+      "stop": 417.76,
+      "target": 451.62,
+      "score": 77.65
+    },
+    {
+      "symbol": "VENUSPIPES",
+      "name": "Venus Pipes and Tubes Limited",
+      "sector": "Basic Materials",
+      "marketCapCr": 4165,
+      "suggestionDate": "2026-12-21",
+      "close": 1815.3,
+      "change5Pct": 8.69,
+      "change20Pct": 6.05,
+      "rsi": 62.6,
+      "ema20": 1734.45,
+      "ema50": 1778.19,
+      "volumeRatio": 1.91,
+      "high20": 1828.9,
+      "atr": 55.22,
+      "entry": 1815.3,
+      "stop": 1732.47,
+      "target": 2063.8,
+      "score": 77.65
     },
     {
       "symbol": "SEDEMAC",
@@ -2321,7 +2301,7 @@
       "entry": 3709.5,
       "stop": 3504.26,
       "target": 4325.23,
-      "score": 77.72
+      "score": 77.49
     },
     {
       "symbol": "MASTEK",
@@ -2341,47 +2321,7 @@
       "entry": 1569,
       "stop": 1485.73,
       "target": 1818.81,
-      "score": 77.32
-    },
-    {
-      "symbol": "SAFARI",
-      "name": "Safari Industries (India) Limited",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 8538,
-      "suggestionDate": "2026-12-21",
-      "close": 1742.6,
-      "change5Pct": 9.51,
-      "change20Pct": 21.37,
-      "rsi": 72.64,
-      "ema20": 1579.28,
-      "ema50": 1488.72,
-      "volumeRatio": 1.69,
-      "high20": 1794.9,
-      "atr": 69.34,
-      "entry": 1742.6,
-      "stop": 1638.59,
-      "target": 2054.64,
-      "score": 77.2
-    },
-    {
-      "symbol": "ENGINERSIN",
-      "name": "Engineers India Limited",
-      "sector": "Industrials",
-      "marketCapCr": 18303,
-      "suggestionDate": "2026-12-21",
-      "close": 325.65,
-      "change5Pct": 5.89,
-      "change20Pct": 9.81,
-      "rsi": 59.81,
-      "ema20": 304.79,
-      "ema50": 295.6,
-      "volumeRatio": 3.02,
-      "high20": 331.9,
-      "atr": 12.44,
-      "entry": 325.65,
-      "stop": 306.99,
-      "target": 381.63,
-      "score": 76.87
+      "score": 77.49
     },
     {
       "symbol": "TRIDENT",
@@ -2401,27 +2341,47 @@
       "entry": 25.27,
       "stop": 23.43,
       "target": 30.79,
-      "score": 76.8
+      "score": 76.96
     },
     {
-      "symbol": "GFLLIMITED",
-      "name": "GFL Limited",
-      "sector": "Financial Services",
-      "marketCapCr": 777,
+      "symbol": "SAFARI",
+      "name": "Safari Industries (India) Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 8538,
       "suggestionDate": "2026-12-21",
-      "close": 70.7,
-      "change5Pct": -0.46,
-      "change20Pct": 17.79,
-      "rsi": 63.88,
-      "ema20": 66.42,
-      "ema50": 61.73,
-      "volumeRatio": 3.23,
-      "high20": 75.3,
-      "atr": 3.8,
-      "entry": 70.7,
-      "stop": 64.99,
-      "target": 76.05,
-      "score": 76.68
+      "close": 1742.6,
+      "change5Pct": 9.51,
+      "change20Pct": 21.37,
+      "rsi": 72.64,
+      "ema20": 1579.28,
+      "ema50": 1488.72,
+      "volumeRatio": 1.69,
+      "high20": 1794.9,
+      "atr": 69.34,
+      "entry": 1742.6,
+      "stop": 1638.59,
+      "target": 2054.64,
+      "score": 76.96
+    },
+    {
+      "symbol": "ENGINERSIN",
+      "name": "Engineers India Limited",
+      "sector": "Industrials",
+      "marketCapCr": 18303,
+      "suggestionDate": "2026-12-21",
+      "close": 325.65,
+      "change5Pct": 5.89,
+      "change20Pct": 9.81,
+      "rsi": 59.81,
+      "ema20": 304.79,
+      "ema50": 295.6,
+      "volumeRatio": 3.02,
+      "high20": 331.9,
+      "atr": 12.44,
+      "entry": 325.65,
+      "stop": 306.99,
+      "target": 381.63,
+      "score": 76.52
     },
     {
       "symbol": "CPPLUS",
@@ -2441,27 +2401,27 @@
       "entry": 4319.9,
       "stop": 4077.67,
       "target": 4728.62,
-      "score": 76.29
+      "score": 76.44
     },
     {
-      "symbol": "GLOBAL",
-      "name": "Global Education Limited",
-      "sector": "Consumer Defensive",
-      "marketCapCr": 879,
+      "symbol": "GFLLIMITED",
+      "name": "GFL Limited",
+      "sector": "Financial Services",
+      "marketCapCr": 777,
       "suggestionDate": "2026-12-21",
-      "close": 172.59,
-      "change5Pct": 3.78,
-      "change20Pct": 23.49,
-      "rsi": 74.52,
-      "ema20": 158.54,
-      "ema50": 148.1,
-      "volumeRatio": 0.35,
-      "high20": 178,
-      "atr": 10.02,
-      "entry": 172.59,
-      "stop": 157.57,
-      "target": 179.78,
-      "score": 76.17
+      "close": 70.7,
+      "change5Pct": -0.46,
+      "change20Pct": 17.79,
+      "rsi": 63.88,
+      "ema20": 66.42,
+      "ema50": 61.73,
+      "volumeRatio": 3.23,
+      "high20": 75.3,
+      "atr": 3.8,
+      "entry": 70.7,
+      "stop": 64.99,
+      "target": 76.05,
+      "score": 76.44
     },
     {
       "symbol": "QPOWER",
@@ -2481,7 +2441,27 @@
       "entry": 1677.9,
       "stop": 1564.2,
       "target": 1805.88,
-      "score": 75.77
+      "score": 75.92
+    },
+    {
+      "symbol": "GLOBAL",
+      "name": "Global Education Limited",
+      "sector": "Consumer Defensive",
+      "marketCapCr": 879,
+      "suggestionDate": "2026-12-21",
+      "close": 172.59,
+      "change5Pct": 3.78,
+      "change20Pct": 23.49,
+      "rsi": 74.52,
+      "ema20": 158.54,
+      "ema50": 148.1,
+      "volumeRatio": 0.35,
+      "high20": 178,
+      "atr": 10.02,
+      "entry": 172.59,
+      "stop": 157.57,
+      "target": 179.78,
+      "score": 75.92
     },
     {
       "symbol": "HCLTECH",
@@ -2501,7 +2481,7 @@
       "entry": 1451.7,
       "stop": 1376.47,
       "target": 1677.38,
-      "score": 75.26
+      "score": 75.39
     },
     {
       "symbol": "TECHM",
@@ -2521,27 +2501,7 @@
       "entry": 952.5,
       "stop": 910.64,
       "target": 988.69,
-      "score": 74.74
-    },
-    {
-      "symbol": "RKFORGE",
-      "name": "Ramkrishna Forgings Limited",
-      "sector": "Industrials",
-      "marketCapCr": 16851,
-      "suggestionDate": "2026-12-21",
-      "close": 908.05,
-      "change5Pct": 6.27,
-      "change20Pct": 21.76,
-      "rsi": 75.2,
-      "ema20": 843.08,
-      "ema50": 782.16,
-      "volumeRatio": 0.8,
-      "high20": 930.9,
-      "atr": 29.34,
-      "entry": 908.05,
-      "stop": 864.04,
-      "target": 940.21,
-      "score": 74.61
+      "score": 74.87
     },
     {
       "symbol": "KALYANKJIL",
@@ -2561,7 +2521,27 @@
       "entry": 684.35,
       "stop": 642.18,
       "target": 741.34,
-      "score": 74.23
+      "score": 74.35
+    },
+    {
+      "symbol": "RKFORGE",
+      "name": "Ramkrishna Forgings Limited",
+      "sector": "Industrials",
+      "marketCapCr": 16851,
+      "suggestionDate": "2026-12-21",
+      "close": 908.05,
+      "change5Pct": 6.27,
+      "change20Pct": 21.76,
+      "rsi": 75.2,
+      "ema20": 843.08,
+      "ema50": 782.16,
+      "volumeRatio": 0.8,
+      "high20": 930.9,
+      "atr": 29.34,
+      "entry": 908.05,
+      "stop": 864.04,
+      "target": 940.21,
+      "score": 74.35
     },
     {
       "symbol": "RUBICON",
@@ -2581,7 +2561,7 @@
       "entry": 2079.4,
       "stop": 1966.17,
       "target": 2255.94,
-      "score": 74.09
+      "score": 73.82
     },
     {
       "symbol": "SYRMA",
@@ -2601,7 +2581,7 @@
       "entry": 1663,
       "stop": 1572.52,
       "target": 1840.83,
-      "score": 73.71
+      "score": 73.82
     },
     {
       "symbol": "URBANCO",
@@ -2621,47 +2601,7 @@
       "entry": 204.02,
       "stop": 191.04,
       "target": 210.99,
-      "score": 73.58
-    },
-    {
-      "symbol": "ACUTAAS",
-      "name": "Acutaas Chemicals Limited",
-      "sector": "Basic Materials",
-      "marketCapCr": 35664,
-      "suggestionDate": "2026-12-21",
-      "close": 4356.1,
-      "change5Pct": 1.73,
-      "change20Pct": 13.63,
-      "rsi": 66.53,
-      "ema20": 4171.92,
-      "ema50": 3922.25,
-      "volumeRatio": 1.78,
-      "high20": 4394.8,
-      "atr": 119.92,
-      "entry": 4356.1,
-      "stop": 4176.22,
-      "target": 4895.75,
-      "score": 73.51
-    },
-    {
-      "symbol": "GCSL",
-      "name": "Gretex Corporate Services Limited",
-      "sector": "Financial Services",
-      "marketCapCr": 2289,
-      "suggestionDate": "2026-12-21",
-      "close": 915.4,
-      "change5Pct": 1.56,
-      "change20Pct": 7.91,
-      "rsi": 84.99,
-      "ema20": 875.43,
-      "ema50": 809.96,
-      "volumeRatio": 1.61,
-      "high20": 921.95,
-      "atr": 18.7,
-      "entry": 915.4,
-      "stop": 887.35,
-      "target": 999.55,
-      "score": 73.51
+      "score": 73.3
     },
     {
       "symbol": "AARTIDRUGS",
@@ -2681,27 +2621,47 @@
       "entry": 527.85,
       "stop": 494.51,
       "target": 575.5,
-      "score": 73.2
+      "score": 73.3
     },
     {
-      "symbol": "DALMIASUG",
-      "name": "Dalmia Bharat Sugar and Industries Limited",
-      "sector": "Consumer Defensive",
-      "marketCapCr": 4349,
+      "symbol": "ACUTAAS",
+      "name": "Acutaas Chemicals Limited",
+      "sector": "Basic Materials",
+      "marketCapCr": 35664,
       "suggestionDate": "2026-12-21",
-      "close": 537.3,
-      "change5Pct": -0.59,
-      "change20Pct": 20.05,
-      "rsi": 60.82,
-      "ema20": 517.35,
-      "ema50": 485.78,
-      "volumeRatio": 0.81,
-      "high20": 557.9,
-      "atr": 25.34,
-      "entry": 537.3,
-      "stop": 499.29,
-      "target": 563.48,
-      "score": 73.06
+      "close": 4356.1,
+      "change5Pct": 1.73,
+      "change20Pct": 13.63,
+      "rsi": 66.53,
+      "ema20": 4171.92,
+      "ema50": 3922.25,
+      "volumeRatio": 1.78,
+      "high20": 4394.8,
+      "atr": 119.92,
+      "entry": 4356.1,
+      "stop": 4176.22,
+      "target": 4895.75,
+      "score": 73.11
+    },
+    {
+      "symbol": "GCSL",
+      "name": "Gretex Corporate Services Limited",
+      "sector": "Financial Services",
+      "marketCapCr": 2289,
+      "suggestionDate": "2026-12-21",
+      "close": 915.4,
+      "change5Pct": 1.56,
+      "change20Pct": 7.91,
+      "rsi": 84.99,
+      "ema20": 875.43,
+      "ema50": 809.96,
+      "volumeRatio": 1.61,
+      "high20": 921.95,
+      "atr": 18.7,
+      "entry": 915.4,
+      "stop": 887.35,
+      "target": 999.55,
+      "score": 73.11
     },
     {
       "symbol": "BHARATFORG",
@@ -2721,47 +2681,27 @@
       "entry": 1880,
       "stop": 1790.62,
       "target": 2148.14,
-      "score": 72.68
+      "score": 72.77
     },
     {
-      "symbol": "NRBBEARING",
-      "name": "NRB Bearings Limited",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 4988,
+      "symbol": "DALMIASUG",
+      "name": "Dalmia Bharat Sugar and Industries Limited",
+      "sector": "Consumer Defensive",
+      "marketCapCr": 4349,
       "suggestionDate": "2026-12-21",
-      "close": 514.6,
-      "change5Pct": -0.43,
-      "change20Pct": 20.39,
-      "rsi": 60.75,
-      "ema20": 497.79,
-      "ema50": 481.08,
-      "volumeRatio": 0.52,
-      "high20": 544.9,
-      "atr": 22.02,
-      "entry": 514.6,
-      "stop": 481.57,
-      "target": 565.5,
-      "score": 72.54
-    },
-    {
-      "symbol": "PGIL",
-      "name": "Pearl Global Industries Limited",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 16290,
-      "suggestionDate": "2026-12-21",
-      "close": 1760.8,
-      "change5Pct": 13.61,
-      "change20Pct": 22.66,
-      "rsi": 82.02,
-      "ema20": 1552.19,
-      "ema50": 1430.58,
-      "volumeRatio": 1.6,
-      "high20": 1774.4,
-      "atr": 58,
-      "entry": 1760.8,
-      "stop": 1673.8,
-      "target": 2021.8,
-      "score": 72.39
+      "close": 537.3,
+      "change5Pct": -0.59,
+      "change20Pct": 20.05,
+      "rsi": 60.82,
+      "ema20": 517.35,
+      "ema50": 485.78,
+      "volumeRatio": 0.81,
+      "high20": 557.9,
+      "atr": 25.34,
+      "entry": 537.3,
+      "stop": 499.29,
+      "target": 563.48,
+      "score": 72.77
     },
     {
       "symbol": "ITCHOTELS",
@@ -2781,27 +2721,47 @@
       "entry": 200.59,
       "stop": 192.49,
       "target": 209.42,
-      "score": 72.16
+      "score": 72.25
     },
     {
-      "symbol": "GALAPREC",
-      "name": "Gala Precision Engineering Limited",
-      "sector": "Industrials",
-      "marketCapCr": 1794,
+      "symbol": "NRBBEARING",
+      "name": "NRB Bearings Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 4988,
       "suggestionDate": "2026-12-21",
-      "close": 1400,
-      "change5Pct": 16.96,
-      "change20Pct": 19.78,
-      "rsi": 75.73,
-      "ema20": 1251.29,
-      "ema50": 1181.28,
-      "volumeRatio": 0.81,
-      "high20": 1436.4,
-      "atr": 75.73,
-      "entry": 1400,
-      "stop": 1286.41,
-      "target": 1450.76,
-      "score": 72.02
+      "close": 514.6,
+      "change5Pct": -0.43,
+      "change20Pct": 20.39,
+      "rsi": 60.75,
+      "ema20": 497.79,
+      "ema50": 481.08,
+      "volumeRatio": 0.52,
+      "high20": 544.9,
+      "atr": 22.02,
+      "entry": 514.6,
+      "stop": 481.57,
+      "target": 565.5,
+      "score": 72.25
+    },
+    {
+      "symbol": "PGIL",
+      "name": "Pearl Global Industries Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 16290,
+      "suggestionDate": "2026-12-21",
+      "close": 1760.8,
+      "change5Pct": 13.61,
+      "change20Pct": 22.66,
+      "rsi": 82.02,
+      "ema20": 1552.19,
+      "ema50": 1430.58,
+      "volumeRatio": 1.6,
+      "high20": 1774.4,
+      "atr": 58,
+      "entry": 1760.8,
+      "stop": 1673.8,
+      "target": 2021.8,
+      "score": 71.97
     },
     {
       "symbol": "ANTHEM",
@@ -2821,27 +2781,27 @@
       "entry": 1025.5,
       "stop": 967.41,
       "target": 1120.09,
-      "score": 71.65
+      "score": 71.73
     },
     {
-      "symbol": "BIL",
-      "name": "Bhartiya International Ltd.",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 1547,
+      "symbol": "GALAPREC",
+      "name": "Gala Precision Engineering Limited",
+      "sector": "Industrials",
+      "marketCapCr": 1794,
       "suggestionDate": "2026-12-21",
-      "close": 1153.4,
-      "change5Pct": -2.11,
-      "change20Pct": 19.83,
-      "rsi": 66.95,
-      "ema20": 1102.49,
-      "ema50": 1058.15,
-      "volumeRatio": 0.76,
-      "high20": 1298.5,
-      "atr": 71.95,
-      "entry": 1153.4,
-      "stop": 1045.48,
-      "target": 1311.49,
-      "score": 71.5
+      "close": 1400,
+      "change5Pct": 16.96,
+      "change20Pct": 19.78,
+      "rsi": 75.73,
+      "ema20": 1251.29,
+      "ema50": 1181.28,
+      "volumeRatio": 0.81,
+      "high20": 1436.4,
+      "atr": 75.73,
+      "entry": 1400,
+      "stop": 1286.41,
+      "target": 1450.76,
+      "score": 71.73
     },
     {
       "symbol": "KOLTEPATIL",
@@ -2861,27 +2821,27 @@
       "entry": 472.8,
       "stop": 438.98,
       "target": 560.15,
-      "score": 71.13
+      "score": 71.2
     },
     {
-      "symbol": "SAKSOFT",
-      "name": "Saksoft Limited",
-      "sector": "Technology",
-      "marketCapCr": 1930,
+      "symbol": "BIL",
+      "name": "Bhartiya International Ltd.",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 1547,
       "suggestionDate": "2026-12-21",
-      "close": 149.88,
-      "change5Pct": -10.21,
-      "change20Pct": 20.17,
-      "rsi": 67.59,
-      "ema20": 146.42,
-      "ema50": 141.66,
-      "volumeRatio": 0.55,
-      "high20": 181.34,
-      "atr": 14.51,
-      "entry": 149.88,
-      "stop": 128.12,
-      "target": 215.17,
-      "score": 70.98
+      "close": 1153.4,
+      "change5Pct": -2.11,
+      "change20Pct": 19.83,
+      "rsi": 66.95,
+      "ema20": 1102.49,
+      "ema50": 1058.15,
+      "volumeRatio": 0.76,
+      "high20": 1298.5,
+      "atr": 71.95,
+      "entry": 1153.4,
+      "stop": 1045.48,
+      "target": 1311.49,
+      "score": 71.2
     },
     {
       "symbol": "PATELENG",
@@ -2901,47 +2861,27 @@
       "entry": 25.58,
       "stop": 23.99,
       "target": 30.35,
-      "score": 70.62
+      "score": 70.68
     },
     {
-      "symbol": "LUMAXTECH",
-      "name": "Lumax Auto Technologies Limited",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 16947,
+      "symbol": "SAKSOFT",
+      "name": "Saksoft Limited",
+      "sector": "Technology",
+      "marketCapCr": 1930,
       "suggestionDate": "2026-12-21",
-      "close": 2486.5,
-      "change5Pct": 2.35,
-      "change20Pct": 6.7,
-      "rsi": 55.82,
-      "ema20": 2380.01,
-      "ema50": 2246.77,
-      "volumeRatio": 2.68,
-      "high20": 2537.8,
-      "atr": 89,
-      "entry": 2486.5,
-      "stop": 2353,
-      "target": 2563.18,
-      "score": 70.52
-    },
-    {
-      "symbol": "RUNWALENTR",
-      "name": "Runwal Enterprises Limited",
-      "sector": "Real Estate",
-      "marketCapCr": 4137,
-      "suggestionDate": "2026-12-21",
-      "close": 279.93,
-      "change5Pct": -0.02,
-      "change20Pct": 10.39,
-      "rsi": 73.67,
-      "ema20": 265.84,
-      "ema50": 260.05,
-      "volumeRatio": 2.44,
-      "high20": 285,
-      "atr": 12.74,
-      "entry": 279.93,
-      "stop": 260.81,
-      "target": 310.83,
-      "score": 70.52
+      "close": 149.88,
+      "change5Pct": -10.21,
+      "change20Pct": 20.17,
+      "rsi": 67.59,
+      "ema20": 146.42,
+      "ema50": 141.66,
+      "volumeRatio": 0.55,
+      "high20": 181.34,
+      "atr": 14.51,
+      "entry": 149.88,
+      "stop": 128.12,
+      "target": 215.17,
+      "score": 70.68
     },
     {
       "symbol": "CENTUM",
@@ -2961,27 +2901,47 @@
       "entry": 5221.9,
       "stop": 4825.79,
       "target": 5448.55,
-      "score": 70.47
+      "score": 70.16
     },
     {
-      "symbol": "KIRLPNU",
-      "name": "Kirloskar Pneumatic Company Limited",
-      "sector": "Industrials",
-      "marketCapCr": 9590,
+      "symbol": "LUMAXTECH",
+      "name": "Lumax Auto Technologies Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 16947,
       "suggestionDate": "2026-12-21",
-      "close": 737.85,
-      "change5Pct": 8.44,
-      "change20Pct": 19.58,
-      "rsi": 76.57,
-      "ema20": 671.8,
-      "ema50": 658.14,
-      "volumeRatio": 0.65,
-      "high20": 757.5,
-      "atr": 31.5,
-      "entry": 737.85,
-      "stop": 690.6,
-      "target": 879.6,
-      "score": 69.95
+      "close": 2486.5,
+      "change5Pct": 2.35,
+      "change20Pct": 6.7,
+      "rsi": 55.82,
+      "ema20": 2380.01,
+      "ema50": 2246.77,
+      "volumeRatio": 2.68,
+      "high20": 2537.8,
+      "atr": 89,
+      "entry": 2486.5,
+      "stop": 2353,
+      "target": 2563.18,
+      "score": 70.08
+    },
+    {
+      "symbol": "RUNWALENTR",
+      "name": "Runwal Enterprises Limited",
+      "sector": "Real Estate",
+      "marketCapCr": 4137,
+      "suggestionDate": "2026-12-21",
+      "close": 279.93,
+      "change5Pct": -0.02,
+      "change20Pct": 10.39,
+      "rsi": 73.67,
+      "ema20": 265.84,
+      "ema50": 260.05,
+      "volumeRatio": 2.44,
+      "high20": 285,
+      "atr": 12.74,
+      "entry": 279.93,
+      "stop": 260.81,
+      "target": 310.83,
+      "score": 70.08
     },
     {
       "symbol": "APARINDS",
@@ -3001,7 +2961,7 @@
       "entry": 15635,
       "stop": 14666.21,
       "target": 18541.36,
-      "score": 69.85
+      "score": 69.9
     },
     {
       "symbol": "ARKADE",
@@ -3021,47 +2981,27 @@
       "entry": 121.21,
       "stop": 114.93,
       "target": 140.06,
-      "score": 69.85
+      "score": 69.9
     },
     {
-      "symbol": "AARTIPHARM",
-      "name": "Aarti Pharmalabs Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 10730,
+      "symbol": "KIRLPNU",
+      "name": "Kirloskar Pneumatic Company Limited",
+      "sector": "Industrials",
+      "marketCapCr": 9590,
       "suggestionDate": "2026-12-21",
-      "close": 1183.3,
-      "change5Pct": -2.96,
-      "change20Pct": 19.44,
-      "rsi": 64.73,
-      "ema20": 1121.76,
-      "ema50": 1027.03,
-      "volumeRatio": 0.71,
-      "high20": 1244.8,
-      "atr": 57.14,
-      "entry": 1183.3,
-      "stop": 1097.6,
-      "target": 1257.25,
-      "score": 69.43
-    },
-    {
-      "symbol": "BOROSCI",
-      "name": "Borosil Scientific Limited",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 1043,
-      "suggestionDate": "2026-12-21",
-      "close": 117.29,
-      "change5Pct": 12.31,
-      "change20Pct": 9.24,
-      "rsi": 64.33,
-      "ema20": 109.64,
-      "ema50": 111.33,
-      "volumeRatio": 3.46,
-      "high20": 120.81,
-      "atr": 4.66,
-      "entry": 117.29,
-      "stop": 110.3,
-      "target": 138.25,
-      "score": 69.4
+      "close": 737.85,
+      "change5Pct": 8.44,
+      "change20Pct": 19.58,
+      "rsi": 76.57,
+      "ema20": 671.8,
+      "ema50": 658.14,
+      "volumeRatio": 0.65,
+      "high20": 757.5,
+      "atr": 31.5,
+      "entry": 737.85,
+      "stop": 690.6,
+      "target": 879.6,
+      "score": 69.63
     },
     {
       "symbol": "ZENSARTECH",
@@ -3081,27 +3021,47 @@
       "entry": 564,
       "stop": 536.59,
       "target": 646.22,
-      "score": 69.07
+      "score": 69.11
     },
     {
-      "symbol": "COHANCE",
-      "name": "Cohance Lifesciences Limited",
+      "symbol": "AARTIPHARM",
+      "name": "Aarti Pharmalabs Limited",
       "sector": "Healthcare",
-      "marketCapCr": 21251,
+      "marketCapCr": 10730,
       "suggestionDate": "2026-12-21",
-      "close": 555.4,
-      "change5Pct": 2.26,
-      "change20Pct": 20.14,
-      "rsi": 65.59,
-      "ema20": 532.57,
-      "ema50": 499.23,
-      "volumeRatio": 0.34,
-      "high20": 585.15,
-      "atr": 29.35,
-      "entry": 555.4,
-      "stop": 511.38,
-      "target": 591,
-      "score": 68.91
+      "close": 1183.3,
+      "change5Pct": -2.96,
+      "change20Pct": 19.44,
+      "rsi": 64.73,
+      "ema20": 1121.76,
+      "ema50": 1027.03,
+      "volumeRatio": 0.71,
+      "high20": 1244.8,
+      "atr": 57.14,
+      "entry": 1183.3,
+      "stop": 1097.6,
+      "target": 1257.25,
+      "score": 69.11
+    },
+    {
+      "symbol": "BOROSCI",
+      "name": "Borosil Scientific Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 1043,
+      "suggestionDate": "2026-12-21",
+      "close": 117.29,
+      "change5Pct": 12.31,
+      "change20Pct": 9.24,
+      "rsi": 64.33,
+      "ema20": 109.64,
+      "ema50": 111.33,
+      "volumeRatio": 3.46,
+      "high20": 120.81,
+      "atr": 4.66,
+      "entry": 117.29,
+      "stop": 110.3,
+      "target": 138.25,
+      "score": 68.94
     },
     {
       "symbol": "ABB",
@@ -3121,67 +3081,27 @@
       "entry": 7535,
       "stop": 7269.39,
       "target": 8003.75,
-      "score": 68.56
+      "score": 68.59
     },
     {
-      "symbol": "SAMBHV",
-      "name": "Sambhv Steel Tubes Limited",
-      "sector": "Basic Materials",
-      "marketCapCr": 5542,
+      "symbol": "COHANCE",
+      "name": "Cohance Lifesciences Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 21251,
       "suggestionDate": "2026-12-21",
-      "close": 188.09,
-      "change5Pct": 2.95,
-      "change20Pct": 19,
-      "rsi": 65.07,
-      "ema20": 179.62,
-      "ema50": 169.49,
-      "volumeRatio": 0.71,
-      "high20": 190.68,
-      "atr": 5.94,
-      "entry": 188.09,
-      "stop": 179.18,
-      "target": 214.83,
-      "score": 68.39
-    },
-    {
-      "symbol": "BLS",
-      "name": "BLS International Services Limited",
-      "sector": "Industrials",
-      "marketCapCr": 12118,
-      "suggestionDate": "2026-12-21",
-      "close": 294.43,
-      "change5Pct": 22.42,
-      "change20Pct": 32.16,
-      "rsi": 88.9,
-      "ema20": 246.48,
-      "ema50": 235.39,
-      "volumeRatio": 1.56,
-      "high20": 297.59,
-      "atr": 12.21,
-      "entry": 294.43,
-      "stop": 276.12,
-      "target": 343.4,
-      "score": 68.28
-    },
-    {
-      "symbol": "NDRAUTO",
-      "name": "NDR Auto Components Limited",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 1792,
-      "suggestionDate": "2026-12-21",
-      "close": 751.35,
-      "change5Pct": 5.62,
-      "change20Pct": 0.89,
-      "rsi": 53.21,
-      "ema20": 726.4,
-      "ema50": 725.45,
-      "volumeRatio": 2.03,
-      "high20": 763,
-      "atr": 24.53,
-      "entry": 751.35,
-      "stop": 714.55,
-      "target": 861.74,
-      "score": 68.28
+      "close": 555.4,
+      "change5Pct": 2.26,
+      "change20Pct": 20.14,
+      "rsi": 65.59,
+      "ema20": 532.57,
+      "ema50": 499.23,
+      "volumeRatio": 0.34,
+      "high20": 585.15,
+      "atr": 29.35,
+      "entry": 555.4,
+      "stop": 511.38,
+      "target": 591,
+      "score": 68.59
     },
     {
       "symbol": "SOLARINDS",
@@ -3201,7 +3121,67 @@
       "entry": 19910,
       "stop": 19056.61,
       "target": 22470.18,
-      "score": 68.04
+      "score": 68.06
+    },
+    {
+      "symbol": "SAMBHV",
+      "name": "Sambhv Steel Tubes Limited",
+      "sector": "Basic Materials",
+      "marketCapCr": 5542,
+      "suggestionDate": "2026-12-21",
+      "close": 188.09,
+      "change5Pct": 2.95,
+      "change20Pct": 19,
+      "rsi": 65.07,
+      "ema20": 179.62,
+      "ema50": 169.49,
+      "volumeRatio": 0.71,
+      "high20": 190.68,
+      "atr": 5.94,
+      "entry": 188.09,
+      "stop": 179.18,
+      "target": 214.83,
+      "score": 68.06
+    },
+    {
+      "symbol": "BLS",
+      "name": "BLS International Services Limited",
+      "sector": "Industrials",
+      "marketCapCr": 12118,
+      "suggestionDate": "2026-12-21",
+      "close": 294.43,
+      "change5Pct": 22.42,
+      "change20Pct": 32.16,
+      "rsi": 88.9,
+      "ema20": 246.48,
+      "ema50": 235.39,
+      "volumeRatio": 1.56,
+      "high20": 297.59,
+      "atr": 12.21,
+      "entry": 294.43,
+      "stop": 276.12,
+      "target": 343.4,
+      "score": 67.8
+    },
+    {
+      "symbol": "NDRAUTO",
+      "name": "NDR Auto Components Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 1792,
+      "suggestionDate": "2026-12-21",
+      "close": 751.35,
+      "change5Pct": 5.62,
+      "change20Pct": 0.89,
+      "rsi": 53.21,
+      "ema20": 726.4,
+      "ema50": 725.45,
+      "volumeRatio": 2.03,
+      "high20": 763,
+      "atr": 24.53,
+      "entry": 751.35,
+      "stop": 714.55,
+      "target": 861.74,
+      "score": 67.8
     },
     {
       "symbol": "ICIL",
@@ -3221,7 +3201,7 @@
       "entry": 694.75,
       "stop": 650.15,
       "target": 736.29,
-      "score": 67.88
+      "score": 67.54
     },
     {
       "symbol": "SHINDL",
@@ -3241,47 +3221,7 @@
       "entry": 157.36,
       "stop": 147.27,
       "target": 176.75,
-      "score": 67.53
-    },
-    {
-      "symbol": "TECHNOCRAF",
-      "name": "Technocraft Ventures Limited",
-      "sector": "Industrials",
-      "marketCapCr": 2294,
-      "suggestionDate": "2026-12-21",
-      "close": 579.2,
-      "change5Pct": 4.2,
-      "change20Pct": 17.68,
-      "rsi": 76.12,
-      "ema20": 550.3,
-      "ema50": 512.95,
-      "volumeRatio": 1.26,
-      "high20": 599,
-      "atr": 19.65,
-      "entry": 579.2,
-      "stop": 549.73,
-      "target": 604.99,
-      "score": 67.36
-    },
-    {
-      "symbol": "ROSSTECH",
-      "name": "Rossell Techsys Limited",
-      "sector": "Industrials",
-      "marketCapCr": 6611,
-      "suggestionDate": "2026-12-21",
-      "close": 1747,
-      "change5Pct": 3.13,
-      "change20Pct": 14.29,
-      "rsi": 66.24,
-      "ema20": 1610.52,
-      "ema50": 1519.66,
-      "volumeRatio": 2.57,
-      "high20": 1786,
-      "atr": 97.35,
-      "entry": 1747,
-      "stop": 1600.98,
-      "target": 1803.86,
-      "score": 67.16
+      "score": 67.54
     },
     {
       "symbol": "EIHOTEL",
@@ -3301,7 +3241,47 @@
       "entry": 361.45,
       "stop": 341.07,
       "target": 397.23,
-      "score": 67.01
+      "score": 67.02
+    },
+    {
+      "symbol": "TECHNOCRAF",
+      "name": "Technocraft Ventures Limited",
+      "sector": "Industrials",
+      "marketCapCr": 2294,
+      "suggestionDate": "2026-12-21",
+      "close": 579.2,
+      "change5Pct": 4.2,
+      "change20Pct": 17.68,
+      "rsi": 76.12,
+      "ema20": 550.3,
+      "ema50": 512.95,
+      "volumeRatio": 1.26,
+      "high20": 599,
+      "atr": 19.65,
+      "entry": 579.2,
+      "stop": 549.73,
+      "target": 604.99,
+      "score": 67.02
+    },
+    {
+      "symbol": "ROSSTECH",
+      "name": "Rossell Techsys Limited",
+      "sector": "Industrials",
+      "marketCapCr": 6611,
+      "suggestionDate": "2026-12-21",
+      "close": 1747,
+      "change5Pct": 3.13,
+      "change20Pct": 14.29,
+      "rsi": 66.24,
+      "ema20": 1610.52,
+      "ema50": 1519.66,
+      "volumeRatio": 2.57,
+      "high20": 1786,
+      "atr": 97.35,
+      "entry": 1747,
+      "stop": 1600.98,
+      "target": 1803.86,
+      "score": 66.67
     },
     {
       "symbol": "GRAPHITE",
@@ -3341,27 +3321,7 @@
       "entry": 392.8,
       "stop": 377,
       "target": 434.55,
-      "score": 65.98
-    },
-    {
-      "symbol": "ALIVUS",
-      "name": "Alivus Life Sciences Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 18036,
-      "suggestionDate": "2026-12-21",
-      "close": 1466.5,
-      "change5Pct": 2.52,
-      "change20Pct": 2.06,
-      "rsi": 58.58,
-      "ema20": 1419.54,
-      "ema50": 1402.83,
-      "volumeRatio": 1.21,
-      "high20": 1479.5,
-      "atr": 41.64,
-      "entry": 1466.5,
-      "stop": 1404.05,
-      "target": 1569.54,
-      "score": 65.67
+      "score": 65.97
     },
     {
       "symbol": "NGLFINE",
@@ -3381,27 +3341,27 @@
       "entry": 2920.8,
       "stop": 2729.73,
       "target": 3494,
-      "score": 65.46
+      "score": 65.45
     },
     {
-      "symbol": "MGEL",
-      "name": "Mangalam Global Enterprise Limited",
-      "sector": "Consumer Defensive",
-      "marketCapCr": 696,
+      "symbol": "ALIVUS",
+      "name": "Alivus Life Sciences Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 18036,
       "suggestionDate": "2026-12-21",
-      "close": 21.11,
-      "change5Pct": 3.79,
-      "change20Pct": 18.46,
-      "rsi": 64.54,
-      "ema20": 19.72,
-      "ema50": 18.43,
-      "volumeRatio": 0.69,
-      "high20": 22.3,
-      "atr": 1.18,
-      "entry": 21.11,
-      "stop": 19.34,
-      "target": 22.52,
-      "score": 65.28
+      "close": 1466.5,
+      "change5Pct": 2.52,
+      "change20Pct": 2.06,
+      "rsi": 58.58,
+      "ema20": 1419.54,
+      "ema50": 1402.83,
+      "volumeRatio": 1.21,
+      "high20": 1479.5,
+      "atr": 41.64,
+      "entry": 1466.5,
+      "stop": 1404.05,
+      "target": 1569.54,
+      "score": 65.15
     },
     {
       "symbol": "GRSE",
@@ -3421,7 +3381,27 @@
       "entry": 2196.7,
       "stop": 2098.12,
       "target": 2492.45,
-      "score": 64.95
+      "score": 64.92
+    },
+    {
+      "symbol": "MGEL",
+      "name": "Mangalam Global Enterprise Limited",
+      "sector": "Consumer Defensive",
+      "marketCapCr": 696,
+      "suggestionDate": "2026-12-21",
+      "close": 21.11,
+      "change5Pct": 3.79,
+      "change20Pct": 18.46,
+      "rsi": 64.54,
+      "ema20": 19.72,
+      "ema50": 18.43,
+      "volumeRatio": 0.69,
+      "high20": 22.3,
+      "atr": 1.18,
+      "entry": 21.11,
+      "stop": 19.34,
+      "target": 22.52,
+      "score": 64.92
     },
     {
       "symbol": "SANGAMIND",
@@ -3441,7 +3421,7 @@
       "entry": 719.55,
       "stop": 681.88,
       "target": 768.26,
-      "score": 64.43
+      "score": 64.4
     },
     {
       "symbol": "ENRIN",
@@ -3461,27 +3441,7 @@
       "entry": 3461.7,
       "stop": 3307.37,
       "target": 3924.69,
-      "score": 64.25
-    },
-    {
-      "symbol": "SMSPHARMA",
-      "name": "SMS Pharmaceuticals Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 4753,
-      "suggestionDate": "2026-12-21",
-      "close": 507.55,
-      "change5Pct": 6.04,
-      "change20Pct": 7.25,
-      "rsi": 57.71,
-      "ema20": 491.5,
-      "ema50": 478.24,
-      "volumeRatio": 2.4,
-      "high20": 518.9,
-      "atr": 15.86,
-      "entry": 507.55,
-      "stop": 483.76,
-      "target": 540.35,
-      "score": 64.18
+      "score": 63.87
     },
     {
       "symbol": "KPITTECH",
@@ -3501,27 +3461,27 @@
       "entry": 561.75,
       "stop": 526.98,
       "target": 666.07,
-      "score": 63.92
+      "score": 63.87
     },
     {
-      "symbol": "CLEANMAX",
-      "name": "Clean Max Enviro Energy Solutions Limited",
-      "sector": "Utilities",
-      "marketCapCr": 15431,
+      "symbol": "SMSPHARMA",
+      "name": "SMS Pharmaceuticals Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 4753,
       "suggestionDate": "2026-12-21",
-      "close": 1312.1,
-      "change5Pct": 2.8,
-      "change20Pct": 6.99,
-      "rsi": 54.22,
-      "ema20": 1279.68,
-      "ema50": 1278.91,
-      "volumeRatio": 1.04,
-      "high20": 1323.6,
-      "atr": 30.23,
-      "entry": 1312.1,
-      "stop": 1266.76,
-      "target": 1448.13,
-      "score": 63.43
+      "close": 507.55,
+      "change5Pct": 6.04,
+      "change20Pct": 7.25,
+      "rsi": 57.71,
+      "ema20": 491.5,
+      "ema50": 478.24,
+      "volumeRatio": 2.4,
+      "high20": 518.9,
+      "atr": 15.86,
+      "entry": 507.55,
+      "stop": 483.76,
+      "target": 540.35,
+      "score": 63.64
     },
     {
       "symbol": "CIPLA",
@@ -3541,27 +3501,27 @@
       "entry": 1525.6,
       "stop": 1469.83,
       "target": 1610.85,
-      "score": 63.4
+      "score": 63.35
     },
     {
-      "symbol": "FINEORG",
-      "name": "Fine Organic Industries Limited",
-      "sector": "Basic Materials",
-      "marketCapCr": 19776,
+      "symbol": "CLEANMAX",
+      "name": "Clean Max Enviro Energy Solutions Limited",
+      "sector": "Utilities",
+      "marketCapCr": 15431,
       "suggestionDate": "2026-12-21",
-      "close": 6450,
-      "change5Pct": -0.49,
-      "change20Pct": 17.52,
-      "rsi": 72.27,
-      "ema20": 6169.99,
-      "ema50": 5778.08,
-      "volumeRatio": 0.43,
-      "high20": 6727,
-      "atr": 206.75,
-      "entry": 6450,
-      "stop": 6139.88,
-      "target": 6794.27,
-      "score": 63.21
+      "close": 1312.1,
+      "change5Pct": 2.8,
+      "change20Pct": 6.99,
+      "rsi": 54.22,
+      "ema20": 1279.68,
+      "ema50": 1278.91,
+      "volumeRatio": 1.04,
+      "high20": 1323.6,
+      "atr": 30.23,
+      "entry": 1312.1,
+      "stop": 1266.76,
+      "target": 1448.13,
+      "score": 62.88
     },
     {
       "symbol": "LUPIN",
@@ -3581,7 +3541,47 @@
       "entry": 2168.7,
       "stop": 2087.43,
       "target": 2412.5,
-      "score": 62.89
+      "score": 62.83
+    },
+    {
+      "symbol": "FINEORG",
+      "name": "Fine Organic Industries Limited",
+      "sector": "Basic Materials",
+      "marketCapCr": 19776,
+      "suggestionDate": "2026-12-21",
+      "close": 6450,
+      "change5Pct": -0.49,
+      "change20Pct": 17.52,
+      "rsi": 72.27,
+      "ema20": 6169.99,
+      "ema50": 5778.08,
+      "volumeRatio": 0.43,
+      "high20": 6727,
+      "atr": 206.75,
+      "entry": 6450,
+      "stop": 6139.88,
+      "target": 6794.27,
+      "score": 62.83
+    },
+    {
+      "symbol": "PENIND",
+      "name": "Pennar Industries Limited",
+      "sector": "Industrials",
+      "marketCapCr": 2408,
+      "suggestionDate": "2026-12-21",
+      "close": 178.43,
+      "change5Pct": 0.4,
+      "change20Pct": 7.99,
+      "rsi": 62.78,
+      "ema20": 173.38,
+      "ema50": 169.74,
+      "volumeRatio": 0.66,
+      "high20": 186.25,
+      "atr": 6.26,
+      "entry": 178.43,
+      "stop": 169.04,
+      "target": 206.6,
+      "score": 62.3
     },
     {
       "symbol": "INDGN",
@@ -3601,27 +3601,7 @@
       "entry": 715.35,
       "stop": 681.74,
       "target": 816.18,
-      "score": 62.69
-    },
-    {
-      "symbol": "PENIND",
-      "name": "Pennar Industries Limited",
-      "sector": "Industrials",
-      "marketCapCr": 2418,
-      "suggestionDate": "2026-12-21",
-      "close": 178.43,
-      "change5Pct": 0.4,
-      "change20Pct": 7.99,
-      "rsi": 62.78,
-      "ema20": 173.38,
-      "ema50": 169.74,
-      "volumeRatio": 0.66,
-      "high20": 186.25,
-      "atr": 6.26,
-      "entry": 178.43,
-      "stop": 169.04,
-      "target": 206.6,
-      "score": 62.37
+      "score": 62.12
     },
     {
       "symbol": "NAVINFLUOR",
@@ -3641,27 +3621,7 @@
       "entry": 11736,
       "stop": 11249.46,
       "target": 12210.9,
-      "score": 62.18
-    },
-    {
-      "symbol": "SUNPHARMA",
-      "name": "Sun Pharmaceutical Industries Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 518256,
-      "suggestionDate": "2026-12-21",
-      "close": 2160,
-      "change5Pct": 8.49,
-      "change20Pct": 14.59,
-      "rsi": 79.57,
-      "ema20": 1987.21,
-      "ema50": 1915.64,
-      "volumeRatio": 1.17,
-      "high20": 2182.2,
-      "atr": 46.23,
-      "entry": 2160,
-      "stop": 2090.66,
-      "target": 2368.03,
-      "score": 61.94
+      "score": 61.78
     },
     {
       "symbol": "CIEINDIA",
@@ -3681,27 +3641,27 @@
       "entry": 387.05,
       "stop": 372.61,
       "target": 430.38,
-      "score": 61.86
+      "score": 61.78
     },
     {
-      "symbol": "BOSCHLTD",
-      "name": "Bosch Limited",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 166948,
+      "symbol": "SUNPHARMA",
+      "name": "Sun Pharmaceutical Industries Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 518256,
       "suggestionDate": "2026-12-21",
-      "close": 56600,
-      "change5Pct": -1.91,
-      "change20Pct": 14.67,
-      "rsi": 65.47,
-      "ema20": 55248.1,
-      "ema50": 51817.6,
-      "volumeRatio": 1.5,
-      "high20": 59350,
-      "atr": 1401.07,
-      "entry": 56600,
-      "stop": 54498.39,
-      "target": 59943.5,
-      "score": 61.66
+      "close": 2160,
+      "change5Pct": 8.49,
+      "change20Pct": 14.59,
+      "rsi": 79.57,
+      "ema20": 1987.21,
+      "ema50": 1915.64,
+      "volumeRatio": 1.17,
+      "high20": 2182.2,
+      "atr": 46.23,
+      "entry": 2160,
+      "stop": 2090.66,
+      "target": 2368.03,
+      "score": 61.36
     },
     {
       "symbol": "HINDUNILVR",
@@ -3721,27 +3681,7 @@
       "entry": 2175.3,
       "stop": 2110.69,
       "target": 2369.12,
-      "score": 61.34
-    },
-    {
-      "symbol": "APOLLOHOSP",
-      "name": "Apollo Hospitals Enterprise Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 137976,
-      "suggestionDate": "2026-12-21",
-      "close": 9596,
-      "change5Pct": 1.65,
-      "change20Pct": 4.3,
-      "rsi": 75.55,
-      "ema20": 9310.82,
-      "ema50": 8960.75,
-      "volumeRatio": 1.39,
-      "high20": 9720,
-      "atr": 169.75,
-      "entry": 9596,
-      "stop": 9341.38,
-      "target": 10359.88,
-      "score": 61.19
+      "score": 61.26
     },
     {
       "symbol": "DOMS",
@@ -3761,7 +3701,7 @@
       "entry": 2484.3,
       "stop": 2345.95,
       "target": 2782.55,
-      "score": 61.14
+      "score": 61.26
     },
     {
       "symbol": "SANOFICONR",
@@ -3781,7 +3721,27 @@
       "entry": 3653.7,
       "stop": 3490.91,
       "target": 4142.08,
-      "score": 60.82
+      "score": 60.73
+    },
+    {
+      "symbol": "APOLLOHOSP",
+      "name": "Apollo Hospitals Enterprise Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 137976,
+      "suggestionDate": "2026-12-21",
+      "close": 9596,
+      "change5Pct": 1.65,
+      "change20Pct": 4.3,
+      "rsi": 75.55,
+      "ema20": 9310.82,
+      "ema50": 8960.75,
+      "volumeRatio": 1.39,
+      "high20": 9720,
+      "atr": 169.75,
+      "entry": 9596,
+      "stop": 9341.38,
+      "target": 10359.88,
+      "score": 60.61
     },
     {
       "symbol": "NAUKRI",
@@ -3801,7 +3761,7 @@
       "entry": 1237.2,
       "stop": 1181.05,
       "target": 1404.91,
-      "score": 60.31
+      "score": 60.21
     },
     {
       "symbol": "AVANTIFEED",
@@ -3821,7 +3781,7 @@
       "entry": 821.3,
       "stop": 762.83,
       "target": 996.7,
-      "score": 60.1
+      "score": 60.21
     },
     {
       "symbol": "STLNETWORK",
@@ -3841,27 +3801,7 @@
       "entry": 43.04,
       "stop": 39.68,
       "target": 53.13,
-      "score": 59.79
-    },
-    {
-      "symbol": "RELIGARE",
-      "name": "Religare Enterprises Limited",
-      "sector": "Financial Services",
-      "marketCapCr": 8270,
-      "suggestionDate": "2026-12-21",
-      "close": 230.19,
-      "change5Pct": 4.52,
-      "change20Pct": 0.33,
-      "rsi": 56.83,
-      "ema20": 223.27,
-      "ema50": 225.49,
-      "volumeRatio": 2.01,
-      "high20": 235.14,
-      "atr": 5.91,
-      "entry": 230.19,
-      "stop": 221.32,
-      "target": 256.8,
-      "score": 59.7
+      "score": 59.69
     },
     {
       "symbol": "KFINTECH",
@@ -3881,7 +3821,7 @@
       "entry": 1004,
       "stop": 960.44,
       "target": 1126.96,
-      "score": 59.28
+      "score": 59.16
     },
     {
       "symbol": "DIFFNKG",
@@ -3901,27 +3841,27 @@
       "entry": 478.75,
       "stop": 449.08,
       "target": 525.1,
-      "score": 59.07
+      "score": 59.16
     },
     {
-      "symbol": "ARVIND",
-      "name": "Arvind Limited",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 15476,
+      "symbol": "RELIGARE",
+      "name": "Religare Enterprises Limited",
+      "sector": "Financial Services",
+      "marketCapCr": 8270,
       "suggestionDate": "2026-12-21",
-      "close": 568.9,
-      "change5Pct": 5.37,
-      "change20Pct": 8.16,
-      "rsi": 71.32,
-      "ema20": 533.78,
-      "ema50": 524.91,
-      "volumeRatio": 1.28,
-      "high20": 577,
-      "atr": 17.47,
-      "entry": 568.9,
-      "stop": 542.69,
-      "target": 613.22,
-      "score": 58.96
+      "close": 230.19,
+      "change5Pct": 4.52,
+      "change20Pct": 0.33,
+      "rsi": 56.83,
+      "ema20": 223.27,
+      "ema50": 225.49,
+      "volumeRatio": 2.01,
+      "high20": 235.14,
+      "atr": 5.91,
+      "entry": 230.19,
+      "stop": 221.32,
+      "target": 256.8,
+      "score": 59.09
     },
     {
       "symbol": "SUKHJITS",
@@ -3941,7 +3881,27 @@
       "entry": 165.41,
       "stop": 153.53,
       "target": 201.04,
-      "score": 58.76
+      "score": 58.64
+    },
+    {
+      "symbol": "ARVIND",
+      "name": "Arvind Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 14913,
+      "suggestionDate": "2026-12-21",
+      "close": 568.9,
+      "change5Pct": 5.37,
+      "change20Pct": 8.16,
+      "rsi": 71.32,
+      "ema20": 533.78,
+      "ema50": 524.91,
+      "volumeRatio": 1.28,
+      "high20": 577,
+      "atr": 17.47,
+      "entry": 568.9,
+      "stop": 542.69,
+      "target": 613.22,
+      "score": 58.33
     },
     {
       "symbol": "DPABHUSHAN",
@@ -3961,27 +3921,7 @@
       "entry": 1949.2,
       "stop": 1823.03,
       "target": 2327.71,
-      "score": 58.25
-    },
-    {
-      "symbol": "BLSE",
-      "name": "BLS E-Services Limited",
-      "sector": "Industrials",
-      "marketCapCr": 3529,
-      "suggestionDate": "2026-12-21",
-      "close": 194.42,
-      "change5Pct": 19.36,
-      "change20Pct": 30.25,
-      "rsi": 92.2,
-      "ema20": 164.15,
-      "ema50": 156.35,
-      "volumeRatio": 1.49,
-      "high20": 197.7,
-      "atr": 7.41,
-      "entry": 194.42,
-      "stop": 183.31,
-      "target": 227.76,
-      "score": 58.21
+      "score": 58.12
     },
     {
       "symbol": "UNIMECH",
@@ -4001,7 +3941,27 @@
       "entry": 2027.1,
       "stop": 1884.66,
       "target": 2147.26,
-      "score": 57.51
+      "score": 57.59
+    },
+    {
+      "symbol": "BLSE",
+      "name": "BLS E-Services Limited",
+      "sector": "Industrials",
+      "marketCapCr": 3529,
+      "suggestionDate": "2026-12-21",
+      "close": 194.42,
+      "change5Pct": 19.36,
+      "change20Pct": 30.25,
+      "rsi": 92.2,
+      "ema20": 164.15,
+      "ema50": 156.35,
+      "volumeRatio": 1.49,
+      "high20": 197.7,
+      "atr": 7.41,
+      "entry": 194.42,
+      "stop": 183.31,
+      "target": 227.76,
+      "score": 57.58
     },
     {
       "symbol": "TSFINV",
@@ -4021,7 +3981,7 @@
       "entry": 448.15,
       "stop": 435.33,
       "target": 486.61,
-      "score": 57.47
+      "score": 57.33
     },
     {
       "symbol": "NAVNETEDUL",
@@ -4041,27 +4001,7 @@
       "entry": 125.01,
       "stop": 118.4,
       "target": 144.85,
-      "score": 57.46
-    },
-    {
-      "symbol": "HEXATRADEX",
-      "name": "Hexa Tradex Limited",
-      "sector": "Financial Services",
-      "marketCapCr": 870,
-      "suggestionDate": "2026-12-21",
-      "close": 157.51,
-      "change5Pct": -0.22,
-      "change20Pct": 3.05,
-      "rsi": 53.42,
-      "ema20": 156.34,
-      "ema50": 155.63,
-      "volumeRatio": 1.33,
-      "high20": 160,
-      "atr": 3.69,
-      "entry": 157.51,
-      "stop": 151.98,
-      "target": 174.1,
-      "score": 56.72
+      "score": 56.82
     },
     {
       "symbol": "GILLETTE",
@@ -4081,7 +4021,7 @@
       "entry": 7408,
       "stop": 7200.2,
       "target": 8031.41,
-      "score": 56.7
+      "score": 56.54
     },
     {
       "symbol": "SWANCORP",
@@ -4101,7 +4041,27 @@
       "entry": 267.77,
       "stop": 246.34,
       "target": 332.06,
-      "score": 56.48
+      "score": 56.54
+    },
+    {
+      "symbol": "HEXATRADEX",
+      "name": "Hexa Tradex Limited",
+      "sector": "Financial Services",
+      "marketCapCr": 870,
+      "suggestionDate": "2026-12-21",
+      "close": 157.51,
+      "change5Pct": -0.22,
+      "change20Pct": 3.05,
+      "rsi": 53.42,
+      "ema20": 156.34,
+      "ema50": 155.63,
+      "volumeRatio": 1.33,
+      "high20": 160,
+      "atr": 3.69,
+      "entry": 157.51,
+      "stop": 151.98,
+      "target": 174.1,
+      "score": 56.06
     },
     {
       "symbol": "SRF",
@@ -4121,27 +4081,7 @@
       "entry": 2641.8,
       "stop": 2543.82,
       "target": 2935.75,
-      "score": 56.19
-    },
-    {
-      "symbol": "RPSGVENT",
-      "name": "RPSG Ventures Limited",
-      "sector": "Technology",
-      "marketCapCr": 2903,
-      "suggestionDate": "2026-12-21",
-      "close": 877.5,
-      "change5Pct": 2.91,
-      "change20Pct": 3.27,
-      "rsi": 59.56,
-      "ema20": 856.74,
-      "ema50": 854.47,
-      "volumeRatio": 2.15,
-      "high20": 899,
-      "atr": 27.67,
-      "entry": 877.5,
-      "stop": 835.99,
-      "target": 1002.04,
-      "score": 55.97
+      "score": 56.02
     },
     {
       "symbol": "ARMEE",
@@ -4161,7 +4101,7 @@
       "entry": 337.15,
       "stop": 316.96,
       "target": 378.75,
-      "score": 55.96
+      "score": 56.02
     },
     {
       "symbol": "SHRIPISTON",
@@ -4181,27 +4121,27 @@
       "entry": 4519.4,
       "stop": 4277.55,
       "target": 4891.43,
-      "score": 55.67
+      "score": 55.5
     },
     {
-      "symbol": "HTMEDIA",
-      "name": "HT Media Limited",
-      "sector": "Communication Services",
-      "marketCapCr": 563,
+      "symbol": "RPSGVENT",
+      "name": "RPSG Ventures Limited",
+      "sector": "Technology",
+      "marketCapCr": 2903,
       "suggestionDate": "2026-12-21",
-      "close": 24.32,
-      "change5Pct": 4.6,
-      "change20Pct": 2.75,
-      "rsi": 54.9,
-      "ema20": 23.88,
-      "ema50": 23.93,
-      "volumeRatio": 1.1,
-      "high20": 24.66,
-      "atr": 0.83,
-      "entry": 24.32,
-      "stop": 23.07,
-      "target": 28.07,
-      "score": 55.22
+      "close": 877.5,
+      "change5Pct": 2.91,
+      "change20Pct": 3.27,
+      "rsi": 59.56,
+      "ema20": 856.74,
+      "ema50": 854.47,
+      "volumeRatio": 2.15,
+      "high20": 899,
+      "atr": 27.67,
+      "entry": 877.5,
+      "stop": 835.99,
+      "target": 1002.04,
+      "score": 55.3
     },
     {
       "symbol": "MARINE",
@@ -4221,7 +4161,7 @@
       "entry": 430.45,
       "stop": 394.25,
       "target": 503.23,
-      "score": 55.15
+      "score": 54.97
     },
     {
       "symbol": "CANTABIL",
@@ -4241,7 +4181,27 @@
       "entry": 277.14,
       "stop": 262.06,
       "target": 322.37,
-      "score": 54.92
+      "score": 54.97
+    },
+    {
+      "symbol": "HTMEDIA",
+      "name": "HT Media Limited",
+      "sector": "Communication Services",
+      "marketCapCr": 563,
+      "suggestionDate": "2026-12-21",
+      "close": 24.32,
+      "change5Pct": 4.6,
+      "change20Pct": 2.75,
+      "rsi": 54.9,
+      "ema20": 23.88,
+      "ema50": 23.93,
+      "volumeRatio": 1.1,
+      "high20": 24.66,
+      "atr": 0.83,
+      "entry": 24.32,
+      "stop": 23.07,
+      "target": 28.07,
+      "score": 54.55
     },
     {
       "symbol": "LMW",
@@ -4261,27 +4221,7 @@
       "entry": 18433,
       "stop": 17602.43,
       "target": 20352.51,
-      "score": 54.64
-    },
-    {
-      "symbol": "MIDHANI",
-      "name": "Mishra Dhatu Nigam Limited",
-      "sector": "Basic Materials",
-      "marketCapCr": 7532,
-      "suggestionDate": "2026-12-21",
-      "close": 402.05,
-      "change5Pct": 5.04,
-      "change20Pct": 3.84,
-      "rsi": 62.79,
-      "ema20": 388.02,
-      "ema50": 393.41,
-      "volumeRatio": 4.6,
-      "high20": 422.7,
-      "atr": 13.24,
-      "entry": 402.05,
-      "stop": 382.19,
-      "target": 461.63,
-      "score": 54.48
+      "score": 54.45
     },
     {
       "symbol": "DODLA",
@@ -4301,13 +4241,13 @@
       "entry": 1029.5,
       "stop": 972.11,
       "target": 1201.66,
-      "score": 54.12
+      "score": 53.93
     },
     {
       "symbol": "FAZE3Q",
       "name": "Faze Three Limited",
       "sector": "Consumer Cyclical",
-      "marketCapCr": 1667,
+      "marketCapCr": 1648,
       "suggestionDate": "2026-12-21",
       "close": 678.85,
       "change5Pct": 9.42,
@@ -4321,87 +4261,27 @@
       "entry": 678.85,
       "stop": 616.14,
       "target": 723.11,
-      "score": 53.89
+      "score": 53.93
     },
     {
-      "symbol": "TCS",
-      "name": "Tata Consultancy Services Limited",
-      "sector": "Technology",
-      "marketCapCr": 909479,
-      "suggestionDate": "2026-12-21",
-      "close": 2513.7,
-      "change5Pct": -3.86,
-      "change20Pct": 5.79,
-      "rsi": 40.99,
-      "ema20": 2557.94,
-      "ema50": 2482.52,
-      "volumeRatio": 0.81,
-      "high20": 2743,
-      "atr": 74.52,
-      "entry": 2513.7,
-      "stop": 2401.92,
-      "target": 2849.05,
-      "score": 53.61
-    },
-    {
-      "symbol": "QUADFUTURE",
-      "name": "Quadrant Future Tek Limited",
-      "sector": "Industrials",
-      "marketCapCr": 1809,
-      "suggestionDate": "2026-12-21",
-      "close": 452.2,
-      "change5Pct": 6.05,
-      "change20Pct": 14.92,
-      "rsi": 64.37,
-      "ema20": 430.13,
-      "ema50": 429.42,
-      "volumeRatio": 0.39,
-      "high20": 485,
-      "atr": 24.12,
-      "entry": 452.2,
-      "stop": 416.02,
-      "target": 560.73,
-      "score": 53.37
-    },
-    {
-      "symbol": "AUROPHARMA",
-      "name": "Aurobindo Pharma Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 111577,
-      "suggestionDate": "2026-12-21",
-      "close": 1939.2,
-      "change5Pct": 2.06,
-      "change20Pct": 7.79,
-      "rsi": 63.53,
-      "ema20": 1876.47,
-      "ema50": 1804.43,
-      "volumeRatio": 1.64,
-      "high20": 1978,
-      "atr": 44.89,
-      "entry": 1939.2,
-      "stop": 1871.86,
-      "target": 1997.78,
-      "score": 53.36
-    },
-    {
-      "symbol": "TATVA",
-      "name": "Tatva Chintan Pharma Chem Limited",
+      "symbol": "MIDHANI",
+      "name": "Mishra Dhatu Nigam Limited",
       "sector": "Basic Materials",
-      "marketCapCr": 4122,
+      "marketCapCr": 7532,
       "suggestionDate": "2026-12-21",
-      "close": 1762.2,
-      "change5Pct": 8.74,
-      "change20Pct": 10.01,
-      "rsi": 61,
-      "ema20": 1681.07,
-      "ema50": 1680.11,
-      "volumeRatio": 2.32,
-      "high20": 1810,
-      "atr": 70.99,
-      "entry": 1762.2,
-      "stop": 1655.72,
-      "target": 2081.64,
-      "score": 53.36
+      "close": 402.05,
+      "change5Pct": 5.04,
+      "change20Pct": 3.84,
+      "rsi": 62.79,
+      "ema20": 388.02,
+      "ema50": 393.41,
+      "volumeRatio": 4.6,
+      "high20": 422.7,
+      "atr": 13.24,
+      "entry": 402.05,
+      "stop": 382.19,
+      "target": 461.63,
+      "score": 53.79
     },
     {
       "symbol": "CYIENTDLM",
@@ -4421,7 +4301,27 @@
       "entry": 869.85,
       "stop": 815.44,
       "target": 1033.09,
-      "score": 53.09
+      "score": 53.4
+    },
+    {
+      "symbol": "QUADFUTURE",
+      "name": "Quadrant Future Tek Limited",
+      "sector": "Industrials",
+      "marketCapCr": 1809,
+      "suggestionDate": "2026-12-21",
+      "close": 452.2,
+      "change5Pct": 6.05,
+      "change20Pct": 14.92,
+      "rsi": 64.37,
+      "ema20": 430.13,
+      "ema50": 429.42,
+      "volumeRatio": 0.39,
+      "high20": 485,
+      "atr": 24.12,
+      "entry": 452.2,
+      "stop": 416.02,
+      "target": 560.73,
+      "score": 53.4
     },
     {
       "symbol": "ANGELONE",
@@ -4441,7 +4341,7 @@
       "entry": 397.4,
       "stop": 377.21,
       "target": 414.96,
-      "score": 52.85
+      "score": 52.88
     },
     {
       "symbol": "MANGLMCEM",
@@ -4461,7 +4361,47 @@
       "entry": 941.25,
       "stop": 897.29,
       "target": 1073.12,
-      "score": 52.58
+      "score": 52.88
+    },
+    {
+      "symbol": "AUROPHARMA",
+      "name": "Aurobindo Pharma Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 111577,
+      "suggestionDate": "2026-12-21",
+      "close": 1939.2,
+      "change5Pct": 2.06,
+      "change20Pct": 7.79,
+      "rsi": 63.53,
+      "ema20": 1876.47,
+      "ema50": 1804.43,
+      "volumeRatio": 1.64,
+      "high20": 1978,
+      "atr": 44.89,
+      "entry": 1939.2,
+      "stop": 1871.86,
+      "target": 1997.78,
+      "score": 52.65
+    },
+    {
+      "symbol": "TATVA",
+      "name": "Tatva Chintan Pharma Chem Limited",
+      "sector": "Basic Materials",
+      "marketCapCr": 4122,
+      "suggestionDate": "2026-12-21",
+      "close": 1762.2,
+      "change5Pct": 8.74,
+      "change20Pct": 10.01,
+      "rsi": 61,
+      "ema20": 1681.07,
+      "ema50": 1680.11,
+      "volumeRatio": 2.32,
+      "high20": 1810,
+      "atr": 70.99,
+      "entry": 1762.2,
+      "stop": 1655.72,
+      "target": 2081.64,
+      "score": 52.65
     },
     {
       "symbol": "BSE",
@@ -4481,27 +4421,7 @@
       "entry": 4288,
       "stop": 4089.09,
       "target": 4491.27,
-      "score": 52.33
-    },
-    {
-      "symbol": "DYNAMATECH",
-      "name": "Dynamatic Technologies Limited",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 10153,
-      "suggestionDate": "2026-12-21",
-      "close": 14949,
-      "change5Pct": 2.34,
-      "change20Pct": 10.52,
-      "rsi": 56.06,
-      "ema20": 14304.33,
-      "ema50": 13641.12,
-      "volumeRatio": 1.12,
-      "high20": 15186,
-      "atr": 423.43,
-      "entry": 14949,
-      "stop": 14313.86,
-      "target": 16854.43,
-      "score": 52.24
+      "score": 52.36
     },
     {
       "symbol": "TPLPLASTEH",
@@ -4521,7 +4441,7 @@
       "entry": 77.28,
       "stop": 67.86,
       "target": 96.27,
-      "score": 52.06
+      "score": 52.36
     },
     {
       "symbol": "POWERINDIA",
@@ -4541,47 +4461,27 @@
       "entry": 31860,
       "stop": 30309.64,
       "target": 36511.07,
-      "score": 51.55
+      "score": 51.83
     },
     {
-      "symbol": "METROBRAND",
-      "name": "Metro Brands Limited",
+      "symbol": "DYNAMATECH",
+      "name": "Dynamatic Technologies Limited",
       "sector": "Consumer Cyclical",
-      "marketCapCr": 22990,
+      "marketCapCr": 10153,
       "suggestionDate": "2026-12-21",
-      "close": 842.7,
-      "change5Pct": 3.49,
-      "change20Pct": 1.09,
-      "rsi": 64.44,
-      "ema20": 824.28,
-      "ema50": 841.94,
-      "volumeRatio": 1.51,
-      "high20": 860,
-      "atr": 21.74,
-      "entry": 842.7,
-      "stop": 810.09,
-      "target": 940.53,
-      "score": 51.49
-    },
-    {
-      "symbol": "STARHEALTH",
-      "name": "Star Health and Allied Insurance Company Limited",
-      "sector": "Financial Services",
-      "marketCapCr": 37199,
-      "suggestionDate": "2026-12-21",
-      "close": 632.2,
-      "change5Pct": 2.86,
-      "change20Pct": 13.69,
-      "rsi": 74.79,
-      "ema20": 601.42,
-      "ema50": 579.99,
-      "volumeRatio": 0.83,
-      "high20": 646,
-      "atr": 21.68,
-      "entry": 632.2,
-      "stop": 599.68,
-      "target": 652.46,
-      "score": 51.3
+      "close": 14949,
+      "change5Pct": 2.34,
+      "change20Pct": 10.52,
+      "rsi": 56.06,
+      "ema20": 14304.33,
+      "ema50": 13641.12,
+      "volumeRatio": 1.12,
+      "high20": 15186,
+      "atr": 423.43,
+      "entry": 14949,
+      "stop": 14313.86,
+      "target": 16854.43,
+      "score": 51.52
     },
     {
       "symbol": "BEL",
@@ -4601,7 +4501,27 @@
       "entry": 426.15,
       "stop": 413.05,
       "target": 465.44,
-      "score": 51.03
+      "score": 51.31
+    },
+    {
+      "symbol": "STARHEALTH",
+      "name": "Star Health and Allied Insurance Company Limited",
+      "sector": "Financial Services",
+      "marketCapCr": 37199,
+      "suggestionDate": "2026-12-21",
+      "close": 632.2,
+      "change5Pct": 2.86,
+      "change20Pct": 13.69,
+      "rsi": 74.79,
+      "ema20": 601.42,
+      "ema50": 579.99,
+      "volumeRatio": 0.83,
+      "high20": 646,
+      "atr": 21.68,
+      "entry": 632.2,
+      "stop": 599.68,
+      "target": 652.46,
+      "score": 51.31
     },
     {
       "symbol": "SHANTIGEAR",
@@ -4621,27 +4541,7 @@
       "entry": 559.3,
       "stop": 513.81,
       "target": 695.78,
-      "score": 50.78
-    },
-    {
-      "symbol": "SHALPAINTS",
-      "name": "Shalimar Paints Limited",
-      "sector": "Basic Materials",
-      "marketCapCr": 2107,
-      "suggestionDate": "2026-12-21",
-      "close": 155.29,
-      "change5Pct": 11.62,
-      "change20Pct": 59.4,
-      "rsi": 100,
-      "ema20": 129.27,
-      "ema50": 109.31,
-      "volumeRatio": 1.39,
-      "high20": 158.35,
-      "atr": 6.67,
-      "entry": 155.29,
-      "stop": 145.29,
-      "target": 185.3,
-      "score": 50.75
+      "score": 50.79
     },
     {
       "symbol": "TREL",
@@ -4661,7 +4561,27 @@
       "entry": 28.84,
       "stop": 26.69,
       "target": 32.32,
-      "score": 50.52
+      "score": 50.79
+    },
+    {
+      "symbol": "METROBRAND",
+      "name": "Metro Brands Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 22990,
+      "suggestionDate": "2026-12-21",
+      "close": 842.7,
+      "change5Pct": 3.49,
+      "change20Pct": 1.09,
+      "rsi": 64.44,
+      "ema20": 824.28,
+      "ema50": 841.94,
+      "volumeRatio": 1.51,
+      "high20": 860,
+      "atr": 21.74,
+      "entry": 842.7,
+      "stop": 810.09,
+      "target": 940.53,
+      "score": 50.76
     },
     {
       "symbol": "APOLLOTYRE",
@@ -4681,7 +4601,47 @@
       "entry": 432.75,
       "stop": 414.69,
       "target": 486.94,
+      "score": 50.26
+    },
+    {
+      "symbol": "SHALPAINTS",
+      "name": "Shalimar Paints Limited",
+      "sector": "Basic Materials",
+      "marketCapCr": 2107,
+      "suggestionDate": "2026-12-21",
+      "close": 155.29,
+      "change5Pct": 11.62,
+      "change20Pct": 59.4,
+      "rsi": 100,
+      "ema20": 129.27,
+      "ema50": 109.31,
+      "volumeRatio": 1.39,
+      "high20": 158.35,
+      "atr": 6.67,
+      "entry": 155.29,
+      "stop": 145.29,
+      "target": 185.3,
       "score": 50
+    },
+    {
+      "symbol": "JYOTHYLAB",
+      "name": "Jyothy Labs Limited",
+      "sector": "Consumer Defensive",
+      "marketCapCr": 7398,
+      "suggestionDate": "2026-12-21",
+      "close": 204.86,
+      "change5Pct": 0.73,
+      "change20Pct": 5.43,
+      "rsi": 56.62,
+      "ema20": 200.9,
+      "ema50": 197.08,
+      "volumeRatio": 0.53,
+      "high20": 210.32,
+      "atr": 5.94,
+      "entry": 204.86,
+      "stop": 195.94,
+      "target": 231.61,
+      "score": 49.74
     },
     {
       "symbol": "TRIVENI",
@@ -4704,66 +4664,6 @@
       "score": 49.74
     },
     {
-      "symbol": "SUNTECK",
-      "name": "Sunteck Realty Limited",
-      "sector": "Real Estate",
-      "marketCapCr": 5043,
-      "suggestionDate": "2026-12-21",
-      "close": 343.4,
-      "change5Pct": -0.06,
-      "change20Pct": 8.35,
-      "rsi": 54.23,
-      "ema20": 332.14,
-      "ema50": 316.01,
-      "volumeRatio": 1.75,
-      "high20": 351.5,
-      "atr": 11.96,
-      "entry": 343.4,
-      "stop": 325.46,
-      "target": 397.22,
-      "score": 49.63
-    },
-    {
-      "symbol": "DHABRIYA",
-      "name": "Dhabriya Polywood Limited",
-      "sector": "Industrials",
-      "marketCapCr": 538,
-      "suggestionDate": "2026-12-21",
-      "close": 497.2,
-      "change5Pct": 1.3,
-      "change20Pct": 4.29,
-      "rsi": 49.28,
-      "ema20": 487.46,
-      "ema50": 487.14,
-      "volumeRatio": 3.93,
-      "high20": 520.5,
-      "atr": 15.64,
-      "entry": 497.2,
-      "stop": 473.75,
-      "target": 567.56,
-      "score": 49.63
-    },
-    {
-      "symbol": "JYOTHYLAB",
-      "name": "Jyothy Labs Limited",
-      "sector": "Consumer Defensive",
-      "marketCapCr": 7398,
-      "suggestionDate": "2026-12-21",
-      "close": 204.86,
-      "change5Pct": 0.73,
-      "change20Pct": 5.43,
-      "rsi": 56.62,
-      "ema20": 200.9,
-      "ema50": 197.08,
-      "volumeRatio": 0.53,
-      "high20": 210.32,
-      "atr": 5.94,
-      "entry": 204.86,
-      "stop": 195.94,
-      "target": 231.61,
-      "score": 49.48
-    },
-    {
       "symbol": "THELEELA",
       "name": "Leela Palaces Hotels & Resorts Limited",
       "sector": "Consumer Cyclical",
@@ -4781,7 +4681,7 @@
       "entry": 786.95,
       "stop": 744.93,
       "target": 813.05,
-      "score": 49.22
+      "score": 49.21
     },
     {
       "symbol": "SHADOWFAX",
@@ -4801,47 +4701,47 @@
       "entry": 326.1,
       "stop": 310.5,
       "target": 344.41,
-      "score": 48.97
+      "score": 49.21
     },
     {
-      "symbol": "SHILPAMED",
-      "name": "Shilpa Medicare Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 18890,
-      "suggestionDate": "2026-12-21",
-      "close": 965.85,
-      "change5Pct": 1.02,
-      "change20Pct": 13.74,
-      "rsi": 61.75,
-      "ema20": 933.81,
-      "ema50": 920.03,
-      "volumeRatio": 0.55,
-      "high20": 1028,
-      "atr": 42.96,
-      "entry": 965.85,
-      "stop": 901.41,
-      "target": 1105.95,
-      "score": 48.7
-    },
-    {
-      "symbol": "ALEMBICLTD",
-      "name": "Alembic Limited",
+      "symbol": "SUNTECK",
+      "name": "Sunteck Realty Limited",
       "sector": "Real Estate",
-      "marketCapCr": 2824,
+      "marketCapCr": 5043,
       "suggestionDate": "2026-12-21",
-      "close": 109.99,
-      "change5Pct": 2.54,
-      "change20Pct": 0.99,
-      "rsi": 53.73,
-      "ema20": 106.71,
-      "ema50": 104.06,
-      "volumeRatio": 1.71,
-      "high20": 112.59,
-      "atr": 3.91,
-      "entry": 109.99,
-      "stop": 104.12,
-      "target": 119.41,
-      "score": 48.51
+      "close": 343.4,
+      "change5Pct": -0.06,
+      "change20Pct": 8.35,
+      "rsi": 54.23,
+      "ema20": 332.14,
+      "ema50": 316.01,
+      "volumeRatio": 1.75,
+      "high20": 351.5,
+      "atr": 11.96,
+      "entry": 343.4,
+      "stop": 325.46,
+      "target": 397.22,
+      "score": 48.86
+    },
+    {
+      "symbol": "DHABRIYA",
+      "name": "Dhabriya Polywood Limited",
+      "sector": "Industrials",
+      "marketCapCr": 538,
+      "suggestionDate": "2026-12-21",
+      "close": 497.2,
+      "change5Pct": 1.3,
+      "change20Pct": 4.29,
+      "rsi": 49.28,
+      "ema20": 487.46,
+      "ema50": 487.14,
+      "volumeRatio": 3.93,
+      "high20": 520.5,
+      "atr": 15.64,
+      "entry": 497.2,
+      "stop": 473.75,
+      "target": 567.56,
+      "score": 48.86
     },
     {
       "symbol": "SIEMENS",
@@ -4861,7 +4761,27 @@
       "entry": 3799.6,
       "stop": 3657.04,
       "target": 4190.89,
-      "score": 48.45
+      "score": 48.69
+    },
+    {
+      "symbol": "SHILPAMED",
+      "name": "Shilpa Medicare Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 18890,
+      "suggestionDate": "2026-12-21",
+      "close": 965.85,
+      "change5Pct": 1.02,
+      "change20Pct": 13.74,
+      "rsi": 61.75,
+      "ema20": 933.81,
+      "ema50": 920.03,
+      "volumeRatio": 0.55,
+      "high20": 1028,
+      "atr": 42.96,
+      "entry": 965.85,
+      "stop": 901.41,
+      "target": 1105.95,
+      "score": 48.69
     },
     {
       "symbol": "TIMETECHNO",
@@ -4881,27 +4801,27 @@
       "entry": 200.15,
       "stop": 188.5,
       "target": 220.79,
-      "score": 47.94
+      "score": 48.17
     },
     {
-      "symbol": "HDFCAMC",
-      "name": "HDFC Asset Management Company Limited",
-      "sector": "Financial Services",
-      "marketCapCr": 117161,
+      "symbol": "ALEMBICLTD",
+      "name": "Alembic Limited",
+      "sector": "Real Estate",
+      "marketCapCr": 2824,
       "suggestionDate": "2026-12-21",
-      "close": 2729.4,
-      "change5Pct": -1.04,
-      "change20Pct": 1.2,
-      "rsi": 63.03,
-      "ema20": 2668.05,
-      "ema50": 2593.74,
-      "volumeRatio": 1.34,
-      "high20": 2785.4,
-      "atr": 62.84,
-      "entry": 2729.4,
-      "stop": 2635.14,
-      "target": 2930.52,
-      "score": 47.76
+      "close": 109.99,
+      "change5Pct": 2.54,
+      "change20Pct": 0.99,
+      "rsi": 53.73,
+      "ema20": 106.71,
+      "ema50": 104.06,
+      "volumeRatio": 1.71,
+      "high20": 112.59,
+      "atr": 3.91,
+      "entry": 109.99,
+      "stop": 104.12,
+      "target": 119.41,
+      "score": 47.73
     },
     {
       "symbol": "PARAGMILK",
@@ -4921,7 +4841,7 @@
       "entry": 379.05,
       "stop": 346.73,
       "target": 408.09,
-      "score": 47.67
+      "score": 47.64
     },
     {
       "symbol": "LOTUSCHO",
@@ -4941,27 +4861,7 @@
       "entry": 545.25,
       "stop": 510.71,
       "target": 648.88,
-      "score": 47.42
-    },
-    {
-      "symbol": "MANCREDIT",
-      "name": "Mangal Credit and Fincorp Limited",
-      "sector": "Financial Services",
-      "marketCapCr": 617,
-      "suggestionDate": "2026-12-21",
-      "close": 292.3,
-      "change5Pct": -2.79,
-      "change20Pct": 12.69,
-      "rsi": 66.52,
-      "ema20": 281.95,
-      "ema50": 262.2,
-      "volumeRatio": 0.68,
-      "high20": 328.9,
-      "atr": 17.5,
-      "entry": 292.3,
-      "stop": 266.04,
-      "target": 332.19,
-      "score": 47.15
+      "score": 47.64
     },
     {
       "symbol": "VARMORA",
@@ -4981,27 +4881,47 @@
       "entry": 136.99,
       "stop": 128.65,
       "target": 162.01,
-      "score": 46.91
+      "score": 47.12
     },
     {
-      "symbol": "MMFL",
-      "name": "M M Forgings Limited",
-      "sector": "Industrials",
-      "marketCapCr": 3526,
+      "symbol": "MANCREDIT",
+      "name": "Mangal Credit and Fincorp Limited",
+      "sector": "Financial Services",
+      "marketCapCr": 617,
       "suggestionDate": "2026-12-21",
-      "close": 730.3,
-      "change5Pct": 0.74,
+      "close": 292.3,
+      "change5Pct": -2.79,
       "change20Pct": 12.69,
-      "rsi": 66.29,
-      "ema20": 687.4,
-      "ema50": 640.61,
-      "volumeRatio": 0.63,
-      "high20": 749.7,
-      "atr": 34.69,
-      "entry": 730.3,
-      "stop": 678.27,
-      "target": 757.2,
-      "score": 46.63
+      "rsi": 66.52,
+      "ema20": 281.95,
+      "ema50": 262.2,
+      "volumeRatio": 0.68,
+      "high20": 328.9,
+      "atr": 17.5,
+      "entry": 292.3,
+      "stop": 266.04,
+      "target": 332.19,
+      "score": 47.12
+    },
+    {
+      "symbol": "HDFCAMC",
+      "name": "HDFC Asset Management Company Limited",
+      "sector": "Financial Services",
+      "marketCapCr": 117161,
+      "suggestionDate": "2026-12-21",
+      "close": 2729.4,
+      "change5Pct": -1.04,
+      "change20Pct": 1.2,
+      "rsi": 63.03,
+      "ema20": 2668.05,
+      "ema50": 2593.74,
+      "volumeRatio": 1.34,
+      "high20": 2785.4,
+      "atr": 62.84,
+      "entry": 2729.4,
+      "stop": 2635.14,
+      "target": 2930.52,
+      "score": 46.97
     },
     {
       "symbol": "MANKIND",
@@ -5021,7 +4941,27 @@
       "entry": 2796.6,
       "stop": 2715.06,
       "target": 2893.35,
-      "score": 46.39
+      "score": 46.6
+    },
+    {
+      "symbol": "MMFL",
+      "name": "M M Forgings Limited",
+      "sector": "Industrials",
+      "marketCapCr": 3526,
+      "suggestionDate": "2026-12-21",
+      "close": 730.3,
+      "change5Pct": 0.74,
+      "change20Pct": 12.69,
+      "rsi": 66.29,
+      "ema20": 687.4,
+      "ema50": 640.61,
+      "volumeRatio": 0.63,
+      "high20": 749.7,
+      "atr": 34.69,
+      "entry": 730.3,
+      "stop": 678.27,
+      "target": 757.2,
+      "score": 46.6
     },
     {
       "symbol": "PPLPHARMA",
@@ -5041,7 +4981,7 @@
       "entry": 269.74,
       "stop": 257.49,
       "target": 279.16,
-      "score": 46.11
+      "score": 46.07
     },
     {
       "symbol": "ZOTA",
@@ -5061,47 +5001,7 @@
       "entry": 1330.8,
       "stop": 1266.04,
       "target": 1525.07,
-      "score": 45.88
-    },
-    {
-      "symbol": "INDUSINDBK",
-      "name": "IndusInd Bank Limited",
-      "sector": "Financial Services",
-      "marketCapCr": 77576,
-      "suggestionDate": "2026-12-21",
-      "close": 995.65,
-      "change5Pct": 0.98,
-      "change20Pct": -0.73,
-      "rsi": 57.92,
-      "ema20": 963.68,
-      "ema50": 941.84,
-      "volumeRatio": 1.19,
-      "high20": 1015.45,
-      "atr": 28.33,
-      "entry": 995.65,
-      "stop": 953.16,
-      "target": 1088.63,
-      "score": 45.52
-    },
-    {
-      "symbol": "JPOLYINVST",
-      "name": "Jindal Poly Investment and Finance Company Limited",
-      "sector": "Financial Services",
-      "marketCapCr": 1105,
-      "suggestionDate": "2026-12-21",
-      "close": 1050.95,
-      "change5Pct": 15.94,
-      "change20Pct": 17.2,
-      "rsi": 79.57,
-      "ema20": 944.41,
-      "ema50": 936.59,
-      "volumeRatio": 1.39,
-      "high20": 1074,
-      "atr": 44.91,
-      "entry": 1050.95,
-      "stop": 983.59,
-      "target": 1253.03,
-      "score": 45.52
+      "score": 46.07
     },
     {
       "symbol": "ASHIKAG",
@@ -5121,7 +5021,7 @@
       "entry": 404.9,
       "stop": 379.18,
       "target": 455.51,
-      "score": 45.36
+      "score": 45.55
     },
     {
       "symbol": "KPRMILL",
@@ -5141,7 +5041,47 @@
       "entry": 1238.3,
       "stop": 1180.65,
       "target": 1347.34,
-      "score": 44.85
+      "score": 45.03
+    },
+    {
+      "symbol": "INDUSINDBK",
+      "name": "IndusInd Bank Limited",
+      "sector": "Financial Services",
+      "marketCapCr": 77576,
+      "suggestionDate": "2026-12-21",
+      "close": 995.65,
+      "change5Pct": 0.98,
+      "change20Pct": -0.73,
+      "rsi": 57.92,
+      "ema20": 963.68,
+      "ema50": 941.84,
+      "volumeRatio": 1.19,
+      "high20": 1015.45,
+      "atr": 28.33,
+      "entry": 995.65,
+      "stop": 953.16,
+      "target": 1088.63,
+      "score": 44.7
+    },
+    {
+      "symbol": "JPOLYINVST",
+      "name": "Jindal Poly Investment and Finance Company Limited",
+      "sector": "Financial Services",
+      "marketCapCr": 1105,
+      "suggestionDate": "2026-12-21",
+      "close": 1050.95,
+      "change5Pct": 15.94,
+      "change20Pct": 17.2,
+      "rsi": 79.57,
+      "ema20": 944.41,
+      "ema50": 936.59,
+      "volumeRatio": 1.39,
+      "high20": 1074,
+      "atr": 44.91,
+      "entry": 1050.95,
+      "stop": 983.59,
+      "target": 1253.03,
+      "score": 44.7
     },
     {
       "symbol": "SUNSHINE",
@@ -5161,7 +5101,7 @@
       "entry": 579.4,
       "stop": 538.01,
       "target": 640.85,
-      "score": 44.56
+      "score": 44.5
     },
     {
       "symbol": "UDS",
@@ -5181,27 +5121,7 @@
       "entry": 220.18,
       "stop": 206.87,
       "target": 242.7,
-      "score": 44.33
-    },
-    {
-      "symbol": "HARSHA",
-      "name": "Harsha Engineers International Limited",
-      "sector": "Industrials",
-      "marketCapCr": 4086,
-      "suggestionDate": "2026-12-21",
-      "close": 448.75,
-      "change5Pct": 5.77,
-      "change20Pct": 1.39,
-      "rsi": 59.49,
-      "ema20": 436.53,
-      "ema50": 437.7,
-      "volumeRatio": 1.16,
-      "high20": 458,
-      "atr": 11.62,
-      "entry": 448.75,
-      "stop": 431.32,
-      "target": 489.65,
-      "score": 44.03
+      "score": 44.5
     },
     {
       "symbol": "SANOFI",
@@ -5221,27 +5141,7 @@
       "entry": 3300.8,
       "stop": 3201.89,
       "target": 3597.54,
-      "score": 43.81
-    },
-    {
-      "symbol": "XPROINDIA",
-      "name": "Xpro India Limited",
-      "sector": "Basic Materials",
-      "marketCapCr": 3222,
-      "suggestionDate": "2026-12-21",
-      "close": 1372.8,
-      "change5Pct": 15.3,
-      "change20Pct": 12.49,
-      "rsi": 67.29,
-      "ema20": 1213.43,
-      "ema50": 1175.95,
-      "volumeRatio": 0.34,
-      "high20": 1429.5,
-      "atr": 70.02,
-      "entry": 1372.8,
-      "stop": 1267.77,
-      "target": 1590.55,
-      "score": 43.52
+      "score": 43.98
     },
     {
       "symbol": "ANANDRATHI",
@@ -5261,27 +5161,47 @@
       "entry": 2510,
       "stop": 2447.7,
       "target": 2609.74,
-      "score": 43.3
+      "score": 43.46
     },
     {
-      "symbol": "PNBGILTS",
-      "name": "PNB Gilts Ltd.",
-      "sector": "Financial Services",
-      "marketCapCr": 1608,
+      "symbol": "XPROINDIA",
+      "name": "Xpro India Limited",
+      "sector": "Basic Materials",
+      "marketCapCr": 3222,
       "suggestionDate": "2026-12-21",
-      "close": 89.35,
-      "change5Pct": 7.11,
-      "change20Pct": 7.74,
-      "rsi": 83.26,
-      "ema20": 83.33,
-      "ema50": 80.52,
-      "volumeRatio": 1.39,
-      "high20": 91.43,
-      "atr": 3.69,
-      "entry": 89.35,
-      "stop": 83.81,
-      "target": 100.8,
-      "score": 43.28
+      "close": 1372.8,
+      "change5Pct": 15.3,
+      "change20Pct": 12.49,
+      "rsi": 67.29,
+      "ema20": 1213.43,
+      "ema50": 1175.95,
+      "volumeRatio": 0.34,
+      "high20": 1429.5,
+      "atr": 70.02,
+      "entry": 1372.8,
+      "stop": 1267.77,
+      "target": 1590.55,
+      "score": 43.46
+    },
+    {
+      "symbol": "HARSHA",
+      "name": "Harsha Engineers International Limited",
+      "sector": "Industrials",
+      "marketCapCr": 4086,
+      "suggestionDate": "2026-12-21",
+      "close": 448.75,
+      "change5Pct": 5.77,
+      "change20Pct": 1.39,
+      "rsi": 59.49,
+      "ema20": 436.53,
+      "ema50": 437.7,
+      "volumeRatio": 1.16,
+      "high20": 458,
+      "atr": 11.62,
+      "entry": 448.75,
+      "stop": 431.32,
+      "target": 489.65,
+      "score": 43.18
     },
     {
       "symbol": "CRAFTSMAN",
@@ -5301,27 +5221,7 @@
       "entry": 13025,
       "stop": 12280.25,
       "target": 13968.3,
-      "score": 43.01
-    },
-    {
-      "symbol": "POLICYBZR",
-      "name": "PB Fintech Limited",
-      "sector": "Financial Services",
-      "marketCapCr": 57840,
-      "suggestionDate": "2026-12-21",
-      "close": 1243.5,
-      "change5Pct": 0.56,
-      "change20Pct": 21.58,
-      "rsi": 63.74,
-      "ema20": 1190.57,
-      "ema50": 1191.69,
-      "volumeRatio": 1.02,
-      "high20": 1268.4,
-      "atr": 46.54,
-      "entry": 1243.5,
-      "stop": 1173.7,
-      "target": 1452.91,
-      "score": 42.54
+      "score": 42.93
     },
     {
       "symbol": "GESHIP",
@@ -5341,7 +5241,7 @@
       "entry": 1579.2,
       "stop": 1473.59,
       "target": 1815.98,
-      "score": 42.53
+      "score": 42.67
     },
     {
       "symbol": "NEPHROPLUS",
@@ -5361,7 +5261,27 @@
       "entry": 681.1,
       "stop": 660.18,
       "target": 743.86,
-      "score": 42.53
+      "score": 42.67
+    },
+    {
+      "symbol": "PNBGILTS",
+      "name": "PNB Gilts Ltd.",
+      "sector": "Financial Services",
+      "marketCapCr": 1608,
+      "suggestionDate": "2026-12-21",
+      "close": 89.35,
+      "change5Pct": 7.11,
+      "change20Pct": 7.74,
+      "rsi": 83.26,
+      "ema20": 83.33,
+      "ema50": 80.52,
+      "volumeRatio": 1.39,
+      "high20": 91.43,
+      "atr": 3.69,
+      "entry": 89.35,
+      "stop": 83.81,
+      "target": 100.8,
+      "score": 42.42
     },
     {
       "symbol": "ETERNAL",
@@ -5381,27 +5301,7 @@
       "entry": 401.4,
       "stop": 387.29,
       "target": 418.14,
-      "score": 41.97
-    },
-    {
-      "symbol": "AEQUS",
-      "name": "Aequs Limited",
-      "sector": "Industrials",
-      "marketCapCr": 15584,
-      "suggestionDate": "2026-12-21",
-      "close": 237.97,
-      "change5Pct": 8.77,
-      "change20Pct": 6.24,
-      "rsi": 58.9,
-      "ema20": 229.68,
-      "ema50": 233.11,
-      "volumeRatio": 2.29,
-      "high20": 246,
-      "atr": 9.49,
-      "entry": 237.97,
-      "stop": 223.73,
-      "target": 280.69,
-      "score": 41.79
+      "score": 41.88
     },
     {
       "symbol": "SKYGOLD",
@@ -5421,27 +5321,27 @@
       "entry": 904.5,
       "stop": 839.86,
       "target": 1094.79,
-      "score": 41.75
+      "score": 41.88
     },
     {
-      "symbol": "KRSNAA",
-      "name": "Krsnaa Diagnostics Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 1837,
+      "symbol": "POLICYBZR",
+      "name": "PB Fintech Limited",
+      "sector": "Financial Services",
+      "marketCapCr": 57840,
       "suggestionDate": "2026-12-21",
-      "close": 566.2,
-      "change5Pct": 7.88,
-      "change20Pct": 9.08,
-      "rsi": 61.03,
-      "ema20": 524.58,
-      "ema50": 522.42,
-      "volumeRatio": 1.78,
-      "high20": 609,
-      "atr": 24.48,
-      "entry": 566.2,
-      "stop": 529.48,
-      "target": 676.35,
-      "score": 41.45
+      "close": 1243.5,
+      "change5Pct": 0.56,
+      "change20Pct": 21.58,
+      "rsi": 63.74,
+      "ema20": 1190.57,
+      "ema50": 1191.69,
+      "volumeRatio": 1.02,
+      "high20": 1268.4,
+      "atr": 46.54,
+      "entry": 1243.5,
+      "stop": 1173.7,
+      "target": 1452.91,
+      "score": 41.67
     },
     {
       "symbol": "WHEELS",
@@ -5461,7 +5361,47 @@
       "entry": 2214.5,
       "stop": 2084.31,
       "target": 2574.49,
-      "score": 41.24
+      "score": 41.36
+    },
+    {
+      "symbol": "KRSNAA",
+      "name": "Krsnaa Diagnostics Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 1837,
+      "suggestionDate": "2026-12-21",
+      "close": 566.2,
+      "change5Pct": 7.88,
+      "change20Pct": 9.08,
+      "rsi": 61.03,
+      "ema20": 524.58,
+      "ema50": 522.42,
+      "volumeRatio": 1.78,
+      "high20": 609,
+      "atr": 24.48,
+      "entry": 566.2,
+      "stop": 529.48,
+      "target": 676.35,
+      "score": 41.36
+    },
+    {
+      "symbol": "AEQUS",
+      "name": "Aequs Limited",
+      "sector": "Industrials",
+      "marketCapCr": 15584,
+      "suggestionDate": "2026-12-21",
+      "close": 237.97,
+      "change5Pct": 8.77,
+      "change20Pct": 6.24,
+      "rsi": 58.9,
+      "ema20": 229.68,
+      "ema50": 233.11,
+      "volumeRatio": 2.29,
+      "high20": 246,
+      "atr": 9.49,
+      "entry": 237.97,
+      "stop": 223.73,
+      "target": 280.69,
+      "score": 40.91
     },
     {
       "symbol": "PERSISTENT",
@@ -5481,7 +5421,7 @@
       "entry": 6330,
       "stop": 6076.82,
       "target": 6664.99,
-      "score": 40.72
+      "score": 40.84
     },
     {
       "symbol": "AEGISVOPAK",
@@ -5501,47 +5441,7 @@
       "entry": 312.65,
       "stop": 297.87,
       "target": 329.01,
-      "score": 40.67
-    },
-    {
-      "symbol": "JUBLFOOD",
-      "name": "Jubilant FoodWorks Limited",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 28280,
-      "suggestionDate": "2026-12-21",
-      "close": 430,
-      "change5Pct": 4.99,
-      "change20Pct": 1.25,
-      "rsi": 50.92,
-      "ema20": 422.24,
-      "ema50": 429.34,
-      "volumeRatio": 1.12,
-      "high20": 439.25,
-      "atr": 12.85,
-      "entry": 430,
-      "stop": 410.72,
-      "target": 487.83,
-      "score": 40.67
-    },
-    {
-      "symbol": "BLISSGVS",
-      "name": "Bliss GVS Pharma Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 8162,
-      "suggestionDate": "2026-12-21",
-      "close": 767.05,
-      "change5Pct": 7.86,
-      "change20Pct": 19.75,
-      "rsi": 90.54,
-      "ema20": 692.44,
-      "ema50": 665.25,
-      "volumeRatio": 1.42,
-      "high20": 786,
-      "atr": 23.63,
-      "entry": 767.05,
-      "stop": 731.61,
-      "target": 793.86,
-      "score": 40.67
+      "score": 40.58
     },
     {
       "symbol": "LAXMIDENTL",
@@ -5561,7 +5461,27 @@
       "entry": 210.63,
       "stop": 195.08,
       "target": 257.28,
-      "score": 40.67
+      "score": 40.58
+    },
+    {
+      "symbol": "BLISSGVS",
+      "name": "Bliss GVS Pharma Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 8162,
+      "suggestionDate": "2026-12-21",
+      "close": 767.05,
+      "change5Pct": 7.86,
+      "change20Pct": 19.75,
+      "rsi": 90.54,
+      "ema20": 692.44,
+      "ema50": 665.25,
+      "volumeRatio": 1.42,
+      "high20": 786,
+      "atr": 23.63,
+      "entry": 767.05,
+      "stop": 731.61,
+      "target": 793.86,
+      "score": 40.15
     },
     {
       "symbol": "360ONE",
@@ -5581,7 +5501,7 @@
       "entry": 1267.9,
       "stop": 1217.07,
       "target": 1309.87,
-      "score": 39.95
+      "score": 40.05
     },
     {
       "symbol": "DHANBANK",
@@ -5601,7 +5521,7 @@
       "entry": 41.15,
       "stop": 37.42,
       "target": 47.25,
-      "score": 39.95
+      "score": 40.05
     },
     {
       "symbol": "ENDURANCE",
@@ -5621,7 +5541,7 @@
       "entry": 2861.7,
       "stop": 2699.72,
       "target": 3102.72,
-      "score": 39.9
+      "score": 39.79
     },
     {
       "symbol": "GOPAL",
@@ -5641,27 +5561,7 @@
       "entry": 272.8,
       "stop": 263.68,
       "target": 300.17,
-      "score": 39.55
-    },
-    {
-      "symbol": "JUNIPER",
-      "name": "Juniper Hotels Limited",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 4855,
-      "suggestionDate": "2026-12-21",
-      "close": 218.21,
-      "change5Pct": 10.45,
-      "change20Pct": 11.51,
-      "rsi": 77.96,
-      "ema20": 205.34,
-      "ema50": 204.02,
-      "volumeRatio": 0.35,
-      "high20": 227.04,
-      "atr": 7.68,
-      "entry": 218.21,
-      "stop": 206.69,
-      "target": 252.77,
-      "score": 39.38
+      "score": 39.39
     },
     {
       "symbol": "GRANULES",
@@ -5681,7 +5581,27 @@
       "entry": 862.75,
       "stop": 826.99,
       "target": 932.89,
-      "score": 39.18
+      "score": 39.27
+    },
+    {
+      "symbol": "JUNIPER",
+      "name": "Juniper Hotels Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 4855,
+      "suggestionDate": "2026-12-21",
+      "close": 218.21,
+      "change5Pct": 10.45,
+      "change20Pct": 11.51,
+      "rsi": 77.96,
+      "ema20": 205.34,
+      "ema50": 204.02,
+      "volumeRatio": 0.35,
+      "high20": 227.04,
+      "atr": 7.68,
+      "entry": 218.21,
+      "stop": 206.69,
+      "target": 252.77,
+      "score": 39.27
     },
     {
       "symbol": "MANIPALHOS",
@@ -5701,7 +5621,7 @@
       "entry": 778.15,
       "stop": 735.43,
       "target": 849.31,
-      "score": 38.86
+      "score": 38.74
     },
     {
       "symbol": "ARVSMART",
@@ -5721,7 +5641,7 @@
       "entry": 651.55,
       "stop": 613.9,
       "target": 721.54,
-      "score": 38.4
+      "score": 38.48
     },
     {
       "symbol": "JAYAGROGN",
@@ -5741,7 +5661,7 @@
       "entry": 233.11,
       "stop": 218.73,
       "target": 267.65,
-      "score": 37.37
+      "score": 37.43
     },
     {
       "symbol": "MSUMI",
@@ -5761,7 +5681,7 @@
       "entry": 42.02,
       "stop": 40.3,
       "target": 47.19,
-      "score": 36.94
+      "score": 36.74
     },
     {
       "symbol": "TITAN",
@@ -5781,27 +5701,7 @@
       "entry": 4742,
       "stop": 4561.94,
       "target": 5238.57,
-      "score": 36.6
-    },
-    {
-      "symbol": "NEULANDLAB",
-      "name": "Neuland Laboratories Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 29323,
-      "suggestionDate": "2026-12-21",
-      "close": 22855,
-      "change5Pct": -1.1,
-      "change20Pct": 10.72,
-      "rsi": 67.79,
-      "ema20": 22091.77,
-      "ema50": 21466.36,
-      "volumeRatio": 0.49,
-      "high20": 23525,
-      "atr": 697.86,
-      "entry": 22855,
-      "stop": 21808.21,
-      "target": 24467.25,
-      "score": 36.27
+      "score": 36.65
     },
     {
       "symbol": "MARICO",
@@ -5821,7 +5721,27 @@
       "entry": 950,
       "stop": 921.65,
       "target": 981.72,
-      "score": 36.08
+      "score": 36.13
+    },
+    {
+      "symbol": "NEULANDLAB",
+      "name": "Neuland Laboratories Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 29323,
+      "suggestionDate": "2026-12-21",
+      "close": 22855,
+      "change5Pct": -1.1,
+      "change20Pct": 10.72,
+      "rsi": 67.79,
+      "ema20": 22091.77,
+      "ema50": 21466.36,
+      "volumeRatio": 0.49,
+      "high20": 23525,
+      "atr": 697.86,
+      "entry": 22855,
+      "stop": 21808.21,
+      "target": 24467.25,
+      "score": 36.13
     },
     {
       "symbol": "SGRL",
@@ -5841,7 +5761,7 @@
       "entry": 869.9,
       "stop": 799.36,
       "target": 900.77,
-      "score": 35.82
+      "score": 35.61
     },
     {
       "symbol": "BAJAJNIV",
@@ -5861,13 +5781,13 @@
       "entry": 12822,
       "stop": 12442.5,
       "target": 13960.5,
-      "score": 35.05
+      "score": 35.08
     },
     {
       "symbol": "ZIMLAB",
       "name": "ZIM Laboratories Limited",
       "sector": "Healthcare",
-      "marketCapCr": 825,
+      "marketCapCr": 823,
       "suggestionDate": "2026-12-21",
       "close": 153.71,
       "change5Pct": 1.21,
@@ -5881,7 +5801,7 @@
       "entry": 153.71,
       "stop": 142.06,
       "target": 166.03,
-      "score": 34.54
+      "score": 34.55
     },
     {
       "symbol": "NRAIL",
@@ -5901,27 +5821,7 @@
       "entry": 672.35,
       "stop": 621.84,
       "target": 823.87,
-      "score": 34.33
-    },
-    {
-      "symbol": "KSHINTL",
-      "name": "KSH International Limited",
-      "sector": "Industrials",
-      "marketCapCr": 7565,
-      "suggestionDate": "2026-12-21",
-      "close": 1116,
-      "change5Pct": 3.87,
-      "change20Pct": 10.57,
-      "rsi": 64.96,
-      "ema20": 1057.56,
-      "ema50": 1029.78,
-      "volumeRatio": 0.47,
-      "high20": 1178.9,
-      "atr": 59.66,
-      "entry": 1116,
-      "stop": 1026.51,
-      "target": 1209.98,
-      "score": 34.2
+      "score": 34.09
     },
     {
       "symbol": "PARADEEP",
@@ -5941,7 +5841,27 @@
       "entry": 148.61,
       "stop": 139.09,
       "target": 172.21,
-      "score": 34.02
+      "score": 34.03
+    },
+    {
+      "symbol": "KSHINTL",
+      "name": "KSH International Limited",
+      "sector": "Industrials",
+      "marketCapCr": 7565,
+      "suggestionDate": "2026-12-21",
+      "close": 1116,
+      "change5Pct": 3.87,
+      "change20Pct": 10.57,
+      "rsi": 64.96,
+      "ema20": 1057.56,
+      "ema50": 1029.78,
+      "volumeRatio": 0.47,
+      "high20": 1178.9,
+      "atr": 59.66,
+      "entry": 1116,
+      "stop": 1026.51,
+      "target": 1209.98,
+      "score": 34.03
     },
     {
       "symbol": "COFORGE",
@@ -5961,27 +5881,7 @@
       "entry": 2309,
       "stop": 2216.06,
       "target": 2587.81,
-      "score": 33.68
-    },
-    {
-      "symbol": "FCL",
-      "name": "Fineotex Chemical Limited",
-      "sector": "Basic Materials",
-      "marketCapCr": 5724,
-      "suggestionDate": "2026-12-21",
-      "close": 49.15,
-      "change5Pct": 6.02,
-      "change20Pct": 9.66,
-      "rsi": 56.25,
-      "ema20": 46.91,
-      "ema50": 48.23,
-      "volumeRatio": 1.48,
-      "high20": 50.5,
-      "atr": 2.1,
-      "entry": 49.15,
-      "stop": 46,
-      "target": 58.6,
-      "score": 33.58
+      "score": 33.51
     },
     {
       "symbol": "RBLBANK",
@@ -6004,6 +5904,26 @@
       "score": 33.51
     },
     {
+      "symbol": "FCL",
+      "name": "Fineotex Chemical Limited",
+      "sector": "Basic Materials",
+      "marketCapCr": 5724,
+      "suggestionDate": "2026-12-21",
+      "close": 49.15,
+      "change5Pct": 6.02,
+      "change20Pct": 9.66,
+      "rsi": 56.25,
+      "ema20": 46.91,
+      "ema50": 48.23,
+      "volumeRatio": 1.48,
+      "high20": 50.5,
+      "atr": 2.1,
+      "entry": 49.15,
+      "stop": 46,
+      "target": 58.6,
+      "score": 33.33
+    },
+    {
       "symbol": "FRACTAL",
       "name": "Fractal Analytics Limited",
       "sector": "Technology",
@@ -6021,27 +5941,7 @@
       "entry": 849.8,
       "stop": 811.95,
       "target": 963.36,
-      "score": 32.99
-    },
-    {
-      "symbol": "NRL",
-      "name": "Nupur Recyclers Limited",
-      "sector": "Industrials",
-      "marketCapCr": 1402,
-      "suggestionDate": "2026-12-21",
-      "close": 203.03,
-      "change5Pct": -5.6,
-      "change20Pct": 10.13,
-      "rsi": 63,
-      "ema20": 195.96,
-      "ema50": 179.28,
-      "volumeRatio": 0.57,
-      "high20": 219,
-      "atr": 11.77,
-      "entry": 203.03,
-      "stop": 185.37,
-      "target": 221.19,
-      "score": 32.64
+      "score": 32.98
     },
     {
       "symbol": "PACEDIGITK",
@@ -6061,7 +5961,27 @@
       "entry": 168.95,
       "stop": 160.42,
       "target": 194.54,
-      "score": 32.47
+      "score": 32.46
+    },
+    {
+      "symbol": "NRL",
+      "name": "Nupur Recyclers Limited",
+      "sector": "Industrials",
+      "marketCapCr": 1402,
+      "suggestionDate": "2026-12-21",
+      "close": 203.03,
+      "change5Pct": -5.6,
+      "change20Pct": 10.13,
+      "rsi": 63,
+      "ema20": 195.96,
+      "ema50": 179.28,
+      "volumeRatio": 0.57,
+      "high20": 219,
+      "atr": 11.77,
+      "entry": 203.03,
+      "stop": 185.37,
+      "target": 221.19,
+      "score": 32.46
     },
     {
       "symbol": "ASTERDM",
@@ -6081,27 +6001,7 @@
       "entry": 854.55,
       "stop": 810.66,
       "target": 910.31,
-      "score": 32.12
-    },
-    {
-      "symbol": "CANFINHOME",
-      "name": "Can Fin Homes Limited",
-      "sector": "Financial Services",
-      "marketCapCr": 10388,
-      "suggestionDate": "2026-12-21",
-      "close": 780.15,
-      "change5Pct": 1.84,
-      "change20Pct": 1.19,
-      "rsi": 45.7,
-      "ema20": 766.85,
-      "ema50": 766.67,
-      "volumeRatio": 2.28,
-      "high20": 808.85,
-      "atr": 17.97,
-      "entry": 780.15,
-      "stop": 753.19,
-      "target": 861.04,
-      "score": 32.09
+      "score": 31.94
     },
     {
       "symbol": "MADRASFERT",
@@ -6121,27 +6021,27 @@
       "entry": 59.63,
       "stop": 56.86,
       "target": 67.94,
-      "score": 31.96
+      "score": 31.94
     },
     {
-      "symbol": "PATELRMART",
-      "name": "Patel Retail Limited",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 837,
+      "symbol": "CANFINHOME",
+      "name": "Can Fin Homes Limited",
+      "sector": "Financial Services",
+      "marketCapCr": 10388,
       "suggestionDate": "2026-12-21",
-      "close": 250.47,
-      "change5Pct": 6.14,
-      "change20Pct": 10.53,
-      "rsi": 67.06,
-      "ema20": 241.58,
-      "ema50": 235.89,
-      "volumeRatio": 0.35,
-      "high20": 258.94,
-      "atr": 9.48,
-      "entry": 250.47,
-      "stop": 236.25,
-      "target": 261.53,
-      "score": 31.61
+      "close": 780.15,
+      "change5Pct": 1.84,
+      "change20Pct": 1.19,
+      "rsi": 45.7,
+      "ema20": 766.85,
+      "ema50": 766.67,
+      "volumeRatio": 2.28,
+      "high20": 808.85,
+      "atr": 17.97,
+      "entry": 780.15,
+      "stop": 753.19,
+      "target": 861.04,
+      "score": 31.82
     },
     {
       "symbol": "TEXINFRA",
@@ -6161,7 +6061,27 @@
       "entry": 125.03,
       "stop": 118.77,
       "target": 135.05,
-      "score": 31.44
+      "score": 31.41
+    },
+    {
+      "symbol": "PATELRMART",
+      "name": "Patel Retail Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 837,
+      "suggestionDate": "2026-12-21",
+      "close": 250.47,
+      "change5Pct": 6.14,
+      "change20Pct": 10.53,
+      "rsi": 67.06,
+      "ema20": 241.58,
+      "ema50": 235.89,
+      "volumeRatio": 0.35,
+      "high20": 258.94,
+      "atr": 9.48,
+      "entry": 250.47,
+      "stop": 236.25,
+      "target": 261.53,
+      "score": 31.41
     },
     {
       "symbol": "FACT",
@@ -6181,7 +6101,7 @@
       "entry": 814.7,
       "stop": 778.43,
       "target": 923.5,
-      "score": 31.34
+      "score": 31.06
     },
     {
       "symbol": "SANSERA",
@@ -6201,7 +6121,7 @@
       "entry": 5270.6,
       "stop": 5005.34,
       "target": 5555,
-      "score": 31.09
+      "score": 30.89
     },
     {
       "symbol": "LUXIND",
@@ -6221,7 +6141,7 @@
       "entry": 1163.4,
       "stop": 1116.8,
       "target": 1303.19,
-      "score": 30.93
+      "score": 30.89
     },
     {
       "symbol": "HIKAL",
@@ -6241,7 +6161,7 @@
       "entry": 228.81,
       "stop": 211.48,
       "target": 269.14,
-      "score": 30.41
+      "score": 30.37
     },
     {
       "symbol": "RAINBOW",
@@ -6261,7 +6181,7 @@
       "entry": 1342.8,
       "stop": 1279.75,
       "target": 1531.96,
-      "score": 30.22
+      "score": 29.92
     },
     {
       "symbol": "PGHL",
@@ -6281,27 +6201,7 @@
       "entry": 5707.5,
       "stop": 5505.91,
       "target": 6312.27,
-      "score": 29.9
-    },
-    {
-      "symbol": "CAMPUS",
-      "name": "Campus Activewear Limited",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 6488,
-      "suggestionDate": "2026-12-21",
-      "close": 212.23,
-      "change5Pct": 0.1,
-      "change20Pct": 9.98,
-      "rsi": 63.06,
-      "ema20": 204.79,
-      "ema50": 203.27,
-      "volumeRatio": 0.49,
-      "high20": 215.5,
-      "atr": 6.47,
-      "entry": 212.23,
-      "stop": 202.52,
-      "target": 241.35,
-      "score": 29.53
+      "score": 29.84
     },
     {
       "symbol": "CAMS",
@@ -6321,27 +6221,27 @@
       "entry": 743.75,
       "stop": 713.55,
       "target": 834.36,
-      "score": 29.38
+      "score": 29.32
     },
     {
-      "symbol": "ALUFLUOR",
-      "name": "Alufluoride Limited",
-      "sector": "Basic Materials",
-      "marketCapCr": 547,
+      "symbol": "CAMPUS",
+      "name": "Campus Activewear Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 6488,
       "suggestionDate": "2026-12-21",
-      "close": 700,
-      "change5Pct": 6.84,
-      "change20Pct": 2.95,
-      "rsi": 70.52,
-      "ema20": 662.29,
-      "ema50": 625.58,
-      "volumeRatio": 1.44,
-      "high20": 721,
-      "atr": 28.05,
-      "entry": 700,
-      "stop": 657.92,
-      "target": 728.21,
-      "score": 29.1
+      "close": 212.23,
+      "change5Pct": 0.1,
+      "change20Pct": 9.98,
+      "rsi": 63.06,
+      "ema20": 204.79,
+      "ema50": 203.27,
+      "volumeRatio": 0.49,
+      "high20": 215.5,
+      "atr": 6.47,
+      "entry": 212.23,
+      "stop": 202.52,
+      "target": 241.35,
+      "score": 29.32
     },
     {
       "symbol": "GREENLAM",
@@ -6361,27 +6261,27 @@
       "entry": 227.28,
       "stop": 214.16,
       "target": 266.65,
-      "score": 28.87
+      "score": 28.8
     },
     {
-      "symbol": "SETL",
-      "name": "Standard Engineering Technology Limited",
-      "sector": "Industrials",
-      "marketCapCr": 10955,
+      "symbol": "ALUFLUOR",
+      "name": "Alufluoride Limited",
+      "sector": "Basic Materials",
+      "marketCapCr": 547,
       "suggestionDate": "2026-12-21",
-      "close": 549.15,
-      "change5Pct": 25.46,
-      "change20Pct": 53.61,
-      "rsi": 87.32,
-      "ema20": 438.23,
-      "ema50": 401.74,
-      "volumeRatio": 2,
-      "high20": 569,
-      "atr": 27.55,
-      "entry": 549.15,
-      "stop": 507.82,
-      "target": 574.69,
-      "score": 28.36
+      "close": 700,
+      "change5Pct": 6.84,
+      "change20Pct": 2.95,
+      "rsi": 70.52,
+      "ema20": 662.29,
+      "ema50": 625.58,
+      "volumeRatio": 1.44,
+      "high20": 721,
+      "atr": 28.05,
+      "entry": 700,
+      "stop": 657.92,
+      "target": 728.21,
+      "score": 28.79
     },
     {
       "symbol": "EUREKAFORB",
@@ -6401,7 +6301,27 @@
       "entry": 403.5,
       "stop": 381.54,
       "target": 469.39,
-      "score": 28.35
+      "score": 28.27
+    },
+    {
+      "symbol": "SETL",
+      "name": "Standard Engineering Technology Limited",
+      "sector": "Industrials",
+      "marketCapCr": 10955,
+      "suggestionDate": "2026-12-21",
+      "close": 549.15,
+      "change5Pct": 25.46,
+      "change20Pct": 53.61,
+      "rsi": 87.32,
+      "ema20": 438.23,
+      "ema50": 401.74,
+      "volumeRatio": 2,
+      "high20": 569,
+      "atr": 27.55,
+      "entry": 549.15,
+      "stop": 507.82,
+      "target": 574.69,
+      "score": 28.03
     },
     {
       "symbol": "SANATHAN",
@@ -6421,7 +6341,7 @@
       "entry": 628.55,
       "stop": 589.49,
       "target": 745.73,
-      "score": 27.98
+      "score": 27.75
     },
     {
       "symbol": "FREDUN",
@@ -6441,27 +6361,7 @@
       "entry": 1751.6,
       "stop": 1676.36,
       "target": 1820.93,
-      "score": 27.84
-    },
-    {
-      "symbol": "ROTO",
-      "name": "Roto Pumps Limited",
-      "sector": "Industrials",
-      "marketCapCr": 1483,
-      "suggestionDate": "2026-12-21",
-      "close": 78.5,
-      "change5Pct": -6.04,
-      "change20Pct": 9.68,
-      "rsi": 68.72,
-      "ema20": 74.77,
-      "ema50": 70.23,
-      "volumeRatio": 0.46,
-      "high20": 85.48,
-      "atr": 4.34,
-      "entry": 78.5,
-      "stop": 71.99,
-      "target": 86.33,
-      "score": 27.46
+      "score": 27.75
     },
     {
       "symbol": "HDFCBANK",
@@ -6481,7 +6381,27 @@
       "entry": 868.45,
       "stop": 844.62,
       "target": 939.95,
-      "score": 27.32
+      "score": 27.23
+    },
+    {
+      "symbol": "ROTO",
+      "name": "Roto Pumps Limited",
+      "sector": "Industrials",
+      "marketCapCr": 1483,
+      "suggestionDate": "2026-12-21",
+      "close": 78.5,
+      "change5Pct": -6.04,
+      "change20Pct": 9.68,
+      "rsi": 68.72,
+      "ema20": 74.77,
+      "ema50": 70.23,
+      "volumeRatio": 0.46,
+      "high20": 85.48,
+      "atr": 4.34,
+      "entry": 78.5,
+      "stop": 71.99,
+      "target": 86.33,
+      "score": 27.23
     },
     {
       "symbol": "CONSOFINVT",
@@ -6501,27 +6421,7 @@
       "entry": 316.1,
       "stop": 307.15,
       "target": 342.34,
-      "score": 27.24
-    },
-    {
-      "symbol": "AVTNPL",
-      "name": "AVT Natural Products Limited",
-      "sector": "Basic Materials",
-      "marketCapCr": 1701,
-      "suggestionDate": "2026-12-21",
-      "close": 111.72,
-      "change5Pct": 7.02,
-      "change20Pct": 9.57,
-      "rsi": 71.86,
-      "ema20": 105.24,
-      "ema50": 99.88,
-      "volumeRatio": 0.38,
-      "high20": 113.75,
-      "atr": 4.28,
-      "entry": 111.72,
-      "stop": 105.3,
-      "target": 130.99,
-      "score": 26.94
+      "score": 26.89
     },
     {
       "symbol": "ASAHIINDIA",
@@ -6541,7 +6441,27 @@
       "entry": 1183.5,
       "stop": 1128.43,
       "target": 1262.3,
-      "score": 26.8
+      "score": 26.7
+    },
+    {
+      "symbol": "AVTNPL",
+      "name": "AVT Natural Products Limited",
+      "sector": "Basic Materials",
+      "marketCapCr": 1701,
+      "suggestionDate": "2026-12-21",
+      "close": 111.72,
+      "change5Pct": 7.02,
+      "change20Pct": 9.57,
+      "rsi": 71.86,
+      "ema20": 105.24,
+      "ema50": 99.88,
+      "volumeRatio": 0.38,
+      "high20": 113.75,
+      "atr": 4.28,
+      "entry": 111.72,
+      "stop": 105.3,
+      "target": 130.99,
+      "score": 26.7
     },
     {
       "symbol": "RBA",
@@ -6561,7 +6481,7 @@
       "entry": 91.92,
       "stop": 86.41,
       "target": 108.45,
-      "score": 26.29
+      "score": 26.18
     },
     {
       "symbol": "PVRINOX",
@@ -6581,7 +6501,7 @@
       "entry": 1671.4,
       "stop": 1591.42,
       "target": 1772.55,
-      "score": 25.77
+      "score": 25.65
     },
     {
       "symbol": "MINDACORP",
@@ -6601,7 +6521,7 @@
       "entry": 820.1,
       "stop": 775.74,
       "target": 953.19,
-      "score": 25.65
+      "score": 25.39
     },
     {
       "symbol": "IFBIND",
@@ -6621,27 +6541,7 @@
       "entry": 1204.8,
       "stop": 1142.6,
       "target": 1391.39,
-      "score": 25.65
-    },
-    {
-      "symbol": "INOXINDIA",
-      "name": "INOX India Limited",
-      "sector": "Industrials",
-      "marketCapCr": 24410,
-      "suggestionDate": "2026-12-21",
-      "close": 2683.4,
-      "change5Pct": 12.73,
-      "change20Pct": 26.53,
-      "rsi": 78.53,
-      "ema20": 2365,
-      "ema50": 2200.16,
-      "volumeRatio": 1.88,
-      "high20": 2783.9,
-      "atr": 113.64,
-      "entry": 2683.4,
-      "stop": 2512.94,
-      "target": 2811.74,
-      "score": 25.37
+      "score": 25.39
     },
     {
       "symbol": "CEIGALL",
@@ -6661,27 +6561,27 @@
       "entry": 389.1,
       "stop": 371.62,
       "target": 409.96,
-      "score": 25.26
+      "score": 25.13
     },
     {
-      "symbol": "PANACHE",
-      "name": "Panache Digilife Limited",
-      "sector": "Technology",
-      "marketCapCr": 1452,
+      "symbol": "INOXINDIA",
+      "name": "INOX India Limited",
+      "sector": "Industrials",
+      "marketCapCr": 24410,
       "suggestionDate": "2026-12-21",
-      "close": 906.65,
-      "change5Pct": 6.6,
-      "change20Pct": 8.45,
-      "rsi": 57.27,
-      "ema20": 851.41,
-      "ema50": 769.41,
-      "volumeRatio": 0.87,
-      "high20": 959,
-      "atr": 24.57,
-      "entry": 906.65,
-      "stop": 869.8,
-      "target": 968.59,
-      "score": 24.87
+      "close": 2683.4,
+      "change5Pct": 12.73,
+      "change20Pct": 26.53,
+      "rsi": 78.53,
+      "ema20": 2365,
+      "ema50": 2200.16,
+      "volumeRatio": 1.88,
+      "high20": 2783.9,
+      "atr": 113.64,
+      "entry": 2683.4,
+      "stop": 2512.94,
+      "target": 2811.74,
+      "score": 25
     },
     {
       "symbol": "COROMANDEL",
@@ -6701,7 +6601,27 @@
       "entry": 2065,
       "stop": 1959.96,
       "target": 2380.13,
-      "score": 24.74
+      "score": 24.61
+    },
+    {
+      "symbol": "PANACHE",
+      "name": "Panache Digilife Limited",
+      "sector": "Technology",
+      "marketCapCr": 1452,
+      "suggestionDate": "2026-12-21",
+      "close": 906.65,
+      "change5Pct": 6.6,
+      "change20Pct": 8.45,
+      "rsi": 57.27,
+      "ema20": 851.41,
+      "ema50": 769.41,
+      "volumeRatio": 0.87,
+      "high20": 959,
+      "atr": 24.57,
+      "entry": 906.65,
+      "stop": 869.8,
+      "target": 968.59,
+      "score": 24.61
     },
     {
       "symbol": "UPHOT",
@@ -6721,27 +6641,7 @@
       "entry": 1500,
       "stop": 1475.98,
       "target": 1572.06,
-      "score": 24.63
-    },
-    {
-      "symbol": "ICEMAKE",
-      "name": "Ice Make Refrigeration Limited",
-      "sector": "Industrials",
-      "marketCapCr": 1113,
-      "suggestionDate": "2026-12-21",
-      "close": 705.4,
-      "change5Pct": 2.6,
-      "change20Pct": 2.23,
-      "rsi": 67.66,
-      "ema20": 685.02,
-      "ema50": 683.21,
-      "volumeRatio": 3.19,
-      "high20": 742.45,
-      "atr": 21.55,
-      "entry": 705.4,
-      "stop": 673.08,
-      "target": 802.36,
-      "score": 23.88
+      "score": 24.24
     },
     {
       "symbol": "DMART",
@@ -6761,7 +6661,7 @@
       "entry": 3539.9,
       "stop": 3413.73,
       "target": 3918.41,
-      "score": 23.71
+      "score": 23.56
     },
     {
       "symbol": "KRYSTAL",
@@ -6781,7 +6681,27 @@
       "entry": 605.2,
       "stop": 580.43,
       "target": 679.51,
-      "score": 23.71
+      "score": 23.56
+    },
+    {
+      "symbol": "ICEMAKE",
+      "name": "Ice Make Refrigeration Limited",
+      "sector": "Industrials",
+      "marketCapCr": 1113,
+      "suggestionDate": "2026-12-21",
+      "close": 705.4,
+      "change5Pct": 2.6,
+      "change20Pct": 2.23,
+      "rsi": 67.66,
+      "ema20": 685.02,
+      "ema50": 683.21,
+      "volumeRatio": 3.19,
+      "high20": 742.45,
+      "atr": 21.55,
+      "entry": 705.4,
+      "stop": 673.08,
+      "target": 802.36,
+      "score": 23.48
     },
     {
       "symbol": "MOTILALOFS",
@@ -6801,7 +6721,7 @@
       "entry": 1309,
       "stop": 1244.82,
       "target": 1501.54,
-      "score": 23.32
+      "score": 23.04
     },
     {
       "symbol": "KOVAI",
@@ -6821,7 +6741,7 @@
       "entry": 7169.5,
       "stop": 6794.82,
       "target": 7533.59,
-      "score": 22.8
+      "score": 22.51
     },
     {
       "symbol": "ROLEXRINGS",
@@ -6841,7 +6761,7 @@
       "entry": 196.57,
       "stop": 183,
       "target": 222.2,
-      "score": 21.91
+      "score": 21.73
     },
     {
       "symbol": "YESBANK",
@@ -6861,7 +6781,7 @@
       "entry": 18.47,
       "stop": 17.75,
       "target": 20.62,
-      "score": 21.64
+      "score": 21.21
     },
     {
       "symbol": "DELHIVERY",
@@ -6881,7 +6801,7 @@
       "entry": 465,
       "stop": 448.78,
       "target": 513.66,
-      "score": 21.13
+      "score": 20.94
     },
     {
       "symbol": "MODIS",
@@ -6901,7 +6821,7 @@
       "entry": 459.8,
       "stop": 429.42,
       "target": 484.8,
-      "score": 20.9
+      "score": 20.45
     },
     {
       "symbol": "HONASA",
@@ -6921,7 +6841,7 @@
       "entry": 559.85,
       "stop": 528.2,
       "target": 587.11,
-      "score": 20.73
+      "score": 20.42
     },
     {
       "symbol": "JASH",
@@ -6941,7 +6861,7 @@
       "entry": 544.1,
       "stop": 513.22,
       "target": 625.59,
-      "score": 20.62
+      "score": 20.42
     },
     {
       "symbol": "FORTIS",
@@ -6961,7 +6881,7 @@
       "entry": 893.75,
       "stop": 852.78,
       "target": 1016.66,
-      "score": 20.21
+      "score": 19.9
     },
     {
       "symbol": "ASTAR",
@@ -6981,7 +6901,7 @@
       "entry": 629.85,
       "stop": 584.97,
       "target": 764.5,
-      "score": 20.1
+      "score": 19.9
     },
     {
       "symbol": "PETRONET",
@@ -7001,7 +6921,7 @@
       "entry": 332.5,
       "stop": 318.83,
       "target": 356.93,
-      "score": 19.59
+      "score": 19.37
     },
     {
       "symbol": "ORKLAINDIA",
@@ -7021,7 +6941,7 @@
       "entry": 550.25,
       "stop": 525.54,
       "target": 624.39,
-      "score": 19.07
+      "score": 18.85
     },
     {
       "symbol": "DLF",
@@ -7041,27 +6961,7 @@
       "entry": 791.1,
       "stop": 762.47,
       "target": 824.16,
-      "score": 18.56
-    },
-    {
-      "symbol": "MANOMAY",
-      "name": "Manomay Tex India Limited",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 536,
-      "suggestionDate": "2026-12-21",
-      "close": 297,
-      "change5Pct": 4.97,
-      "change20Pct": 7.69,
-      "rsi": 72.67,
-      "ema20": 282.36,
-      "ema50": 266.66,
-      "volumeRatio": 0.78,
-      "high20": 303.5,
-      "atr": 9.86,
-      "entry": 297,
-      "stop": 282.21,
-      "target": 306.54,
-      "score": 18.13
+      "score": 18.32
     },
     {
       "symbol": "WELSPUNLIV",
@@ -7081,27 +6981,27 @@
       "entry": 275.35,
       "stop": 260.14,
       "target": 305.88,
-      "score": 18.04
+      "score": 17.8
     },
     {
-      "symbol": "WAKEFIT",
-      "name": "Wakefit Innovations Limited",
+      "symbol": "MANOMAY",
+      "name": "Manomay Tex India Limited",
       "sector": "Consumer Cyclical",
-      "marketCapCr": 4851,
+      "marketCapCr": 536,
       "suggestionDate": "2026-12-21",
-      "close": 146.16,
-      "change5Pct": 9.61,
-      "change20Pct": 8.6,
-      "rsi": 57.82,
-      "ema20": 140.86,
-      "ema50": 138.63,
-      "volumeRatio": 0.3,
-      "high20": 164.65,
-      "atr": 7.66,
-      "entry": 146.16,
-      "stop": 134.68,
-      "target": 180.61,
-      "score": 17.62
+      "close": 297,
+      "change5Pct": 4.97,
+      "change20Pct": 7.69,
+      "rsi": 72.67,
+      "ema20": 282.36,
+      "ema50": 266.66,
+      "volumeRatio": 0.78,
+      "high20": 303.5,
+      "atr": 9.86,
+      "entry": 297,
+      "stop": 282.21,
+      "target": 306.54,
+      "score": 17.8
     },
     {
       "symbol": "NESCO",
@@ -7121,7 +7021,27 @@
       "entry": 1080.4,
       "stop": 1032.98,
       "target": 1222.66,
-      "score": 17.53
+      "score": 17.28
+    },
+    {
+      "symbol": "WAKEFIT",
+      "name": "Wakefit Innovations Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 4851,
+      "suggestionDate": "2026-12-21",
+      "close": 146.16,
+      "change5Pct": 9.61,
+      "change20Pct": 8.6,
+      "rsi": 57.82,
+      "ema20": 140.86,
+      "ema50": 138.63,
+      "volumeRatio": 0.3,
+      "high20": 164.65,
+      "atr": 7.66,
+      "entry": 146.16,
+      "stop": 134.68,
+      "target": 180.61,
+      "score": 17.28
     },
     {
       "symbol": "WIPRO",
@@ -7141,7 +7061,7 @@
       "entry": 189.6,
       "stop": 182.09,
       "target": 212.14,
-      "score": 17.01
+      "score": 16.75
     },
     {
       "symbol": "KAMDHENU",
@@ -7161,7 +7081,7 @@
       "entry": 37.86,
       "stop": 35.26,
       "target": 44.14,
-      "score": 16.49
+      "score": 16.23
     },
     {
       "symbol": "MEDANTA",
@@ -7181,7 +7101,7 @@
       "entry": 1564.8,
       "stop": 1479.53,
       "target": 1636.2,
-      "score": 16.42
+      "score": 15.91
     },
     {
       "symbol": "VSSL",
@@ -7201,7 +7121,7 @@
       "entry": 413.25,
       "stop": 383.43,
       "target": 441.37,
-      "score": 16.06
+      "score": 15.71
     },
     {
       "symbol": "ITC",
@@ -7221,7 +7141,7 @@
       "entry": 301,
       "stop": 292.09,
       "target": 327.74,
-      "score": 15.72
+      "score": 15.45
     },
     {
       "symbol": "SUBROS",
@@ -7241,7 +7161,7 @@
       "entry": 651.5,
       "stop": 624.7,
       "target": 731.89,
-      "score": 15.72
+      "score": 15.45
     },
     {
       "symbol": "CARERATING",
@@ -7261,7 +7181,7 @@
       "entry": 1679.4,
       "stop": 1618.76,
       "target": 1856.38,
-      "score": 15.54
+      "score": 15.18
     },
     {
       "symbol": "GROWW",
@@ -7281,7 +7201,7 @@
       "entry": 240.98,
       "stop": 229.86,
       "target": 250.12,
-      "score": 15.03
+      "score": 14.66
     },
     {
       "symbol": "LODHA",
@@ -7301,27 +7221,7 @@
       "entry": 1250,
       "stop": 1181.87,
       "target": 1358.4,
-      "score": 14.95
-    },
-    {
-      "symbol": "AJAXENGG",
-      "name": "Ajax Engineering Limited",
-      "sector": "Industrials",
-      "marketCapCr": 7460,
-      "suggestionDate": "2026-12-21",
-      "close": 652.05,
-      "change5Pct": -0.09,
-      "change20Pct": 7.52,
-      "rsi": 67.2,
-      "ema20": 621.8,
-      "ema50": 598.86,
-      "volumeRatio": 0.52,
-      "high20": 718,
-      "atr": 25.38,
-      "entry": 652.05,
-      "stop": 613.98,
-      "target": 725.18,
-      "score": 14.51
+      "score": 14.66
     },
     {
       "symbol": "HDFCLIFE",
@@ -7341,7 +7241,27 @@
       "entry": 590.3,
       "stop": 569.65,
       "target": 652.26,
-      "score": 14.43
+      "score": 14.14
+    },
+    {
+      "symbol": "AJAXENGG",
+      "name": "Ajax Engineering Limited",
+      "sector": "Industrials",
+      "marketCapCr": 7460,
+      "suggestionDate": "2026-12-21",
+      "close": 652.05,
+      "change5Pct": -0.09,
+      "change20Pct": 7.52,
+      "rsi": 67.2,
+      "ema20": 621.8,
+      "ema50": 598.86,
+      "volumeRatio": 0.52,
+      "high20": 718,
+      "atr": 25.38,
+      "entry": 652.05,
+      "stop": 613.98,
+      "target": 725.18,
+      "score": 14.14
     },
     {
       "symbol": "ABREL",
@@ -7361,7 +7281,7 @@
       "entry": 1283.8,
       "stop": 1219.75,
       "target": 1475.95,
-      "score": 14.18
+      "score": 13.64
     },
     {
       "symbol": "CESC",
@@ -7381,7 +7301,7 @@
       "entry": 131.55,
       "stop": 126.61,
       "target": 146.38,
-      "score": 13.92
+      "score": 13.61
     },
     {
       "symbol": "CMLL",
@@ -7401,7 +7321,7 @@
       "entry": 553,
       "stop": 513.4,
       "target": 659.53,
-      "score": 13.4
+      "score": 13.09
     },
     {
       "symbol": "ALKEM",
@@ -7421,7 +7341,7 @@
       "entry": 5270.5,
       "stop": 5110.96,
       "target": 5749.11,
-      "score": 12.89
+      "score": 12.57
     },
     {
       "symbol": "AGARIND",
@@ -7441,7 +7361,7 @@
       "entry": 401.95,
       "stop": 378.66,
       "target": 471.83,
-      "score": 12.69
+      "score": 12.12
     },
     {
       "symbol": "AARTIIND",
@@ -7461,27 +7381,7 @@
       "entry": 460.55,
       "stop": 442.16,
       "target": 515.72,
-      "score": 12.37
-    },
-    {
-      "symbol": "JAYNECOIND",
-      "name": "Jayaswal Neco Industries Limited",
-      "sector": "Basic Materials",
-      "marketCapCr": 9272,
-      "suggestionDate": "2026-12-21",
-      "close": 95.49,
-      "change5Pct": -0.71,
-      "change20Pct": 6.87,
-      "rsi": 67.18,
-      "ema20": 93.8,
-      "ema50": 92.56,
-      "volumeRatio": 0.77,
-      "high20": 99.84,
-      "atr": 3.02,
-      "entry": 95.49,
-      "stop": 90.95,
-      "target": 109.1,
-      "score": 11.92
+      "score": 12.04
     },
     {
       "symbol": "VBL",
@@ -7501,27 +7401,27 @@
       "entry": 428,
       "stop": 409.58,
       "target": 483.25,
-      "score": 11.86
+      "score": 11.52
     },
     {
-      "symbol": "JSL",
-      "name": "Jindal Stainless Limited",
+      "symbol": "JAYNECOIND",
+      "name": "Jayaswal Neco Industries Limited",
       "sector": "Basic Materials",
-      "marketCapCr": 58949,
+      "marketCapCr": 9272,
       "suggestionDate": "2026-12-21",
-      "close": 714.6,
-      "change5Pct": 3.42,
-      "change20Pct": -2.99,
-      "rsi": 41.45,
-      "ema20": 704.36,
-      "ema50": 710.44,
-      "volumeRatio": 1.6,
-      "high20": 743.5,
-      "atr": 16.78,
-      "entry": 714.6,
-      "stop": 689.44,
-      "target": 790.09,
-      "score": 11.19
+      "close": 95.49,
+      "change5Pct": -0.71,
+      "change20Pct": 6.87,
+      "rsi": 67.18,
+      "ema20": 93.8,
+      "ema50": 92.56,
+      "volumeRatio": 0.77,
+      "high20": 99.84,
+      "atr": 3.02,
+      "entry": 95.49,
+      "stop": 90.95,
+      "target": 109.1,
+      "score": 11.52
     },
     {
       "symbol": "GLAXO",
@@ -7541,7 +7441,7 @@
       "entry": 2771.7,
       "stop": 2656.34,
       "target": 3117.78,
-      "score": 11.08
+      "score": 10.73
     },
     {
       "symbol": "YATHARTH",
@@ -7561,7 +7461,27 @@
       "entry": 1114.9,
       "stop": 1064.65,
       "target": 1195.84,
-      "score": 11.08
+      "score": 10.73
+    },
+    {
+      "symbol": "JSL",
+      "name": "Jindal Stainless Limited",
+      "sector": "Basic Materials",
+      "marketCapCr": 58949,
+      "suggestionDate": "2026-12-21",
+      "close": 714.6,
+      "change5Pct": 3.42,
+      "change20Pct": -2.99,
+      "rsi": 41.45,
+      "ema20": 704.36,
+      "ema50": 710.44,
+      "volumeRatio": 1.6,
+      "high20": 743.5,
+      "atr": 16.78,
+      "entry": 714.6,
+      "stop": 689.44,
+      "target": 790.09,
+      "score": 10.61
     },
     {
       "symbol": "SHOPERSTOP",
@@ -7581,7 +7501,7 @@
       "entry": 406.6,
       "stop": 376.5,
       "target": 460.61,
-      "score": 10.88
+      "score": 10.47
     },
     {
       "symbol": "GRASIM",
@@ -7601,7 +7521,7 @@
       "entry": 3109.8,
       "stop": 3006.68,
       "target": 3419.18,
-      "score": 10.31
+      "score": 9.95
     },
     {
       "symbol": "AGARWALEYE",
@@ -7621,27 +7541,7 @@
       "entry": 588.45,
       "stop": 565.41,
       "target": 624.48,
-      "score": 9.84
-    },
-    {
-      "symbol": "HALDYNGL",
-      "name": "Haldyn Glass Limited",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 883,
-      "suggestionDate": "2026-12-21",
-      "close": 164.31,
-      "change5Pct": 5.81,
-      "change20Pct": 17.48,
-      "rsi": 50.17,
-      "ema20": 154.51,
-      "ema50": 147.89,
-      "volumeRatio": 1.83,
-      "high20": 171.49,
-      "atr": 7.85,
-      "entry": 164.31,
-      "stop": 152.53,
-      "target": 173.2,
-      "score": 9.7
+      "score": 9.42
     },
     {
       "symbol": "BANKBARODA",
@@ -7661,7 +7561,7 @@
       "entry": 288.95,
       "stop": 275.49,
       "target": 328.76,
-      "score": 9.54
+      "score": 9.16
     },
     {
       "symbol": "BALUFORGE",
@@ -7681,7 +7581,27 @@
       "entry": 516,
       "stop": 490.35,
       "target": 592.95,
-      "score": 9.54
+      "score": 9.16
+    },
+    {
+      "symbol": "HALDYNGL",
+      "name": "Haldyn Glass Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 883,
+      "suggestionDate": "2026-12-21",
+      "close": 164.31,
+      "change5Pct": 5.81,
+      "change20Pct": 17.48,
+      "rsi": 50.17,
+      "ema20": 154.51,
+      "ema50": 147.89,
+      "volumeRatio": 1.83,
+      "high20": 171.49,
+      "atr": 7.85,
+      "entry": 164.31,
+      "stop": 152.53,
+      "target": 173.2,
+      "score": 9.09
     },
     {
       "symbol": "AEROENTER",
@@ -7701,27 +7621,7 @@
       "entry": 134.13,
       "stop": 126.34,
       "target": 157.51,
-      "score": 9.33
-    },
-    {
-      "symbol": "ONEPOINT",
-      "name": "One Point One Solutions Limited",
-      "sector": "Industrials",
-      "marketCapCr": 2473,
-      "suggestionDate": "2026-12-21",
-      "close": 94.01,
-      "change5Pct": -0.27,
-      "change20Pct": 32.93,
-      "rsi": 94.68,
-      "ema20": 85.9,
-      "ema50": 78.83,
-      "volumeRatio": 1.68,
-      "high20": 98,
-      "atr": 3.68,
-      "entry": 94.01,
-      "stop": 88.48,
-      "target": 98.98,
-      "score": 8.96
+      "score": 8.9
     },
     {
       "symbol": "BECTORFOOD",
@@ -7741,7 +7641,27 @@
       "entry": 226.15,
       "stop": 212.7,
       "target": 266.51,
-      "score": 8.76
+      "score": 8.38
+    },
+    {
+      "symbol": "ONEPOINT",
+      "name": "One Point One Solutions Limited",
+      "sector": "Industrials",
+      "marketCapCr": 2473,
+      "suggestionDate": "2026-12-21",
+      "close": 94.01,
+      "change5Pct": -0.27,
+      "change20Pct": 32.93,
+      "rsi": 94.68,
+      "ema20": 85.9,
+      "ema50": 78.83,
+      "volumeRatio": 1.68,
+      "high20": 98,
+      "atr": 3.68,
+      "entry": 94.01,
+      "stop": 88.48,
+      "target": 98.98,
+      "score": 8.33
     },
     {
       "symbol": "BALKRISIND",
@@ -7761,7 +7681,7 @@
       "entry": 2382,
       "stop": 2285.71,
       "target": 2670.87,
-      "score": 7.73
+      "score": 7.33
     },
     {
       "symbol": "NH",
@@ -7781,47 +7701,7 @@
       "entry": 1977.5,
       "stop": 1878.31,
       "target": 2156.35,
-      "score": 7.22
-    },
-    {
-      "symbol": "DEEPAKNTR",
-      "name": "Deepak Nitrite Limited",
-      "sector": "Basic Materials",
-      "marketCapCr": 22242,
-      "suggestionDate": "2026-12-21",
-      "close": 1630.7,
-      "change5Pct": 1.66,
-      "change20Pct": 6.5,
-      "rsi": 68.91,
-      "ema20": 1599.85,
-      "ema50": 1586.71,
-      "volumeRatio": 0.53,
-      "high20": 1660,
-      "atr": 41.25,
-      "entry": 1630.7,
-      "stop": 1568.82,
-      "target": 1816.32,
-      "score": 6.22
-    },
-    {
-      "symbol": "UNITEDPOLY",
-      "name": "United Polyfab Gujarat Limited",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 1479,
-      "suggestionDate": "2026-12-21",
-      "close": 58.58,
-      "change5Pct": 5.57,
-      "change20Pct": 7.15,
-      "rsi": 62.64,
-      "ema20": 55.62,
-      "ema50": 52.53,
-      "volumeRatio": 0.2,
-      "high20": 61.73,
-      "atr": 3.1,
-      "entry": 58.58,
-      "stop": 53.93,
-      "target": 62.35,
-      "score": 5.7
+      "score": 6.81
     },
     {
       "symbol": "KOTAKBANK",
@@ -7841,47 +7721,27 @@
       "entry": 522,
       "stop": 505.82,
       "target": 542.42,
-      "score": 5.67
+      "score": 5.76
     },
     {
-      "symbol": "STEELCAS",
-      "name": "Steelcast Limited",
+      "symbol": "DEEPAKNTR",
+      "name": "Deepak Nitrite Limited",
       "sector": "Basic Materials",
-      "marketCapCr": 3601,
+      "marketCapCr": 22242,
       "suggestionDate": "2026-12-21",
-      "close": 355.85,
-      "change5Pct": 5.55,
-      "change20Pct": -3.85,
-      "rsi": 48.56,
-      "ema20": 351.25,
-      "ema50": 352.53,
-      "volumeRatio": 1.85,
-      "high20": 373.7,
-      "atr": 14,
-      "entry": 355.85,
-      "stop": 334.86,
-      "target": 402.99,
-      "score": 5.22
-    },
-    {
-      "symbol": "FSL",
-      "name": "Firstsource Solutions Limited",
-      "sector": "Technology",
-      "marketCapCr": 20687,
-      "suggestionDate": "2026-12-21",
-      "close": 299,
-      "change5Pct": 1.65,
-      "change20Pct": 6.24,
-      "rsi": 65.74,
-      "ema20": 292.02,
-      "ema50": 286.62,
-      "volumeRatio": 0.63,
-      "high20": 302.6,
-      "atr": 8.57,
-      "entry": 299,
-      "stop": 286.15,
-      "target": 337.56,
-      "score": 5.18
+      "close": 1630.7,
+      "change5Pct": 1.66,
+      "change20Pct": 6.5,
+      "rsi": 68.91,
+      "ema20": 1599.85,
+      "ema50": 1586.71,
+      "volumeRatio": 0.53,
+      "high20": 1660,
+      "atr": 41.25,
+      "entry": 1630.7,
+      "stop": 1568.82,
+      "target": 1816.32,
+      "score": 5.76
     },
     {
       "symbol": "TATACOMM",
@@ -7901,7 +7761,47 @@
       "entry": 1753.5,
       "stop": 1668.75,
       "target": 2007.75,
-      "score": 5.15
+      "score": 5.24
+    },
+    {
+      "symbol": "UNITEDPOLY",
+      "name": "United Polyfab Gujarat Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 1479,
+      "suggestionDate": "2026-12-21",
+      "close": 58.58,
+      "change5Pct": 5.57,
+      "change20Pct": 7.15,
+      "rsi": 62.64,
+      "ema20": 55.62,
+      "ema50": 52.53,
+      "volumeRatio": 0.2,
+      "high20": 61.73,
+      "atr": 3.1,
+      "entry": 58.58,
+      "stop": 53.93,
+      "target": 62.35,
+      "score": 5.24
+    },
+    {
+      "symbol": "FSL",
+      "name": "Firstsource Solutions Limited",
+      "sector": "Technology",
+      "marketCapCr": 20687,
+      "suggestionDate": "2026-12-21",
+      "close": 299,
+      "change5Pct": 1.65,
+      "change20Pct": 6.24,
+      "rsi": 65.74,
+      "ema20": 292.02,
+      "ema50": 286.62,
+      "volumeRatio": 0.63,
+      "high20": 302.6,
+      "atr": 8.57,
+      "entry": 299,
+      "stop": 286.15,
+      "target": 337.56,
+      "score": 4.71
     },
     {
       "symbol": "ORICONENT",
@@ -7921,7 +7821,27 @@
       "entry": 57.2,
       "stop": 53.83,
       "target": 67.3,
-      "score": 4.64
+      "score": 4.71
+    },
+    {
+      "symbol": "STEELCAS",
+      "name": "Steelcast Limited",
+      "sector": "Basic Materials",
+      "marketCapCr": 3601,
+      "suggestionDate": "2026-12-21",
+      "close": 355.85,
+      "change5Pct": 5.55,
+      "change20Pct": -3.85,
+      "rsi": 48.56,
+      "ema20": 351.25,
+      "ema50": 352.53,
+      "volumeRatio": 1.85,
+      "high20": 373.7,
+      "atr": 14,
+      "entry": 355.85,
+      "stop": 334.86,
+      "target": 402.99,
+      "score": 4.55
     },
     {
       "symbol": "BANCOINDIA",
@@ -7941,47 +7861,7 @@
       "entry": 706.1,
       "stop": 655.8,
       "target": 842.34,
-      "score": 4.12
-    },
-    {
-      "symbol": "CEMPRO",
-      "name": "Cemindia Projects Limited",
-      "sector": "Industrials",
-      "marketCapCr": 25799,
-      "suggestionDate": "2026-12-21",
-      "close": 1398.9,
-      "change5Pct": 8.75,
-      "change20Pct": -1.2,
-      "rsi": 62.5,
-      "ema20": 1316.58,
-      "ema50": 1295.77,
-      "volumeRatio": 1.02,
-      "high20": 1457.2,
-      "atr": 50.26,
-      "entry": 1398.9,
-      "stop": 1323.51,
-      "target": 1625.06,
-      "score": 3.73
-    },
-    {
-      "symbol": "NYKAA",
-      "name": "FSN E-Commerce Ventures Limited",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 109939,
-      "suggestionDate": "2026-12-21",
-      "close": 383.65,
-      "change5Pct": 3.72,
-      "change20Pct": 5.4,
-      "rsi": 64.59,
-      "ema20": 370.14,
-      "ema50": 358.03,
-      "volumeRatio": 0.94,
-      "high20": 387,
-      "atr": 10.28,
-      "entry": 383.65,
-      "stop": 368.23,
-      "target": 429.9,
-      "score": 3.63
+      "score": 4.19
     },
     {
       "symbol": "MBAPL",
@@ -8001,27 +7881,47 @@
       "entry": 196.68,
       "stop": 190.67,
       "target": 211.09,
-      "score": 3.61
+      "score": 3.66
     },
     {
-      "symbol": "SYMBIOTEC",
-      "name": "SYMBIOTEC PHARMALAB LTD",
-      "sector": "Healthcare",
-      "marketCapCr": 10897,
+      "symbol": "NYKAA",
+      "name": "FSN E-Commerce Ventures Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 109939,
       "suggestionDate": "2026-12-21",
-      "close": 1695.8,
-      "change5Pct": 1.02,
-      "change20Pct": 6.08,
-      "rsi": 62.52,
-      "ema20": 1610.8,
-      "ema50": 1475.45,
-      "volumeRatio": 0.56,
-      "high20": 1786,
-      "atr": 74.76,
-      "entry": 1695.8,
-      "stop": 1583.65,
-      "target": 1803.86,
-      "score": 3.11
+      "close": 383.65,
+      "change5Pct": 3.72,
+      "change20Pct": 5.4,
+      "rsi": 64.59,
+      "ema20": 370.14,
+      "ema50": 358.03,
+      "volumeRatio": 0.94,
+      "high20": 387,
+      "atr": 10.28,
+      "entry": 383.65,
+      "stop": 368.23,
+      "target": 429.9,
+      "score": 3.14
+    },
+    {
+      "symbol": "CEMPRO",
+      "name": "Cemindia Projects Limited",
+      "sector": "Industrials",
+      "marketCapCr": 25799,
+      "suggestionDate": "2026-12-21",
+      "close": 1398.9,
+      "change5Pct": 8.75,
+      "change20Pct": -1.2,
+      "rsi": 62.5,
+      "ema20": 1316.58,
+      "ema50": 1295.77,
+      "volumeRatio": 1.02,
+      "high20": 1457.2,
+      "atr": 50.26,
+      "entry": 1398.9,
+      "stop": 1323.51,
+      "target": 1625.06,
+      "score": 3.03
     },
     {
       "symbol": "PWL",
@@ -8041,7 +7941,7 @@
       "entry": 145.09,
       "stop": 137.75,
       "target": 161.02,
-      "score": 2.59
+      "score": 2.62
     },
     {
       "symbol": "JNPR",
@@ -8061,7 +7961,7 @@
       "entry": 253.12,
       "stop": 238.09,
       "target": 287.35,
-      "score": 2.06
+      "score": 2.09
     },
     {
       "symbol": "MAXHEALTH",
@@ -8081,7 +7981,7 @@
       "entry": 1136.5,
       "stop": 1089.36,
       "target": 1179.58,
-      "score": 1.55
+      "score": 1.57
     },
     {
       "symbol": "EMKAY",
@@ -8101,7 +8001,7 @@
       "entry": 258.25,
       "stop": 239.96,
       "target": 313.12,
-      "score": 1.55
+      "score": 1.57
     },
     {
       "symbol": "MGL",

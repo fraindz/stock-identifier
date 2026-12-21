@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T16:37:34.817Z",
+  "generatedAt": "2026-12-21T16:53:31.027Z",
   "asOf": "2026-12-21",
   "regime": {
     "regime": "caution",
@@ -8,7 +8,7 @@
     "niftyVs50Pct": 4.07,
     "niftyVs200Pct": 6.45,
     "sma50Rising": true,
-    "breadthPct": 41.2,
+    "breadthPct": 41.12,
     "note": "Mixed market: 5 points deducted from every score"
   },
   "rules": {
@@ -25,9 +25,9 @@
       "marketCapCr": 23171,
       "grade": "A",
       "close": 1178.8,
-      "avgScore": 78.64,
+      "avgScore": 78.62,
       "swing": {
-        "score": 84.3,
+        "score": 84.28,
         "grade": "A",
         "setup": "breakout",
         "setupNote": "Closed 4.1% above the 20-day high on 3.9× volume",
@@ -36,7 +36,7 @@
         "riskPct": 5.07
       },
       "positional": {
-        "score": 72.98,
+        "score": 72.96,
         "grade": "B",
         "setup": "breakout",
         "setupNote": "Closed 4.28% above the 1075 range high on 3.71× volume",
@@ -62,12 +62,12 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+22.4% vs Nifty, +23.7% vs Healthcare"
+          "note": "+22.4% vs Nifty, +23.9% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.3,
+          "points": 9.28,
           "max": 10,
           "note": "Healthcare +5.4% vs Nifty, 63% above 50-DMA; all checks pass"
         },
@@ -111,9 +111,9 @@
       "marketCapCr": 111577,
       "grade": "B",
       "close": 1939.2,
-      "avgScore": 73.22,
+      "avgScore": 73.31,
       "swing": {
-        "score": 74.83,
+        "score": 74.91,
         "grade": "B",
         "setup": "consolidation",
         "setupNote": "10-day range 6.6% wide, 0.9% below the 20-day high",
@@ -122,7 +122,7 @@
         "riskPct": 3.4
       },
       "positional": {
-        "score": 71.6,
+        "score": 71.7,
         "grade": "B",
         "setup": "base",
         "setupNote": "6-week base, 10.03% deep, closing near its high",
@@ -146,14 +146,14 @@
         {
           "key": "rs",
           "label": "Relative strength",
-          "points": 10.41,
+          "points": 10.51,
           "max": 15,
-          "note": "+6.6% vs Nifty, +7.9% vs Healthcare"
+          "note": "+6.6% vs Nifty, +8.0% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.3,
+          "points": 9.28,
           "max": 10,
           "note": "Healthcare +5.4% vs Nifty, 63% above 50-DMA; all checks pass"
         },
@@ -197,9 +197,9 @@
       "marketCapCr": 334490,
       "grade": "B",
       "close": 12600,
-      "avgScore": 69.29,
+      "avgScore": 69.27,
       "swing": {
-        "score": 74.51,
+        "score": 74.49,
         "grade": "B",
         "setup": "pullback",
         "setupNote": "Within 2.2% of the rising 20 EMA, RSI 62",
@@ -208,7 +208,7 @@
         "riskPct": 2.39
       },
       "positional": {
-        "score": 64.06,
+        "score": 64.04,
         "grade": "C",
         "setup": null,
         "setupNote": "",
@@ -234,12 +234,12 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+19.4% vs Nifty, +20.6% vs Healthcare"
+          "note": "+19.4% vs Nifty, +20.8% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.3,
+          "points": 9.28,
           "max": 10,
           "note": "Healthcare +5.4% vs Nifty, 63% above 50-DMA; all checks pass"
         },
@@ -283,9 +283,9 @@
       "marketCapCr": 4818,
       "grade": "B",
       "close": 527.85,
-      "avgScore": 67.93,
+      "avgScore": 67.91,
       "swing": {
-        "score": 74.49,
+        "score": 74.47,
         "grade": "B",
         "setup": "pullback",
         "setupNote": "Within 2.0% of the rising 20 EMA, RSI 64",
@@ -294,7 +294,7 @@
         "riskPct": 3.24
       },
       "positional": {
-        "score": 61.36,
+        "score": 61.34,
         "grade": "C",
         "setup": null,
         "setupNote": "",
@@ -320,12 +320,12 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+12.1% vs Nifty, +13.4% vs Healthcare"
+          "note": "+12.1% vs Nifty, +13.6% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.3,
+          "points": 9.28,
           "max": 10,
           "note": "Healthcare +5.4% vs Nifty, 63% above 50-DMA; all checks pass"
         },
@@ -369,9 +369,9 @@
       "marketCapCr": 17232,
       "grade": "B",
       "close": 715.35,
-      "avgScore": 67.56,
+      "avgScore": 67.54,
       "swing": {
-        "score": 74.93,
+        "score": 74.91,
         "grade": "B",
         "setup": "consolidation",
         "setupNote": "10-day range 7.0% wide, 1.2% below the 20-day high",
@@ -380,7 +380,7 @@
         "riskPct": 5.35
       },
       "positional": {
-        "score": 60.18,
+        "score": 60.16,
         "grade": "C",
         "setup": null,
         "setupNote": "",
@@ -406,12 +406,12 @@
           "label": "Relative strength",
           "points": 13.72,
           "max": 15,
-          "note": "+10.5% vs Nifty, +11.7% vs Healthcare"
+          "note": "+10.5% vs Nifty, +11.9% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.3,
+          "points": 9.28,
           "max": 10,
           "note": "Healthcare +5.4% vs Nifty, 63% above 50-DMA; all checks pass"
         },
@@ -455,9 +455,9 @@
       "marketCapCr": 14333,
       "grade": "B",
       "close": 936.2,
-      "avgScore": 66.59,
+      "avgScore": 66.57,
       "swing": {
-        "score": 61.45,
+        "score": 61.43,
         "grade": "C",
         "setup": null,
         "setupNote": "",
@@ -466,7 +466,7 @@
         "riskPct": 6.85
       },
       "positional": {
-        "score": 71.72,
+        "score": 71.7,
         "grade": "B",
         "setup": "breakout",
         "setupNote": "Closed 2.13% above the 918 range high on 1.96× volume",
@@ -492,12 +492,12 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+20.9% vs Nifty, +22.1% vs Healthcare"
+          "note": "+20.9% vs Nifty, +22.3% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.3,
+          "points": 9.28,
           "max": 10,
           "note": "Healthcare +5.4% vs Nifty, 63% above 50-DMA; all checks pass"
         },
@@ -541,9 +541,9 @@
       "marketCapCr": 102353,
       "grade": "B",
       "close": 2309,
-      "avgScore": 65.83,
+      "avgScore": 65.77,
       "swing": {
-        "score": 71.39,
+        "score": 71.32,
         "grade": "B",
         "setup": "consolidation",
         "setupNote": "10-day range 5.8% wide, 0.9% below the 20-day high",
@@ -552,7 +552,7 @@
         "riskPct": 4.46
       },
       "positional": {
-        "score": 60.27,
+        "score": 60.21,
         "grade": "C",
         "setup": null,
         "setupNote": "",
@@ -578,12 +578,12 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+15.0% vs Nifty, +20.2% vs Technology"
+          "note": "+15.0% vs Nifty, +20.3% vs Technology"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.06,
+          "points": 3.99,
           "max": 10,
           "note": "Technology +3.3% vs Nifty, 40% above 50-DMA; weak: narrow sector breadth, sector index below 50-DMA"
         },
