@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T08:50:10.416Z",
-  "asOf": "2026-12-18",
+  "updatedAt": "2026-12-21T16:37:34.847Z",
+  "asOf": "2026-12-21",
   "lastReviewWeek": "2026-12-14",
   "rules": {
     "minMarketCapCr": 1000,
@@ -56,11 +56,11 @@
       "status": "active",
       "trigger": 676.97,
       "initialStop": 597.2,
-      "stop": 597.2,
+      "stop": 680.9,
       "riskPct": 11.78,
       "confidence": 62.6,
-      "lastDate": "2026-12-18",
-      "lastClose": 750.95,
+      "lastDate": "2026-12-21",
+      "lastClose": 767.05,
       "events": [
         {
           "date": "2026-11-13",
@@ -71,6 +71,11 @@
           "date": "2026-11-16",
           "type": "triggered",
           "note": "Bought at 680.9; stop 597.2, 1R = 83.7"
+        },
+        {
+          "date": "2026-12-21",
+          "type": "breakeven",
+          "note": "+1R reached: stop moved to entry 680.9"
         }
       ],
       "target": 747.31,
@@ -78,7 +83,7 @@
       "entryDate": "2026-11-16",
       "r": 83.7,
       "partialBooked": false,
-      "maxHigh": 750.95
+      "maxHigh": 786
     },
     {
       "id": "2026-11-09_RPEL",
@@ -97,8 +102,8 @@
       "stop": 1795.8,
       "riskPct": 10.11,
       "confidence": 55.08,
-      "lastDate": "2026-12-18",
-      "lastClose": 1908.9,
+      "lastDate": "2026-12-21",
+      "lastClose": 1846.6,
       "events": [
         {
           "date": "2026-11-13",
@@ -132,11 +137,11 @@
       "status": "active",
       "trigger": 11233.89,
       "initialStop": 9980,
-      "stop": 11304,
+      "stop": 11992,
       "riskPct": 11.16,
       "confidence": 45.99,
-      "lastDate": "2026-12-18",
-      "lastClose": 13348,
+      "lastDate": "2026-12-21",
+      "lastClose": 13025,
       "events": [
         {
           "date": "2026-11-13",
@@ -162,6 +167,11 @@
           "date": "2026-12-14",
           "type": "trail",
           "note": "Stop raised from 11233.89 to 11304 (lowest low of 3 weeks)"
+        },
+        {
+          "date": "2026-12-21",
+          "type": "trail",
+          "note": "Stop raised from 11304 to 11992 (lowest low of 3 weeks)"
         }
       ],
       "target": 12118.46,
@@ -278,8 +288,8 @@
       "riskPct": 8.74,
       "target": 894.5,
       "confidence": 63.96,
-      "lastDate": "2026-12-18",
-      "lastClose": 793.1,
+      "lastDate": "2026-12-21",
+      "lastClose": 786.95,
       "events": [
         {
           "date": "2026-11-20",
@@ -301,7 +311,7 @@
       "entryDate": "2026-11-30",
       "r": 61.93,
       "partialBooked": false,
-      "maxHigh": 798.45
+      "maxHigh": 805
     },
     {
       "id": "2026-11-16_LOTUSDEV",
@@ -356,8 +366,8 @@
       "riskPct": 7.65,
       "target": 6664.99,
       "confidence": 52.44,
-      "lastDate": "2026-12-18",
-      "lastClose": 6429,
+      "lastDate": "2026-12-21",
+      "lastClose": 6330,
       "events": [
         {
           "date": "2026-11-20",
@@ -394,8 +404,8 @@
       "riskPct": 10.67,
       "target": 519.89,
       "confidence": 64.69,
-      "lastDate": "2026-12-18",
-      "lastClose": 442.85,
+      "lastDate": "2026-12-21",
+      "lastClose": 431.7,
       "events": [
         {
           "date": "2026-11-27",
@@ -486,8 +496,8 @@
       "riskPct": 9.11,
       "target": 3128.74,
       "confidence": 54.79,
-      "lastDate": "2026-12-18",
-      "lastClose": 2540,
+      "lastDate": "2026-12-21",
+      "lastClose": 2510,
       "events": [
         {
           "date": "2026-11-27",
@@ -524,8 +534,8 @@
       "riskPct": 6.28,
       "target": 2272.45,
       "confidence": 69.88,
-      "lastDate": "2026-12-18",
-      "lastClose": 1929.4,
+      "lastDate": "2026-12-21",
+      "lastClose": 1939.2,
       "events": [
         {
           "date": "2026-12-04",
@@ -542,7 +552,7 @@
       "entryDate": "2026-12-07",
       "r": 120.11,
       "partialBooked": false,
-      "maxHigh": 1956.4
+      "maxHigh": 1978
     },
     {
       "id": "2026-12-07_AEROPLANE",
@@ -562,8 +572,8 @@
       "riskPct": 8.46,
       "target": 352.72,
       "confidence": 65.26,
-      "lastDate": "2026-12-18",
-      "lastClose": 289.49,
+      "lastDate": "2026-12-21",
+      "lastClose": 283.53,
       "events": [
         {
           "date": "2026-12-11",
@@ -649,8 +659,8 @@
       "riskPct": 11.12,
       "target": 1297.76,
       "confidence": 60.26,
-      "lastDate": "2026-12-18",
-      "lastClose": 958.3,
+      "lastDate": "2026-12-21",
+      "lastClose": 958.75,
       "events": [
         {
           "date": "2026-12-18",
