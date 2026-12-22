@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T16:36:58.307Z",
+  "generatedAt": "2026-12-22T16:53:57.156Z",
   "asOf": "2026-12-22",
-  "universeSize": 1739,
+  "universeSize": 1735,
   "stocks": [
     {
       "symbol": "JSWHL",
@@ -542,6 +542,26 @@
       "stop": 4127.8,
       "target": 4782.45,
       "score": 5.88
+    },
+    {
+      "symbol": "GERMAN",
+      "name": "German Green Steel and Power Limited",
+      "sector": "Basic Materials",
+      "marketCapCr": 814,
+      "suggestionDate": "2026-12-22",
+      "close": 108,
+      "change5Pct": 3.73,
+      "change20Pct": -1.84,
+      "rsi": 43.58,
+      "ema20": 107.06,
+      "ema50": 110.1,
+      "volumeRatio": 2.02,
+      "high20": 114,
+      "atr": 3.29,
+      "entry": 108,
+      "stop": 103.07,
+      "target": 122.8,
+      "score": 5.75
     },
     {
       "symbol": "BBL",
