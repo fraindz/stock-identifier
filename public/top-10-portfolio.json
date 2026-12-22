@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T16:53:31.246Z",
-  "asOf": "2026-12-21",
+  "updatedAt": "2026-12-22T16:37:13.779Z",
+  "asOf": "2026-12-22",
   "lastReviewWeek": "2026-12-14",
   "rules": {
     "minMarketCapCr": 1000,
@@ -59,8 +59,8 @@
       "stop": 680.9,
       "riskPct": 11.78,
       "confidence": 62.6,
-      "lastDate": "2026-12-21",
-      "lastClose": 767.05,
+      "lastDate": "2026-12-22",
+      "lastClose": 764,
       "events": [
         {
           "date": "2026-11-13",
@@ -96,14 +96,14 @@
       "reviewsWaiting": 0,
       "rankAtAdd": 7,
       "lastRank": 12,
-      "status": "active",
+      "status": "closed",
       "trigger": 1997.84,
       "initialStop": 1795.8,
       "stop": 1795.8,
       "riskPct": 10.11,
       "confidence": 55.08,
-      "lastDate": "2026-12-21",
-      "lastClose": 1846.6,
+      "lastDate": "2026-12-22",
+      "lastClose": 1736.2,
       "events": [
         {
           "date": "2026-11-13",
@@ -114,6 +114,11 @@
           "date": "2026-11-17",
           "type": "triggered",
           "note": "Bought at 1997.84; stop 1795.8, 1R = 202.04"
+        },
+        {
+          "date": "2026-12-22",
+          "type": "closed",
+          "note": "Stop hit: exit 1795.8 (-1R)"
         }
       ],
       "target": 2603.96,
@@ -121,7 +126,13 @@
       "entryDate": "2026-11-17",
       "r": 202.04,
       "partialBooked": false,
-      "maxHigh": 2176.7
+      "maxHigh": 2176.7,
+      "closedDate": "2026-12-22",
+      "exitPrice": 1795.8,
+      "exitReason": "stop",
+      "rMultiple": -1,
+      "daysHeld": 35,
+      "mfeR": 0.89
     },
     {
       "id": "2026-11-09_CRAFTSMAN",
@@ -140,8 +151,8 @@
       "stop": 11992,
       "riskPct": 11.16,
       "confidence": 45.99,
-      "lastDate": "2026-12-21",
-      "lastClose": 13025,
+      "lastDate": "2026-12-22",
+      "lastClose": 13170,
       "events": [
         {
           "date": "2026-11-13",
@@ -288,8 +299,8 @@
       "riskPct": 8.74,
       "target": 894.5,
       "confidence": 63.96,
-      "lastDate": "2026-12-21",
-      "lastClose": 786.95,
+      "lastDate": "2026-12-22",
+      "lastClose": 778.9,
       "events": [
         {
           "date": "2026-11-20",
@@ -366,8 +377,8 @@
       "riskPct": 7.65,
       "target": 6664.99,
       "confidence": 52.44,
-      "lastDate": "2026-12-21",
-      "lastClose": 6330,
+      "lastDate": "2026-12-22",
+      "lastClose": 6325,
       "events": [
         {
           "date": "2026-11-20",
@@ -404,8 +415,8 @@
       "riskPct": 10.67,
       "target": 519.89,
       "confidence": 64.69,
-      "lastDate": "2026-12-21",
-      "lastClose": 431.7,
+      "lastDate": "2026-12-22",
+      "lastClose": 402.9,
       "events": [
         {
           "date": "2026-11-27",
@@ -496,8 +507,8 @@
       "riskPct": 9.11,
       "target": 3128.74,
       "confidence": 54.79,
-      "lastDate": "2026-12-21",
-      "lastClose": 2510,
+      "lastDate": "2026-12-22",
+      "lastClose": 2487.9,
       "events": [
         {
           "date": "2026-11-27",
@@ -534,8 +545,8 @@
       "riskPct": 6.28,
       "target": 2272.45,
       "confidence": 69.88,
-      "lastDate": "2026-12-21",
-      "lastClose": 1939.2,
+      "lastDate": "2026-12-22",
+      "lastClose": 1962.1,
       "events": [
         {
           "date": "2026-12-04",
@@ -565,15 +576,15 @@
       "reviewsWaiting": 0,
       "rankAtAdd": 4,
       "lastRank": 8,
-      "status": "active",
+      "status": "closed",
       "trigger": 281.35,
       "initialStop": 257.56,
       "stop": 257.56,
       "riskPct": 8.46,
       "target": 352.72,
       "confidence": 65.26,
-      "lastDate": "2026-12-21",
-      "lastClose": 283.53,
+      "lastDate": "2026-12-22",
+      "lastClose": 264.81,
       "events": [
         {
           "date": "2026-12-11",
@@ -584,13 +595,24 @@
           "date": "2026-12-17",
           "type": "triggered",
           "note": "Bought at 281.35; stop 257.56, 1R = 23.79"
+        },
+        {
+          "date": "2026-12-22",
+          "type": "closed",
+          "note": "Stop hit: exit 257.56 (-1R)"
         }
       ],
       "entry": 281.35,
       "entryDate": "2026-12-17",
       "r": 23.79,
       "partialBooked": false,
-      "maxHigh": 293.99
+      "maxHigh": 293.99,
+      "closedDate": "2026-12-22",
+      "exitPrice": 257.56,
+      "exitReason": "stop",
+      "rMultiple": -1,
+      "daysHeld": 5,
+      "mfeR": 0.53
     },
     {
       "id": "2026-12-07_TECHM",
@@ -659,8 +681,8 @@
       "riskPct": 11.12,
       "target": 1297.76,
       "confidence": 60.26,
-      "lastDate": "2026-12-21",
-      "lastClose": 958.75,
+      "lastDate": "2026-12-22",
+      "lastClose": 908.9,
       "events": [
         {
           "date": "2026-12-18",
