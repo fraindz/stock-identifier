@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T16:37:07.877Z",
+  "generatedAt": "2026-12-23T16:53:04.626Z",
   "asOf": "2026-12-23",
-  "universeSize": 1735,
+  "universeSize": 1732,
   "stocks": [
     {
       "symbol": "KITEX",
@@ -464,26 +464,6 @@
       "score": 11.92
     },
     {
-      "symbol": "MCX",
-      "name": "Multi Commodity Exchange of India Limited",
-      "sector": "Financial Services",
-      "marketCapCr": 101678,
-      "suggestionDate": "2026-12-23",
-      "close": 3995,
-      "change5Pct": 1.01,
-      "change20Pct": 12.06,
-      "rsi": 44.89,
-      "ema20": 3971.87,
-      "ema50": 3735.86,
-      "volumeRatio": 0.62,
-      "high20": 4178.9,
-      "atr": 124.76,
-      "entry": 3995,
-      "stop": 3807.86,
-      "target": 4220.69,
-      "score": 11.48
-    },
-    {
       "symbol": "DBOL",
       "name": "Dhampur Bio Organics Limited",
       "sector": "Consumer Defensive",
@@ -502,6 +482,26 @@
       "stop": 145.54,
       "target": 168.17,
       "score": 10.85
+    },
+    {
+      "symbol": "AONESTEELS",
+      "name": "A-One Steels India Limited",
+      "sector": "Basic Materials",
+      "marketCapCr": 4013,
+      "suggestionDate": "2026-12-23",
+      "close": 519.6,
+      "change5Pct": -8.79,
+      "change20Pct": 12.58,
+      "rsi": 45.77,
+      "ema20": 528.88,
+      "ema50": 484.78,
+      "volumeRatio": 1.14,
+      "high20": 582.7,
+      "atr": 23.65,
+      "entry": 519.6,
+      "stop": 484.12,
+      "target": 588.53,
+      "score": 10.83
     },
     {
       "symbol": "AEROENTER",
@@ -3702,6 +3702,26 @@
       "stop": 221.36,
       "target": 259.49,
       "score": -1.82
+    },
+    {
+      "symbol": "TIMEX",
+      "name": "Timex Group India Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 7236,
+      "suggestionDate": "2026-12-23",
+      "close": 716.8,
+      "change5Pct": -2.13,
+      "change20Pct": 0.26,
+      "rsi": 44.19,
+      "ema20": 735.77,
+      "ema50": 716.72,
+      "volumeRatio": 2.26,
+      "high20": 808.2,
+      "atr": 37.59,
+      "entry": 716.8,
+      "stop": 660.42,
+      "target": 816.28,
+      "score": -2.32
     }
   ]
 }
