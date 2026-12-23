@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T16:54:14.061Z",
-  "asOf": "2026-12-22",
+  "updatedAt": "2026-12-23T16:37:23.137Z",
+  "asOf": "2026-12-23",
   "lastReviewWeek": "2026-12-14",
   "rules": {
     "minMarketCapCr": 1000,
@@ -59,8 +59,8 @@
       "stop": 680.9,
       "riskPct": 11.78,
       "confidence": 62.6,
-      "lastDate": "2026-12-22",
-      "lastClose": 764,
+      "lastDate": "2026-12-23",
+      "lastClose": 749.9,
       "events": [
         {
           "date": "2026-11-13",
@@ -151,8 +151,8 @@
       "stop": 11992,
       "riskPct": 11.16,
       "confidence": 45.99,
-      "lastDate": "2026-12-22",
-      "lastClose": 13170,
+      "lastDate": "2026-12-23",
+      "lastClose": 13280,
       "events": [
         {
           "date": "2026-11-13",
@@ -299,8 +299,8 @@
       "riskPct": 8.74,
       "target": 894.5,
       "confidence": 63.96,
-      "lastDate": "2026-12-22",
-      "lastClose": 778.9,
+      "lastDate": "2026-12-23",
+      "lastClose": 764.35,
       "events": [
         {
           "date": "2026-11-20",
@@ -377,8 +377,8 @@
       "riskPct": 7.65,
       "target": 6664.99,
       "confidence": 52.44,
-      "lastDate": "2026-12-22",
-      "lastClose": 6325,
+      "lastDate": "2026-12-23",
+      "lastClose": 6230,
       "events": [
         {
           "date": "2026-11-20",
@@ -408,15 +408,15 @@
       "reviewsWaiting": 0,
       "rankAtAdd": 2,
       "lastRank": 5,
-      "status": "active",
+      "status": "closed",
       "trigger": 393.86,
       "initialStop": 351.85,
       "stop": 393.86,
       "riskPct": 10.67,
       "target": 519.89,
       "confidence": 64.69,
-      "lastDate": "2026-12-22",
-      "lastClose": 402.9,
+      "lastDate": "2026-12-23",
+      "lastClose": 408.25,
       "events": [
         {
           "date": "2026-11-27",
@@ -432,13 +432,24 @@
           "date": "2026-12-02",
           "type": "breakeven",
           "note": "+1R reached: stop moved to entry 393.86"
+        },
+        {
+          "date": "2026-12-23",
+          "type": "closed",
+          "note": "Trailing stop hit: exit 393.86 (+0R)"
         }
       ],
       "entry": 393.86,
       "entryDate": "2026-11-30",
       "r": 42.01,
       "partialBooked": false,
-      "maxHigh": 475
+      "maxHigh": 475,
+      "closedDate": "2026-12-23",
+      "exitPrice": 393.86,
+      "exitReason": "trail",
+      "rMultiple": 0,
+      "daysHeld": 23,
+      "mfeR": 1.93
     },
     {
       "id": "2026-11-23_PTCIL",
@@ -507,8 +518,8 @@
       "riskPct": 9.11,
       "target": 3128.74,
       "confidence": 54.79,
-      "lastDate": "2026-12-22",
-      "lastClose": 2487.9,
+      "lastDate": "2026-12-23",
+      "lastClose": 2502,
       "events": [
         {
           "date": "2026-11-27",
@@ -545,8 +556,8 @@
       "riskPct": 6.28,
       "target": 2272.45,
       "confidence": 69.88,
-      "lastDate": "2026-12-22",
-      "lastClose": 1962.1,
+      "lastDate": "2026-12-23",
+      "lastClose": 1938,
       "events": [
         {
           "date": "2026-12-04",
@@ -681,8 +692,8 @@
       "riskPct": 11.12,
       "target": 1297.76,
       "confidence": 60.26,
-      "lastDate": "2026-12-22",
-      "lastClose": 908.9,
+      "lastDate": "2026-12-23",
+      "lastClose": 911.25,
       "events": [
         {
           "date": "2026-12-18",
