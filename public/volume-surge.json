@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T16:53:08.520Z",
+  "generatedAt": "2026-12-25T16:37:25.501Z",
   "asOf": "2026-12-24",
-  "universeSize": 1731,
+  "universeSize": 1733,
   "stocks": [
     {
       "symbol": "TRUALT",
@@ -204,6 +204,26 @@
       "score": 15.13
     },
     {
+      "symbol": "WESTLIFE",
+      "name": "Westlife Foodworld Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 8888,
+      "suggestionDate": "2026-12-24",
+      "close": 572.6,
+      "change5Pct": -3.29,
+      "change20Pct": -8.22,
+      "rsi": 37.74,
+      "ema20": 602.95,
+      "ema50": 606.9,
+      "volumeRatio": 14.76,
+      "high20": 654,
+      "atr": 23.78,
+      "entry": 572.6,
+      "stop": 536.93,
+      "target": 679.6,
+      "score": 14.76
+    },
+    {
       "symbol": "VINATIORGA",
       "name": "Vinati Organics Limited",
       "sector": "Basic Materials",
@@ -315,13 +335,13 @@
       "rsi": 44.9,
       "ema20": 23.96,
       "ema50": 24.91,
-      "volumeRatio": 7.24,
+      "volumeRatio": 7.25,
       "high20": 25.24,
       "atr": 0.79,
       "entry": 24.4,
       "stop": 23.21,
       "target": 27.96,
-      "score": 11.42
+      "score": 11.43
     },
     {
       "symbol": "INOXWIND",
@@ -382,6 +402,26 @@
       "stop": 1112.63,
       "target": 1348.51,
       "score": 8.96
+    },
+    {
+      "symbol": "SYMBIOTEC",
+      "name": "SYMBIOTEC PHARMALAB LTD",
+      "sector": "Healthcare",
+      "marketCapCr": 11681,
+      "suggestionDate": "2026-12-24",
+      "close": 1817.9,
+      "change5Pct": 4.94,
+      "change20Pct": 19.43,
+      "rsi": 75.12,
+      "ema20": 1644.39,
+      "ema50": 1505.13,
+      "volumeRatio": 3.19,
+      "high20": 1832.9,
+      "atr": 82.75,
+      "entry": 1817.9,
+      "stop": 1693.78,
+      "target": 2190.27,
+      "score": 8.13
     },
     {
       "symbol": "TNPL",
@@ -494,7 +534,7 @@
       "change20Pct": 6.97,
       "rsi": 71.32,
       "ema20": 1038.49,
-      "ema50": 1044.89,
+      "ema50": 1044.88,
       "volumeRatio": 2.03,
       "high20": 1088.9,
       "atr": 31.39,
@@ -515,13 +555,13 @@
       "rsi": 39.92,
       "ema20": 568.72,
       "ema50": 564.64,
-      "volumeRatio": 2.02,
+      "volumeRatio": 2,
       "high20": 621,
       "atr": 17.5,
       "entry": 572,
       "stop": 545.75,
       "target": 632.06,
-      "score": 4.67
+      "score": 4.65
     },
     {
       "symbol": "UNITDSPR",
@@ -535,13 +575,13 @@
       "rsi": 21.03,
       "ema20": 1418.03,
       "ema50": 1417.47,
-      "volumeRatio": 4.21,
+      "volumeRatio": 4.2,
       "high20": 1502.2,
       "atr": 40.76,
       "entry": 1335.8,
       "stop": 1274.65,
       "target": 1519.24,
-      "score": 4.21
+      "score": 4.2
     },
     {
       "symbol": "INDPRUD",
@@ -595,13 +635,13 @@
       "rsi": 36.17,
       "ema20": 207.7,
       "ema50": 200.5,
-      "volumeRatio": 2.27,
+      "volumeRatio": 2.29,
       "high20": 221.95,
       "atr": 7.32,
       "entry": 203.34,
       "stop": 192.36,
       "target": 236.28,
-      "score": 2.27
+      "score": 2.29
     },
     {
       "symbol": "J&KBANK",

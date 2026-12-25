@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T16:53:08.519Z",
+  "generatedAt": "2026-12-25T16:37:25.501Z",
   "asOf": "2026-12-24",
-  "universeSize": 1731,
+  "universeSize": 1733,
   "stocks": [
     {
       "symbol": "JUBLINGREA",
@@ -244,6 +244,26 @@
       "score": 102.61
     },
     {
+      "symbol": "SYMBIOTEC",
+      "name": "SYMBIOTEC PHARMALAB LTD",
+      "sector": "Healthcare",
+      "marketCapCr": 11681,
+      "suggestionDate": "2026-12-24",
+      "close": 1817.9,
+      "change5Pct": 4.94,
+      "change20Pct": 19.43,
+      "rsi": 75.12,
+      "ema20": 1644.39,
+      "ema50": 1505.13,
+      "volumeRatio": 3.19,
+      "high20": 1832.9,
+      "atr": 82.75,
+      "entry": 1817.9,
+      "stop": 1693.78,
+      "target": 2190.27,
+      "score": 102.37
+    },
+    {
       "symbol": "TRUALT",
       "name": "TruAlt Bioenergy Limited",
       "sector": "Energy",
@@ -454,7 +474,7 @@
       "change20Pct": 6.97,
       "rsi": 71.32,
       "ema20": 1038.49,
-      "ema50": 1044.89,
+      "ema50": 1044.88,
       "volumeRatio": 2.03,
       "high20": 1088.9,
       "atr": 31.39,
@@ -495,13 +515,13 @@
       "rsi": 70.69,
       "ema20": 311.06,
       "ema50": 299.35,
-      "volumeRatio": 3.45,
+      "volumeRatio": 3.46,
       "high20": 342.8,
       "atr": 12.66,
       "entry": 333.65,
       "stop": 314.66,
       "target": 346.23,
-      "score": 100.78
+      "score": 100.79
     },
     {
       "symbol": "SWELECTES",
@@ -715,13 +735,13 @@
       "rsi": 73.28,
       "ema20": 973.16,
       "ema50": 948.43,
-      "volumeRatio": 1.53,
+      "volumeRatio": 1.52,
       "high20": 1029.65,
       "atr": 28.74,
       "entry": 1015.2,
       "stop": 972.1,
       "target": 1088.63,
-      "score": 100.13
+      "score": 100.12
     },
     {
       "symbol": "LUMAXIND",
@@ -1055,13 +1075,13 @@
       "rsi": 61.44,
       "ema20": 2026.19,
       "ema50": 1964.76,
-      "volumeRatio": 1.87,
+      "volumeRatio": 1.85,
       "high20": 2141.6,
       "atr": 73.16,
       "entry": 2072.2,
       "stop": 1962.46,
       "target": 2401.41,
-      "score": 98.63
+      "score": 98.61
     },
     {
       "symbol": "CARERATING",
@@ -1095,13 +1115,13 @@
       "rsi": 64.7,
       "ema20": 873.13,
       "ema50": 846.72,
-      "volumeRatio": 1.09,
+      "volumeRatio": 1.08,
       "high20": 931.95,
       "atr": 24.78,
       "entry": 907.6,
       "stop": 870.43,
       "target": 1019.1,
-      "score": 98.48
+      "score": 98.47
     },
     {
       "symbol": "RPSGVENT",
@@ -1244,26 +1264,6 @@
       "score": 97.66
     },
     {
-      "symbol": "GRASIM",
-      "name": "Grasim Industries Limited",
-      "sector": "Basic Materials",
-      "marketCapCr": 211857,
-      "suggestionDate": "2026-12-24",
-      "close": 3123.4,
-      "change5Pct": 0.5,
-      "change20Pct": -1.75,
-      "rsi": 61.65,
-      "ema20": 3112.7,
-      "ema50": 3101.46,
-      "volumeRatio": 1.21,
-      "high20": 3239,
-      "atr": 68.66,
-      "entry": 3123.4,
-      "stop": 3020.4,
-      "target": 3432.39,
-      "score": 97.64
-    },
-    {
       "symbol": "RENTOMOJO",
       "name": "RENTOMOJO LIMITED",
       "sector": "Industrials",
@@ -1284,6 +1284,26 @@
       "score": 97.63
     },
     {
+      "symbol": "GRASIM",
+      "name": "Grasim Industries Limited",
+      "sector": "Basic Materials",
+      "marketCapCr": 211857,
+      "suggestionDate": "2026-12-24",
+      "close": 3123.4,
+      "change5Pct": 0.5,
+      "change20Pct": -1.75,
+      "rsi": 61.65,
+      "ema20": 3112.7,
+      "ema50": 3101.46,
+      "volumeRatio": 1.19,
+      "high20": 3239,
+      "atr": 68.66,
+      "entry": 3123.4,
+      "stop": 3020.4,
+      "target": 3432.39,
+      "score": 97.62
+    },
+    {
       "symbol": "PACEDIGITK",
       "name": "Pace Digitek Limited",
       "sector": "Technology",
@@ -1295,13 +1315,13 @@
       "rsi": 55.14,
       "ema20": 167.64,
       "ema50": 166.12,
-      "volumeRatio": 2.27,
+      "volumeRatio": 2.28,
       "high20": 176.9,
       "atr": 6.25,
       "entry": 168.48,
       "stop": 159.1,
       "target": 196.6,
-      "score": 97.51
+      "score": 97.52
     },
     {
       "symbol": "LMW",
@@ -1314,7 +1334,7 @@
       "change20Pct": 9.6,
       "rsi": 56.16,
       "ema20": 18275.23,
-      "ema50": 17757.73,
+      "ema50": 17757.72,
       "volumeRatio": 1.73,
       "high20": 19475,
       "atr": 575.86,
@@ -1355,13 +1375,13 @@
       "rsi": 42.98,
       "ema20": 417.13,
       "ema50": 407.39,
-      "volumeRatio": 1.45,
+      "volumeRatio": 1.44,
       "high20": 430.85,
       "atr": 9.4,
       "entry": 412.4,
       "stop": 398.31,
       "target": 454.68,
-      "score": 97.17
+      "score": 97.16
     },
     {
       "symbol": "JAYNECOIND",
@@ -1395,13 +1415,13 @@
       "rsi": 52.22,
       "ema20": 1087.64,
       "ema50": 1037.84,
-      "volumeRatio": 1.1,
+      "volumeRatio": 1.08,
       "high20": 1142.9,
       "atr": 29.31,
       "entry": 1095.2,
       "stop": 1051.23,
       "target": 1179.58,
-      "score": 96.93
+      "score": 96.91
     },
     {
       "symbol": "HEXATRADEX",
@@ -1475,33 +1495,13 @@
       "rsi": 52.07,
       "ema20": 871.48,
       "ema50": 815.54,
-      "volumeRatio": 1.05,
+      "volumeRatio": 1.08,
       "high20": 921.95,
       "atr": 32.33,
       "entry": 878.8,
       "stop": 830.3,
       "target": 931.17,
-      "score": 96.37
-    },
-    {
-      "symbol": "ITC",
-      "name": "ITC Limited",
-      "sector": "Consumer Defensive",
-      "marketCapCr": 371603,
-      "suggestionDate": "2026-12-24",
-      "close": 296.5,
-      "change5Pct": -2.6,
-      "change20Pct": -3.42,
-      "rsi": 42.71,
-      "ema20": 300.09,
-      "ema50": 291.63,
-      "volumeRatio": 1,
-      "high20": 310.9,
-      "atr": 5.82,
-      "entry": 296.5,
-      "stop": 287.77,
-      "target": 322.68,
-      "score": 96.37
+      "score": 96.4
     },
     {
       "symbol": "GLAND",

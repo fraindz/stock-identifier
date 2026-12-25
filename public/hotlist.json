@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:53:35.592Z",
+  "generatedAt": "2026-12-25T16:37:39.271Z",
   "asOf": "2026-12-24",
   "regime": {
     "regime": "caution",
@@ -8,7 +8,7 @@
     "niftyVs50Pct": 2.16,
     "niftyVs200Pct": 5.26,
     "sma50Rising": true,
-    "breadthPct": 36.57,
+    "breadthPct": 36.58,
     "note": "Mixed market: 5 points deducted from every score"
   },
   "rules": {
@@ -19,15 +19,101 @@
   "stocks": [
     {
       "rank": 1,
+      "symbol": "DIVISLAB",
+      "name": "Divi's Laboratories Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 343224,
+      "grade": "B",
+      "close": 12929,
+      "avgScore": 72.57,
+      "swing": {
+        "score": 79.57,
+        "grade": "B",
+        "setup": "consolidation",
+        "setupNote": "10-day range 5.7% wide, 0.9% below the 20-day high",
+        "trigger": 13066.08,
+        "stop": 12594.9,
+        "riskPct": 3.61
+      },
+      "positional": {
+        "score": 65.57,
+        "grade": "C",
+        "setup": null,
+        "setupNote": "",
+        "trigger": 13104.19,
+        "stop": 11525.79,
+        "riskPct": 12.04
+      },
+      "trigger": 13066.08,
+      "stop": 12594.9,
+      "riskPct": 3.61,
+      "target": 14479.62,
+      "rr": 3,
+      "swingComponents": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 20,
+          "max": 20,
+          "note": "92% of 26 weeks above 10w; all checks pass"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 15,
+          "max": 15,
+          "note": "+19.3% vs Nifty, +19.4% vs Healthcare"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 9.79,
+          "max": 10,
+          "note": "Healthcare +6.9% vs Nifty, 68% above 50-DMA; all checks pass"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 18.43,
+          "max": 25,
+          "note": "consolidation: 10-day range 5.7% wide, 0.9% below the 20-day high"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 7.47,
+          "max": 15,
+          "note": "up-day volume 1.0×, up/down 1.67, delivery 56% vs 59% avg; weak: up-day volume 1.0×, delivery 56%"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 5,
+          "max": 5,
+          "note": "sales growth +35%, earnings growth +64%, ROE 20%, op. margin 34%, D/E 0.00"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 8.88,
+          "max": 10,
+          "note": "3.6% risk, 3.0R to blue-sky 3R target; all checks pass"
+        }
+      ],
+      "firstSeen": "2026-12-17",
+      "daysListed": 6
+    },
+    {
+      "rank": 2,
       "symbol": "AUROPHARMA",
       "name": "Aurobindo Pharma Limited",
       "sector": "Healthcare",
       "marketCapCr": 110962,
       "grade": "B",
       "close": 1928.5,
-      "avgScore": 72.7,
+      "avgScore": 72.56,
       "swing": {
-        "score": 71.89,
+        "score": 71.73,
         "grade": "B",
         "setup": "consolidation",
         "setupNote": "10-day range 6.3% wide, 2.6% below the 20-day high, NR7",
@@ -36,7 +122,7 @@
         "riskPct": 5.16
       },
       "positional": {
-        "score": 73.51,
+        "score": 73.39,
         "grade": "B",
         "setup": "base",
         "setupNote": "6-week base, 10.03% deep, closing near its high",
@@ -60,16 +146,16 @@
         {
           "key": "rs",
           "label": "Relative strength",
-          "points": 9.11,
+          "points": 8.93,
           "max": 15,
-          "note": "+6.1% vs Nifty, +6.4% vs Healthcare"
+          "note": "+6.1% vs Nifty, +6.1% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.77,
+          "points": 9.79,
           "max": 10,
-          "note": "Healthcare +6.8% vs Nifty, 68% above 50-DMA; all checks pass"
+          "note": "Healthcare +6.9% vs Nifty, 68% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
@@ -102,92 +188,6 @@
       ],
       "firstSeen": "2026-12-18",
       "daysListed": 5
-    },
-    {
-      "rank": 2,
-      "symbol": "DIVISLAB",
-      "name": "Divi's Laboratories Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 343224,
-      "grade": "B",
-      "close": 12929,
-      "avgScore": 72.55,
-      "swing": {
-        "score": 79.55,
-        "grade": "B",
-        "setup": "consolidation",
-        "setupNote": "10-day range 5.7% wide, 0.9% below the 20-day high",
-        "trigger": 13066.08,
-        "stop": 12594.9,
-        "riskPct": 3.61
-      },
-      "positional": {
-        "score": 65.55,
-        "grade": "C",
-        "setup": null,
-        "setupNote": "",
-        "trigger": 13104.19,
-        "stop": 11525.79,
-        "riskPct": 12.04
-      },
-      "trigger": 13066.08,
-      "stop": 12594.9,
-      "riskPct": 3.61,
-      "target": 14479.62,
-      "rr": 3,
-      "swingComponents": [
-        {
-          "key": "trend",
-          "label": "Trend strength",
-          "points": 20,
-          "max": 20,
-          "note": "92% of 26 weeks above 10w; all checks pass"
-        },
-        {
-          "key": "rs",
-          "label": "Relative strength",
-          "points": 15,
-          "max": 15,
-          "note": "+19.3% vs Nifty, +19.6% vs Healthcare"
-        },
-        {
-          "key": "sector",
-          "label": "Sector strength",
-          "points": 9.77,
-          "max": 10,
-          "note": "Healthcare +6.8% vs Nifty, 68% above 50-DMA; all checks pass"
-        },
-        {
-          "key": "setup",
-          "label": "Setup quality",
-          "points": 18.43,
-          "max": 25,
-          "note": "consolidation: 10-day range 5.7% wide, 0.9% below the 20-day high"
-        },
-        {
-          "key": "volume",
-          "label": "Volume confirmation",
-          "points": 7.47,
-          "max": 15,
-          "note": "up-day volume 1.0×, up/down 1.68, delivery 56% vs 59% avg; weak: up-day volume 1.0×, delivery 56%"
-        },
-        {
-          "key": "fundamentals",
-          "label": "Fundamental health",
-          "points": 5,
-          "max": 5,
-          "note": "sales growth +35%, earnings growth +64%, ROE 20%, op. margin 34%, D/E 0.00"
-        },
-        {
-          "key": "riskReward",
-          "label": "Risk/reward",
-          "points": 8.88,
-          "max": 10,
-          "note": "3.6% risk, 3.0R to blue-sky 3R target; all checks pass"
-        }
-      ],
-      "firstSeen": "2026-12-17",
-      "daysListed": 6
     },
     {
       "rank": 3,
@@ -283,9 +283,9 @@
       "marketCapCr": 16836,
       "grade": "B",
       "close": 1490.6,
-      "avgScore": 69.27,
+      "avgScore": 69.29,
       "swing": {
-        "score": 77.6,
+        "score": 77.62,
         "grade": "B",
         "setup": "pullback",
         "setupNote": "Within 1.9% of the rising 20 EMA, RSI 51",
@@ -294,7 +294,7 @@
         "riskPct": 3.2
       },
       "positional": {
-        "score": 60.94,
+        "score": 60.96,
         "grade": "C",
         "setup": null,
         "setupNote": "",
@@ -320,14 +320,14 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+17.7% vs Nifty, +18.1% vs Healthcare"
+          "note": "+17.7% vs Nifty, +17.8% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.77,
+          "points": 9.79,
           "max": 10,
-          "note": "Healthcare +6.8% vs Nifty, 68% above 50-DMA; all checks pass"
+          "note": "Healthcare +6.9% vs Nifty, 68% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
@@ -369,9 +369,9 @@
       "marketCapCr": 116076,
       "grade": "B",
       "close": 2810,
-      "avgScore": 67.69,
+      "avgScore": 67.55,
       "swing": {
-        "score": 72.25,
+        "score": 72.1,
         "grade": "B",
         "setup": "consolidation",
         "setupNote": "10-day range 5.0% wide, 1.9% below the 20-day high",
@@ -380,7 +380,7 @@
         "riskPct": 2.95
       },
       "positional": {
-        "score": 63.12,
+        "score": 62.99,
         "grade": "C",
         "setup": "base",
         "setupNote": "6-week base, 10.86% deep, closing near its high",
@@ -404,16 +404,16 @@
         {
           "key": "rs",
           "label": "Relative strength",
-          "points": 8.42,
+          "points": 8.25,
           "max": 15,
-          "note": "+5.6% vs Nifty, +6.0% vs Healthcare"
+          "note": "+5.6% vs Nifty, +5.7% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.77,
+          "points": 9.79,
           "max": 10,
-          "note": "Healthcare +6.8% vs Nifty, 68% above 50-DMA; all checks pass"
+          "note": "Healthcare +6.9% vs Nifty, 68% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
@@ -455,9 +455,9 @@
       "marketCapCr": 14710,
       "grade": "B",
       "close": 960.8,
-      "avgScore": 67.11,
+      "avgScore": 67.13,
       "swing": {
-        "score": 61.57,
+        "score": 61.59,
         "grade": "C",
         "setup": null,
         "setupNote": "",
@@ -466,7 +466,7 @@
         "riskPct": 6.34
       },
       "positional": {
-        "score": 72.65,
+        "score": 72.67,
         "grade": "B",
         "setup": "breakout",
         "setupNote": "Closed 2.13% above the 918 range high on 1.96× volume",
@@ -492,14 +492,14 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+21.1% vs Nifty, +21.4% vs Healthcare"
+          "note": "+21.1% vs Nifty, +21.1% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.77,
+          "points": 9.79,
           "max": 10,
-          "note": "Healthcare +6.8% vs Nifty, 68% above 50-DMA; all checks pass"
+          "note": "Healthcare +6.9% vs Nifty, 68% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
@@ -541,9 +541,9 @@
       "marketCapCr": 23116,
       "grade": "B",
       "close": 1176,
-      "avgScore": 66.93,
+      "avgScore": 66.94,
       "swing": {
-        "score": 60.48,
+        "score": 60.5,
         "grade": "C",
         "setup": null,
         "setupNote": "",
@@ -552,7 +552,7 @@
         "riskPct": 7.16
       },
       "positional": {
-        "score": 73.37,
+        "score": 73.39,
         "grade": "B",
         "setup": "breakout",
         "setupNote": "Closed 4.28% above the 1075 range high on 3.71× volume",
@@ -578,14 +578,14 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+22.3% vs Nifty, +22.7% vs Healthcare"
+          "note": "+22.3% vs Nifty, +22.4% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.77,
+          "points": 9.79,
           "max": 10,
-          "note": "Healthcare +6.8% vs Nifty, 68% above 50-DMA; all checks pass"
+          "note": "Healthcare +6.9% vs Nifty, 68% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
@@ -629,7 +629,7 @@
       "close": 712.3,
       "avgScore": 66.76,
       "swing": {
-        "score": 62.77,
+        "score": 62.79,
         "grade": "C",
         "setup": "pullback",
         "setupNote": "Within 0.7% of the rising 20 EMA, RSI 44",
@@ -638,7 +638,7 @@
         "riskPct": 3.25
       },
       "positional": {
-        "score": 70.74,
+        "score": 70.72,
         "grade": "B",
         "setup": "pullback",
         "setupNote": "34.15% pullback of a 34.74% rally, turned up last week",
@@ -664,14 +664,14 @@
           "label": "Relative strength",
           "points": 0,
           "max": 15,
-          "note": "-1.4% vs Nifty, -1.1% vs Healthcare"
+          "note": "-1.4% vs Nifty, -1.4% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.77,
+          "points": 9.79,
           "max": 10,
-          "note": "Healthcare +6.8% vs Nifty, 68% above 50-DMA; all checks pass"
+          "note": "Healthcare +6.9% vs Nifty, 68% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
