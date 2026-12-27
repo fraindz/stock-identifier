@@ -7,6 +7,12 @@
 //   updateTrades() apply each day's bars: Watch → Active (or Expired) → Closed
 //   cancelStale()  cancel Watch signals whose stock fell below grade C or left the list
 //   summarize()    trigger rate, win rate and average R per mode and grade
+//
+// Rule versions (stored on each trade as `rules`, set when it triggers):
+//   1  bought when a day's high touched the trigger; half at +2R, rest trailed
+//   2  bought at the close of the first day that closes above the trigger; in a caution
+//      (or risk-off) market the whole position is sold at +cautionTargetR instead
+// Trades entered under version 1 keep their original rules.
 import { avg, mondayOf, round, sma, type Day, type Week } from './indicators'
 import type { ComponentKey, Mode as QualityMode, QualityStock, Regime } from './quality'
 
@@ -15,7 +21,10 @@ export type Mode = QualityMode | 'hotlist'
 export const MODES: Mode[] = ['swing', 'positional', 'hotlist']
 
 export const TRACKER_RULES = {
+  version: 2,
   grades: ['A', 'B'] as const,
+  cautionTargetR: 1.7, // version 2: full exit here when the signal came in a caution or risk-off market
+  breakevenBandR: 0.05, // results within ±this are counted as breakeven, not wins or losses
   breakevenR: 1, // stop moves to entry once the high reaches +1R
   partialR: 2, // half is booked at +2R; the rest trails
   swing: {
@@ -36,7 +45,7 @@ export const TRACKER_RULES = {
 }
 
 export type TradeStatus = 'watch' | 'active' | 'closed' | 'expired' | 'cancelled'
-export type TradeExit = 'stop' | 'trail' | 'time' | 'max-hold' | 'thesis'
+export type TradeExit = 'stop' | 'trail' | 'time' | 'max-hold' | 'thesis' | 'target'
 
 export type TrackedTrade = {
   id: string
@@ -60,7 +69,8 @@ export type TrackedTrade = {
   cancelReason?: string
   entryDate?: string
   entry?: number
-  entryGapPct?: number // entry vs trigger (gap-ups enter above it)
+  entryGapPct?: number // entry vs trigger (version 1: gap-ups; version 2: how far the close was above it)
+  rules?: number // rule version the trade was entered under; missing = 1
   r?: number
   partialBooked?: boolean
   maxHigh?: number
@@ -118,6 +128,14 @@ export function addSignals(tracker: Tracker, mode: Mode, stocks: Signal[], asOf:
   return added
 }
 
+// Version 2 trades signalled outside a risk-on market take the whole position off at this R.
+export const targetROf = (t: Pick<TrackedTrade, 'rules' | 'regime'>) =>
+  (t.rules ?? 1) >= 2 && t.regime !== 'risk-on' ? TRACKER_RULES.cautionTargetR : null
+
+export type Outcome = 'win' | 'breakeven' | 'loss'
+export const outcomeOf = (r: number): Outcome =>
+  r > TRACKER_RULES.breakevenBandR ? 'win' : r < -TRACKER_RULES.breakevenBandR ? 'loss' : 'breakeven'
+
 const rOf = (t: TrackedTrade, price: number) => (price - t.entry!) / t.r!
 
 function close(t: TrackedTrade, day: Day, price: number, reason: TradeExit) {
@@ -138,15 +156,21 @@ export function applyBars(t: TrackedTrade, days: Day[], weeks: Week[]) {
     if (!isOpen(t)) break
 
     if (t.status === 'watch') {
-      if (day.high >= t.trigger) {
+      // Version 2: an intraday poke above the trigger is not enough; the day must close above
+      // it, and the trade is bought at that close. The entry day's own range is then ignored.
+      if (day.close > t.trigger && day.close > t.stop) {
         t.status = 'active'
-        t.entry = round(Math.max(t.trigger, day.open))
+        t.rules = R.version
+        t.entry = round(day.close)
         t.entryGapPct = round(((t.entry - t.trigger) / t.trigger) * 100)
         t.entryDate = day.date
         t.r = round(t.entry - t.stop)
         t.partialBooked = false
         t.maxHigh = t.entry
         t.barsHeld = 0
+        t.lastDate = day.date
+        t.lastClose = round(day.close)
+        continue
       } else {
         t.barsWaiting++
         if (t.barsWaiting >= R[t.mode].watchDays) {
@@ -164,6 +188,13 @@ export function applyBars(t: TrackedTrade, days: Day[], weeks: Week[]) {
         close(t, day, Math.min(t.stop, day.open), t.stop > t.initialStop ? 'trail' : 'stop')
       } else {
         t.maxHigh = Math.max(t.maxHigh!, day.high)
+        const targetR = targetROf(t)
+        if (targetR !== null && day.high >= entry + targetR * r) {
+          close(t, day, Math.max(entry + targetR * r, day.open), 'target')
+          t.lastDate = day.date
+          t.lastClose = round(day.close)
+          continue
+        }
         if (t.maxHigh >= entry + R.breakevenR * r && t.stop < entry) t.stop = entry
         if (t.maxHigh >= entry + R.partialR * r) {
           t.partialBooked = true
@@ -233,6 +264,9 @@ export type SummaryRow = {
   triggerRatePct: number | null // of signals that have resolved (triggered, expired or cancelled)
   active: number
   closed: number
+  wins: number
+  breakevens: number // within ±breakevenBandR: mostly stops moved to entry
+  losses: number
   winRatePct: number | null
   avgR: number | null // expectancy per closed trade
   totalR: number
@@ -255,6 +289,8 @@ export function summarize(trades: TrackedTrade[]): SummaryRow[] {
       const closed = ts.filter((t) => t.status === 'closed')
       const active = ts.filter((t) => t.status === 'active')
       const rs = closed.map((t) => t.rMultiple!)
+      const outcomes = rs.map(outcomeOf)
+      const wins = outcomes.filter((o) => o === 'win').length
       const resolved = triggered.length + expired.length + cancelled.length
       rows.push({
         mode,
@@ -267,11 +303,14 @@ export function summarize(trades: TrackedTrade[]): SummaryRow[] {
         triggerRatePct: resolved ? round((triggered.length / resolved) * 100) : null,
         active: active.length,
         closed: closed.length,
-        winRatePct: closed.length ? round((rs.filter((r) => r > 0).length / closed.length) * 100) : null,
+        wins,
+        breakevens: outcomes.filter((o) => o === 'breakeven').length,
+        losses: outcomes.filter((o) => o === 'loss').length,
+        winRatePct: closed.length ? round((wins / closed.length) * 100) : null,
         avgR: mean(rs),
         totalR: round(rs.reduce((s, r) => s + r, 0)),
-        avgWinR: mean(rs.filter((r) => r > 0)),
-        avgLossR: mean(rs.filter((r) => r <= 0)),
+        avgWinR: mean(rs.filter((r) => outcomeOf(r) === 'win')),
+        avgLossR: mean(rs.filter((r) => outcomeOf(r) === 'loss')),
         avgBarsHeld: mean(closed.map((t) => t.barsHeld!)),
         avgMfeR: mean(closed.map((t) => t.mfeR!)),
         openR: mean(active.map((t) => (t.partialBooked ? 0.5 * TRACKER_RULES.partialR + 0.5 * rOf(t, t.lastClose) : rOf(t, t.lastClose)))),

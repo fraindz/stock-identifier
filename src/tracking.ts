@@ -9,6 +9,22 @@ export const EXIT_LABEL: Record<NonNullable<TrackedTrade['exitReason']>, string>
   time: 'Time stop',
   'max-hold': 'Max hold',
   thesis: 'Below 30w SMA',
+  target: 'Target',
+}
+
+// Mirrors scripts/tracker.ts. Defaults match the rules for files written before they were stored.
+export const CAUTION_TARGET_R = 1.7
+export const BREAKEVEN_BAND_R = 0.05
+export type Outcome = 'win' | 'breakeven' | 'loss'
+export const outcomeOf = (r: number, band = BREAKEVEN_BAND_R): Outcome => (r > band ? 'win' : r < -band ? 'loss' : 'breakeven')
+
+// Version 2 trades signalled outside a risk-on market are sold in full at the caution target.
+export const targetROf = (t: TrackedTrade, cautionTargetR = CAUTION_TARGET_R) =>
+  (t.rules ?? 1) >= 2 && t.regime !== 'risk-on' ? cautionTargetR : null
+// Price the trade will actually sell at, when it has a fixed exit (otherwise the listed target, which a winner can run past).
+export const exitTargetOf = (t: TrackedTrade, cautionTargetR = CAUTION_TARGET_R) => {
+  const r = targetROf(t, cautionTargetR)
+  return r === null || t.entry === undefined ? t.target : t.entry + r * t.r!
 }
 
 export const rText = (n: number | null) => (n === null ? '—' : `${signed(n)}R`)

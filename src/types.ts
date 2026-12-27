@@ -308,13 +308,14 @@ export type TrackedTrade = {
   entryDate?: string
   entry?: number
   entryGapPct?: number
+  rules?: number // rule version the trade was entered under; missing = 1
   r?: number
   partialBooked?: boolean
   maxHigh?: number
   barsHeld?: number
   exitDate?: string
   exitPrice?: number
-  exitReason?: 'stop' | 'trail' | 'time' | 'max-hold' | 'thesis'
+  exitReason?: 'stop' | 'trail' | 'time' | 'max-hold' | 'thesis' | 'target'
   rMultiple?: number
   mfeR?: number
   lastDate: string
@@ -332,6 +333,10 @@ export type TrackerSummaryRow = {
   triggerRatePct: number | null
   active: number
   closed: number
+  // missing in files written before breakevens were split out
+  wins?: number
+  breakevens?: number
+  losses?: number
   winRatePct: number | null
   avgR: number | null
   totalR: number
@@ -347,6 +352,9 @@ export type TrackerData = {
   asOf: string
   startedOn: string
   rules: {
+    version?: number
+    cautionTargetR?: number
+    breakevenBandR?: number
     grades: Grade[]
     breakevenR: number
     partialR: number

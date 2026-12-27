@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { formatDay, inr, signed, toneOf } from './format'
 import { StockCell } from './TableCells'
-import { EXIT_LABEL, MODE_LABEL, openR, rText, type TrackerMode } from './tracking'
+import { CAUTION_TARGET_R, EXIT_LABEL, MODE_LABEL, openR, outcomeOf, rText, type TrackerMode } from './tracking'
 import type { TrackedTrade, TrackerData, TrackerSummaryRow } from './types'
 
 type Mode = TrackerMode
@@ -37,6 +37,7 @@ function SummaryTable({ rows }: { rows: TrackerSummaryRow[] }) {
             <th className="num">Active</th>
             <th className="num">Open R (avg)</th>
             <th className="num">Closed</th>
+            <th className="num">W / BE / L</th>
             <th className="num">Win rate</th>
             <th className="num">Avg R</th>
             <th className="num">Total R</th>
@@ -63,6 +64,7 @@ function SummaryTable({ rows }: { rows: TrackerSummaryRow[] }) {
                 {r.closed}
                 {r.closed > 0 && r.closed < MIN_SAMPLE && <div className="name">small sample</div>}
               </td>
+              <td className="num">{r.wins === undefined ? '—' : `${r.wins} / ${r.breakevens} / ${r.losses}`}</td>
               <td className="num">{num(r.winRatePct, 0, '%')}</td>
               <td className={`num ${toneOf(r.avgR ?? 0)}`}>{rText(r.avgR)}</td>
               <td className={`num ${toneOf(r.totalR)}`}>{r.closed ? rText(r.totalR) : '—'}</td>
@@ -109,10 +111,17 @@ export default function TrackerPage({ data }: { data: TrackerData }) {
   const closedCount = hotlist.filter((t) => t.status === 'closed' || t.status === 'cancelled' || t.status === 'expired').length
   const activeCount = hotlist.filter((t) => t.status === 'active').length
   const watchCount = hotlist.filter((t) => t.status === 'watch').length
-  // Same split as the summary's win rate: above 0R is a win, anything else (breakeven included) a loss.
-  const winCount = closed.filter((t) => t.rMultiple! > 0).length
-  const lossCount = closed.length - winCount
   const { rules } = data
+  const cautionTargetR = rules.cautionTargetR ?? CAUTION_TARGET_R
+  // Same split as the summary: within ±breakevenBandR of 0R is breakeven (mostly stops moved to entry).
+  const count = (ts: TrackedTrade[]) => {
+    const outcomes = ts.map((t) => outcomeOf(t.rMultiple!, rules.breakevenBandR))
+    return { win: outcomes.filter((o) => o === 'win').length, breakeven: outcomes.filter((o) => o === 'breakeven').length, loss: outcomes.filter((o) => o === 'loss').length }
+  }
+  const all = count(closed)
+  const current = closed.filter((t) => (t.rules ?? 1) >= 2)
+  const now = count(current)
+  const firstNew = data.trades.filter((t) => (t.rules ?? 1) >= 2).map((t) => t.entryDate!).sort()[0]
 
   return (
     <>
@@ -134,8 +143,19 @@ export default function TrackerPage({ data }: { data: TrackerData }) {
         <div className="stat-group">
           <div className="stat-group-label">Of {closed.length} traded and closed</div>
           <div className="stat-group-cards">
-            <StatCard value={winCount} label="Wins" tone="up" />
-            <StatCard value={lossCount} label="Losses" tone="down" />
+            <StatCard value={all.win} label="Wins" tone="up" />
+            <StatCard value={all.breakeven} label="Breakeven" />
+            <StatCard value={all.loss} label="Losses" tone="down" />
+          </div>
+        </div>
+        <div className="stat-group">
+          <div className="stat-group-label">
+            Current rules{firstNew ? ` (since ${formatDay(firstNew)})` : ''}: {current.length} closed
+          </div>
+          <div className="stat-group-cards">
+            <StatCard value={now.win} label="Wins" tone="up" />
+            <StatCard value={now.breakeven} label="Breakeven" />
+            <StatCard value={now.loss} label="Losses" tone="down" />
           </div>
         </div>
       </div>
@@ -208,12 +228,14 @@ export default function TrackerPage({ data }: { data: TrackerData }) {
           <tbody>
             {trades.map((t) => {
               const result = t.status === 'closed' ? t.rMultiple! : t.status === 'active' ? openR(t) : null
+              const breakeven = t.status === 'closed' && outcomeOf(t.rMultiple!, rules.breakevenBandR) === 'breakeven'
               return (
                 <tr key={t.id}>
                   <StockCell symbol={t.symbol} name={t.name} />
                   <td>{MODE_LABEL[t.mode]}</td>
                   <td>
                     <span className={`grade grade-${t.grade}`}>{t.grade}</span> <span className="muted">{t.score.toFixed(0)}</span>
+                    {t.entryDate && (t.rules ?? 1) < 2 && <div className="name">old rules</div>}
                   </td>
                   <td>{formatDay(t.addedDate)}</td>
                   <td>
@@ -255,8 +277,9 @@ export default function TrackerPage({ data }: { data: TrackerData }) {
                       '—'
                     )}
                   </td>
-                  <td className={`num ${toneOf(result ?? 0)}`}>
+                  <td className={`num ${breakeven ? '' : toneOf(result ?? 0)}`}>
                     {result === null ? '—' : rText(result)}
+                    {breakeven && <div className="name">breakeven</div>}
                     {t.status === 'active' && <div className="name">open</div>}
                   </td>
                   <td className="num">{t.barsHeld ?? (t.status === 'watch' || t.status === 'expired' ? '—' : 0)}</td>
@@ -278,13 +301,17 @@ export default function TrackerPage({ data }: { data: TrackerData }) {
       </div>
 
       <p className="meta performance-note">
-        Rules: a signal is bought when a later day's high reaches the buy-above price (at the open if it gaps above). Swing
-        signals expire after {rules.swing.watchDays} trading days, positional after {rules.positional.watchDays}. The stop
-        moves to entry at +{rules.breakevenR}R; half is booked at +{rules.partialR}R and the rest trails the lowest low of the
-        last {rules.swing.trailDays} days (swing) or {rules.positional.trailWeeks} weeks (positional). Swing trades exit after{' '}
+        Rules: a signal is bought at the close of the first later day that closes above the buy-above price; an intraday
+        move above it that closes back below does not count. Swing signals expire after {rules.swing.watchDays} trading days,
+        positional after {rules.positional.watchDays}. The stop moves to entry at +{rules.breakevenR}R. If the market was in
+        caution (or risk-off) when the signal came, the whole position is sold at +{cautionTargetR}R. In a risk-on market,
+        half is booked at +{rules.partialR}R and the rest trails the lowest low of the last {rules.swing.trailDays} days
+        (swing) or {rules.positional.trailWeeks} weeks (positional and hotlist). Swing trades exit after{' '}
         {rules.swing.timeStopDays} days below +1R or {rules.swing.maxHoldDays} days in total; positional trades after{' '}
         {rules.positional.timeStopDays} days below +1R or a weekly close below the {rules.positional.thesisSmaWeeks}-week SMA.
-        Results ignore costs and slippage.
+        Results within ±{rules.breakevenBandR ?? 0.05}R count as breakeven. Trades marked “old rules” were bought before
+        these rules, when a day’s high touching the buy-above price triggered the entry and every trade booked half at +
+        {rules.partialR}R. Results ignore costs and slippage.
       </p>
     </>
   )
