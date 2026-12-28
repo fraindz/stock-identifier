@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-28T16:39:22.101Z",
+  "generatedAt": "2026-12-28T16:53:35.734Z",
   "asOf": "2026-12-28",
   "mode": "swing",
-  "scoredCount": 855,
+  "scoredCount": 848,
   "minMarketCapCr": 1000,
   "minTradedValueCr": 10,
   "deliveryAvailable": true,
@@ -27,20 +27,20 @@
     "niftyVs50Pct": 2.38,
     "niftyVs200Pct": 5.7,
     "sma50Rising": true,
-    "breadthPct": 35.2,
+    "breadthPct": 35.26,
     "note": "Mixed market: 5 points deducted from every score"
   },
   "sectors": [
     {
       "name": "Healthcare",
-      "members": 137,
-      "ret20Pct": 3.78,
-      "ret60Pct": 2.91,
-      "ret65Pct": 1.89,
-      "ret130Pct": 17.98,
-      "rel20Pct": 4.62,
-      "rel65Pct": -6.55,
-      "breadthPct": 66.42,
+      "members": 136,
+      "ret20Pct": 3.69,
+      "ret60Pct": 2.51,
+      "ret65Pct": 1.56,
+      "ret130Pct": 17.58,
+      "rel20Pct": 4.53,
+      "rel65Pct": -6.88,
+      "breadthPct": 66.18,
       "above50": true
     },
     {
@@ -48,11 +48,11 @@
       "members": 245,
       "ret20Pct": -0.13,
       "ret60Pct": -0.45,
-      "ret65Pct": -0.73,
-      "ret130Pct": 7.24,
+      "ret65Pct": -0.72,
+      "ret130Pct": 7.31,
       "rel20Pct": 0.72,
-      "rel65Pct": -9.17,
-      "breadthPct": 42.86,
+      "rel65Pct": -9.16,
+      "breadthPct": 43.27,
       "above50": true
     },
     {
@@ -69,50 +69,50 @@
     },
     {
       "name": "Technology",
-      "members": 115,
-      "ret20Pct": -1.04,
-      "ret60Pct": -4.81,
-      "ret65Pct": -6.47,
-      "ret130Pct": -2.06,
-      "rel20Pct": -0.2,
-      "rel65Pct": -14.91,
-      "breadthPct": 29.57,
+      "members": 114,
+      "ret20Pct": -1.03,
+      "ret60Pct": -5.02,
+      "ret65Pct": -6.67,
+      "ret130Pct": -2.21,
+      "rel20Pct": -0.18,
+      "rel65Pct": -15.11,
+      "breadthPct": 29.82,
       "above50": false
     },
     {
       "name": "Industrials",
-      "members": 316,
-      "ret20Pct": -1.97,
-      "ret60Pct": -5.76,
-      "ret65Pct": -6.99,
-      "ret130Pct": -3.63,
-      "rel20Pct": -1.12,
-      "rel65Pct": -15.43,
-      "breadthPct": 30.38,
+      "members": 313,
+      "ret20Pct": -1.92,
+      "ret60Pct": -5.65,
+      "ret65Pct": -6.86,
+      "ret130Pct": -3.45,
+      "rel20Pct": -1.08,
+      "rel65Pct": -15.3,
+      "breadthPct": 30.67,
       "above50": false
     },
     {
       "name": "Financial Services",
-      "members": 171,
+      "members": 169,
       "ret20Pct": -3.72,
-      "ret60Pct": -2.2,
-      "ret65Pct": -5.34,
-      "ret130Pct": -4.65,
-      "rel20Pct": -2.87,
-      "rel65Pct": -13.78,
-      "breadthPct": 33.92,
+      "ret60Pct": -2.28,
+      "ret65Pct": -5.46,
+      "ret130Pct": -4.77,
+      "rel20Pct": -2.88,
+      "rel65Pct": -13.9,
+      "breadthPct": 33.73,
       "above50": false
     },
     {
       "name": "Real Estate",
-      "members": 46,
-      "ret20Pct": -6.66,
-      "ret60Pct": -3.88,
-      "ret65Pct": -4.51,
-      "ret130Pct": -3.92,
-      "rel20Pct": -5.82,
-      "rel65Pct": -12.95,
-      "breadthPct": 30.43,
+      "members": 45,
+      "ret20Pct": -6.37,
+      "ret60Pct": -3.98,
+      "ret65Pct": -4.53,
+      "ret130Pct": -3.47,
+      "rel20Pct": -5.53,
+      "rel65Pct": -12.97,
+      "breadthPct": 31.11,
       "above50": false
     },
     {
@@ -140,18 +140,6 @@
       "above50": false
     },
     {
-      "name": "Energy",
-      "members": 30,
-      "ret20Pct": -4.34,
-      "ret60Pct": -9.97,
-      "ret65Pct": -10.32,
-      "ret130Pct": 1.64,
-      "rel20Pct": -3.5,
-      "rel65Pct": -18.76,
-      "breadthPct": 23.33,
-      "above50": false
-    },
-    {
       "name": "Utilities",
       "members": 32,
       "ret20Pct": -4.17,
@@ -162,6 +150,18 @@
       "rel65Pct": -19.73,
       "breadthPct": 25,
       "above50": false
+    },
+    {
+      "name": "Energy",
+      "members": 29,
+      "ret20Pct": -4.56,
+      "ret60Pct": -10.62,
+      "ret65Pct": -10.91,
+      "ret130Pct": 1.66,
+      "rel20Pct": -3.71,
+      "rel65Pct": -19.35,
+      "breadthPct": 20.69,
+      "above50": false
     }
   ],
   "stocks": [
@@ -171,8 +171,8 @@
       "sector": "Healthcare",
       "marketCapCr": 343888,
       "close": 12954,
-      "rawScore": 84.84,
-      "score": 79.84,
+      "rawScore": 84.77,
+      "score": 79.77,
       "grade": "B",
       "setup": "consolidation",
       "setupNote": "10-day range 4.3% wide, 0.7% below the 20-day high",
@@ -197,14 +197,14 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+18.5% vs Nifty, +20.5% vs Healthcare"
+          "note": "+18.5% vs Nifty, +20.8% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.42,
+          "points": 9.35,
           "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
@@ -244,8 +244,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 18532,
       "close": 2719,
-      "rawScore": 83.16,
-      "score": 78.16,
+      "rawScore": 83.2,
+      "score": 78.2,
       "grade": "B",
       "setup": "breakout",
       "setupNote": "Closed 3.6% above the 20-day high on 5.2× volume",
@@ -275,7 +275,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -317,8 +317,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 62899,
       "close": 1005,
-      "rawScore": 81.43,
-      "score": 76.43,
+      "rawScore": 81.47,
+      "score": 76.47,
       "grade": "B",
       "setup": "consolidation",
       "setupNote": "10-day range 5.4% wide, 0.8% below the 20-day high",
@@ -348,7 +348,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -463,8 +463,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 379704,
       "close": 412.15,
-      "rawScore": 79.46,
-      "score": 74.46,
+      "rawScore": 79.5,
+      "score": 74.5,
       "grade": "B",
       "setup": "consolidation",
       "setupNote": "10-day range 4.9% wide, 0.4% below the 20-day high",
@@ -494,7 +494,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -536,8 +536,8 @@
       "sector": "Healthcare",
       "marketCapCr": 117349,
       "close": 2840.8,
-      "rawScore": 77.98,
-      "score": 72.98,
+      "rawScore": 78.05,
+      "score": 73.05,
       "grade": "B",
       "setup": "consolidation",
       "setupNote": "10-day range 4.2% wide, 0.8% below the 20-day high",
@@ -560,16 +560,16 @@
         {
           "key": "rs",
           "label": "Relative strength",
-          "points": 9.72,
+          "points": 9.86,
           "max": 15,
-          "note": "+5.8% vs Nifty, +7.8% vs Healthcare"
+          "note": "+5.8% vs Nifty, +8.0% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.42,
+          "points": 9.35,
           "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
@@ -609,8 +609,8 @@
       "sector": "Healthcare",
       "marketCapCr": 17128,
       "close": 711.05,
-      "rawScore": 77.13,
-      "score": 72.13,
+      "rawScore": 77.21,
+      "score": 72.21,
       "grade": "B",
       "setup": "pullback",
       "setupNote": "Within 2.4% of the rising 20 EMA, RSI 51",
@@ -633,16 +633,16 @@
         {
           "key": "rs",
           "label": "Relative strength",
-          "points": 9.51,
+          "points": 9.66,
           "max": 15,
-          "note": "+5.7% vs Nifty, +7.6% vs Healthcare"
+          "note": "+5.7% vs Nifty, +7.9% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.42,
+          "points": 9.35,
           "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
@@ -682,8 +682,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 40987,
       "close": 196.74,
-      "rawScore": 76.62,
-      "score": 71.62,
+      "rawScore": 76.66,
+      "score": 71.66,
       "grade": "B",
       "setup": "pullback",
       "setupNote": "Within 0.2% of the rising 20 EMA, RSI 49",
@@ -713,7 +713,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -755,8 +755,8 @@
       "sector": "Industrials",
       "marketCapCr": 4844,
       "close": 532,
-      "rawScore": 76.45,
-      "score": 71.45,
+      "rawScore": 76.5,
+      "score": 71.5,
       "grade": "B",
       "setup": "breakout",
       "setupNote": "Closed 2.3% above the 20-day high on 6.2× volume",
@@ -781,14 +781,14 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+14.3% vs Nifty, +23.5% vs Industrials"
+          "note": "+14.3% vs Nifty, +23.4% vs Industrials"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.54,
+          "points": 0.59,
           "max": 10,
-          "note": "Industrials -1.1% vs Nifty, 30% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
+          "note": "Industrials -1.1% vs Nifty, 31% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
         {
           "key": "setup",
@@ -828,8 +828,8 @@
       "sector": "Healthcare",
       "marketCapCr": 35808,
       "close": 270.03,
-      "rawScore": 76.22,
-      "score": 71.22,
+      "rawScore": 76.15,
+      "score": 71.15,
       "grade": "B",
       "setup": "consolidation",
       "setupNote": "10-day range 6.4% wide, 2.4% below the 20-day high",
@@ -854,14 +854,14 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+18.5% vs Nifty, +20.5% vs Healthcare"
+          "note": "+18.5% vs Nifty, +20.7% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.42,
+          "points": 9.35,
           "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
@@ -901,8 +901,8 @@
       "sector": "Financial Services",
       "marketCapCr": 38170,
       "close": 648.7,
-      "rawScore": 76.13,
-      "score": 71.13,
+      "rawScore": 76.11,
+      "score": 71.11,
       "grade": "B",
       "setup": "breakout",
       "setupNote": "Closed 0.4% above the 20-day high on 1.1× volume",
@@ -927,12 +927,12 @@
           "label": "Relative strength",
           "points": 13.55,
           "max": 15,
-          "note": "+10.3% vs Nifty, +18.5% vs Financial Services"
+          "note": "+10.3% vs Nifty, +18.6% vs Financial Services"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.39,
+          "points": 0.37,
           "max": 10,
           "note": "Financial Services -2.9% vs Nifty, 34% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
@@ -974,8 +974,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 33408,
       "close": 5349.8,
-      "rawScore": 75.66,
-      "score": 70.66,
+      "rawScore": 75.7,
+      "score": 70.7,
       "grade": "B",
       "setup": "consolidation",
       "setupNote": "10-day range 6.3% wide, 2.8% below the 20-day high, NR7",
@@ -1005,7 +1005,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -1047,8 +1047,8 @@
       "sector": "Healthcare",
       "marketCapCr": 33811,
       "close": 2042.5,
-      "rawScore": 75.65,
-      "score": 70.65,
+      "rawScore": 75.58,
+      "score": 70.58,
       "grade": "B",
       "setup": "pullback",
       "setupNote": "Within 1.4% of the rising 20 EMA, RSI 56",
@@ -1073,14 +1073,14 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+13.4% vs Nifty, +15.4% vs Healthcare"
+          "note": "+13.4% vs Nifty, +15.6% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.42,
+          "points": 9.35,
           "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
@@ -1120,8 +1120,8 @@
       "sector": "Healthcare",
       "marketCapCr": 4858,
       "close": 532.3,
-      "rawScore": 74.41,
-      "score": 69.41,
+      "rawScore": 74.34,
+      "score": 69.34,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 1.8% of the rising 20 EMA, RSI 59",
@@ -1146,14 +1146,14 @@
           "label": "Relative strength",
           "points": 14.4,
           "max": 15,
-          "note": "+11.3% vs Nifty, +13.2% vs Healthcare"
+          "note": "+11.3% vs Nifty, +13.5% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.42,
+          "points": 9.35,
           "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
@@ -1193,8 +1193,8 @@
       "sector": "Technology",
       "marketCapCr": 98496,
       "close": 2222,
-      "rawScore": 74.17,
-      "score": 69.17,
+      "rawScore": 74.18,
+      "score": 69.18,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 0.1% of the rising 20 EMA, RSI 46",
@@ -1219,12 +1219,12 @@
           "label": "Relative strength",
           "points": 14.17,
           "max": 15,
-          "note": "+11.0% vs Nifty, +19.2% vs Technology"
+          "note": "+11.0% vs Nifty, +19.3% vs Technology"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 1.03,
+          "points": 1.04,
           "max": 10,
           "note": "Technology -0.2% vs Nifty, 30% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
@@ -1266,8 +1266,8 @@
       "sector": "Healthcare",
       "marketCapCr": 111111,
       "close": 1931.1,
-      "rawScore": 73.75,
-      "score": 68.75,
+      "rawScore": 73.83,
+      "score": 68.83,
       "grade": "C",
       "setup": "consolidation",
       "setupNote": "10-day range 5.7% wide, 2.4% below the 20-day high",
@@ -1290,16 +1290,16 @@
         {
           "key": "rs",
           "label": "Relative strength",
-          "points": 9.19,
+          "points": 9.34,
           "max": 15,
-          "note": "+5.5% vs Nifty, +7.4% vs Healthcare"
+          "note": "+5.5% vs Nifty, +7.7% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.42,
+          "points": 9.35,
           "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
@@ -1339,8 +1339,8 @@
       "sector": "Financial Services",
       "marketCapCr": 514176,
       "close": 516.75,
-      "rawScore": 73.57,
-      "score": 68.57,
+      "rawScore": 73.55,
+      "score": 68.55,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 0.8% of the rising 20 EMA, RSI 45, turned up today",
@@ -1370,7 +1370,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.39,
+          "points": 0.37,
           "max": 10,
           "note": "Financial Services -2.9% vs Nifty, 34% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
@@ -1412,8 +1412,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 231704,
       "close": 8439.5,
-      "rawScore": 73.44,
-      "score": 68.44,
+      "rawScore": 73.48,
+      "score": 68.48,
       "grade": "C",
       "setup": "consolidation",
       "setupNote": "10-day range 4.0% wide, 1.1% below the 20-day high",
@@ -1443,7 +1443,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -1483,10 +1483,10 @@
       "symbol": "UNOMINDA",
       "name": "Uno Minda Limited",
       "sector": "Consumer Cyclical",
-      "marketCapCr": 80267,
+      "marketCapCr": 80268,
       "close": 1390,
-      "rawScore": 73.43,
-      "score": 68.43,
+      "rawScore": 73.47,
+      "score": 68.47,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 0.9% of the rising 20 EMA, RSI 45, turned up today",
@@ -1516,7 +1516,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -1558,8 +1558,8 @@
       "sector": "Financial Services",
       "marketCapCr": 1183052,
       "close": 1646,
-      "rawScore": 73.41,
-      "score": 68.41,
+      "rawScore": 73.39,
+      "score": 68.39,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 0.8% of the rising 20 EMA, RSI 48, turned up today",
@@ -1584,12 +1584,12 @@
           "label": "Relative strength",
           "points": 12.96,
           "max": 15,
-          "note": "+9.6% vs Nifty, +17.8% vs Financial Services"
+          "note": "+9.6% vs Nifty, +17.9% vs Financial Services"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.39,
+          "points": 0.37,
           "max": 10,
           "note": "Financial Services -2.9% vs Nifty, 34% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
@@ -1631,8 +1631,8 @@
       "sector": "Healthcare",
       "marketCapCr": 2690,
       "close": 28.62,
-      "rawScore": 73.3,
-      "score": 68.3,
+      "rawScore": 73.23,
+      "score": 68.23,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 0.7% of the rising 20 EMA, RSI 43",
@@ -1657,14 +1657,14 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+18.8% vs Nifty, +20.7% vs Healthcare"
+          "note": "+18.8% vs Nifty, +21.0% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.42,
+          "points": 9.35,
           "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
@@ -1704,8 +1704,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 128144,
       "close": 900.25,
-      "rawScore": 72.69,
-      "score": 67.69,
+      "rawScore": 72.73,
+      "score": 67.73,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 0.5% of the rising 20 EMA, RSI 48, turned up today",
@@ -1735,7 +1735,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -1777,8 +1777,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 6734,
       "close": 1173,
-      "rawScore": 71.97,
-      "score": 66.97,
+      "rawScore": 72.01,
+      "score": 67.01,
       "grade": "C",
       "setup": "consolidation",
       "setupNote": "10-day range 8.5% wide, 1.0% below the 20-day high",
@@ -1808,7 +1808,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -1850,8 +1850,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 27853,
       "close": 42,
-      "rawScore": 71.71,
-      "score": 66.71,
+      "rawScore": 71.75,
+      "score": 66.75,
       "grade": "C",
       "setup": "consolidation",
       "setupNote": "10-day range 5.6% wide, 2.5% below the 20-day high, NR7",
@@ -1881,7 +1881,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -1996,8 +1996,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 73732,
       "close": 713.9,
-      "rawScore": 71.12,
-      "score": 66.12,
+      "rawScore": 71.16,
+      "score": 66.16,
       "grade": "C",
       "setup": "consolidation",
       "setupNote": "10-day range 7.9% wide, 2.8% below the 20-day high, NR7",
@@ -2027,7 +2027,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -2069,8 +2069,8 @@
       "sector": "Technology",
       "marketCapCr": 47719,
       "close": 4497.5,
-      "rawScore": 70.99,
-      "score": 65.99,
+      "rawScore": 71,
+      "score": 66,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 0.6% of the rising 20 EMA, RSI 50",
@@ -2095,12 +2095,12 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+17.9% vs Nifty, +26.1% vs Technology"
+          "note": "+17.9% vs Nifty, +26.2% vs Technology"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 1.03,
+          "points": 1.04,
           "max": 10,
           "note": "Technology -0.2% vs Nifty, 30% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
@@ -2142,8 +2142,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 108033,
       "close": 377,
-      "rawScore": 70.77,
-      "score": 65.77,
+      "rawScore": 70.81,
+      "score": 65.81,
       "grade": "C",
       "setup": "consolidation",
       "setupNote": "10-day range 5.3% wide, 2.7% below the 20-day high, NR7",
@@ -2173,7 +2173,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -2288,8 +2288,8 @@
       "sector": "Financial Services",
       "marketCapCr": 152555,
       "close": 295,
-      "rawScore": 70.25,
-      "score": 65.25,
+      "rawScore": 70.23,
+      "score": 65.23,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 2.0% of the rising 20 EMA, RSI 52",
@@ -2319,7 +2319,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.39,
+          "points": 0.37,
           "max": 10,
           "note": "Financial Services -2.9% vs Nifty, 34% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
@@ -2361,8 +2361,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 13536,
       "close": 683.45,
-      "rawScore": 70.1,
-      "score": 65.1,
+      "rawScore": 70.14,
+      "score": 65.14,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 2.7% of the rising 20 EMA, RSI 48",
@@ -2392,7 +2392,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -2507,8 +2507,8 @@
       "sector": "Technology",
       "marketCapCr": 20379,
       "close": 294.55,
-      "rawScore": 69.18,
-      "score": 64.18,
+      "rawScore": 69.19,
+      "score": 64.19,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 0.2% of the rising 20 EMA, RSI 48",
@@ -2533,12 +2533,12 @@
           "label": "Relative strength",
           "points": 8.34,
           "max": 15,
-          "note": "+4.0% vs Nifty, +12.2% vs Technology"
+          "note": "+4.0% vs Nifty, +12.3% vs Technology"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 1.03,
+          "points": 1.04,
           "max": 10,
           "note": "Technology -0.2% vs Nifty, 30% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
@@ -2653,8 +2653,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 163113,
       "close": 2765,
-      "rawScore": 69,
-      "score": 64,
+      "rawScore": 69.04,
+      "score": 64.04,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 1.7% of the rising 20 EMA, RSI 48",
@@ -2684,7 +2684,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -2799,8 +2799,8 @@
       "sector": "Industrials",
       "marketCapCr": 377523,
       "close": 5645,
-      "rawScore": 68.88,
-      "score": 63.88,
+      "rawScore": 68.93,
+      "score": 63.93,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 2.9% of the rising 20 EMA, RSI 64",
@@ -2825,14 +2825,14 @@
           "label": "Relative strength",
           "points": 13.24,
           "max": 15,
-          "note": "+9.9% vs Nifty, +19.1% vs Industrials"
+          "note": "+9.9% vs Nifty, +19.0% vs Industrials"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.54,
+          "points": 0.59,
           "max": 10,
-          "note": "Industrials -1.1% vs Nifty, 30% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
+          "note": "Industrials -1.1% vs Nifty, 31% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
         {
           "key": "setup",
@@ -2872,8 +2872,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 21117,
       "close": 523.2,
-      "rawScore": 68.83,
-      "score": 63.83,
+      "rawScore": 68.87,
+      "score": 63.87,
       "grade": "C",
       "setup": "breakout",
       "setupNote": "Closed 3.8% above the 20-day high on 35.1× volume",
@@ -2903,7 +2903,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -2945,8 +2945,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 3670,
       "close": 77.06,
-      "rawScore": 68.82,
-      "score": 63.82,
+      "rawScore": 68.86,
+      "score": 63.86,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 0.2% of the rising 20 EMA, RSI 59",
@@ -2976,7 +2976,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -3018,8 +3018,8 @@
       "sector": "Industrials",
       "marketCapCr": 12195,
       "close": 1513.3,
-      "rawScore": 68.62,
-      "score": 63.62,
+      "rawScore": 68.67,
+      "score": 63.67,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 1.0% of the rising 20 EMA, RSI 53",
@@ -3044,14 +3044,14 @@
           "label": "Relative strength",
           "points": 13.6,
           "max": 15,
-          "note": "+10.3% vs Nifty, +19.5% vs Industrials"
+          "note": "+10.3% vs Nifty, +19.4% vs Industrials"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.54,
+          "points": 0.59,
           "max": 10,
-          "note": "Industrials -1.1% vs Nifty, 30% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
+          "note": "Industrials -1.1% vs Nifty, 31% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
         {
           "key": "setup",
@@ -3091,8 +3091,8 @@
       "sector": "Healthcare",
       "marketCapCr": 29996,
       "close": 23380,
-      "rawScore": 68.58,
-      "score": 63.58,
+      "rawScore": 68.66,
+      "score": 63.66,
       "grade": "C",
       "setup": "consolidation",
       "setupNote": "10-day range 8.8% wide, 2.7% below the 20-day high",
@@ -3115,16 +3115,16 @@
         {
           "key": "rs",
           "label": "Relative strength",
-          "points": 6.7,
+          "points": 6.85,
           "max": 15,
-          "note": "+3.8% vs Nifty, +5.7% vs Healthcare"
+          "note": "+3.8% vs Nifty, +6.0% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.42,
+          "points": 9.35,
           "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
@@ -3237,8 +3237,8 @@
       "sector": "Healthcare",
       "marketCapCr": 69305,
       "close": 918,
-      "rawScore": 68.31,
-      "score": 63.31,
+      "rawScore": 68.4,
+      "score": 63.4,
       "grade": "C",
       "setup": "consolidation",
       "setupNote": "10-day range 7.1% wide, 1.5% below the 20-day high, NR7",
@@ -3261,16 +3261,16 @@
         {
           "key": "rs",
           "label": "Relative strength",
-          "points": 8.68,
+          "points": 8.84,
           "max": 15,
-          "note": "+5.1% vs Nifty, +7.1% vs Healthcare"
+          "note": "+5.1% vs Nifty, +7.3% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.42,
+          "points": 9.35,
           "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
@@ -3310,8 +3310,8 @@
       "sector": "Financial Services",
       "marketCapCr": 55110,
       "close": 1270,
-      "rawScore": 68.27,
-      "score": 63.27,
+      "rawScore": 68.25,
+      "score": 63.25,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 2.2% of the rising 20 EMA, RSI 58, turned up today",
@@ -3341,7 +3341,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.39,
+          "points": 0.37,
           "max": 10,
           "note": "Financial Services -2.9% vs Nifty, 34% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
@@ -3383,8 +3383,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 6880,
       "close": 225.07,
-      "rawScore": 68.16,
-      "score": 63.16,
+      "rawScore": 68.2,
+      "score": 63.2,
       "grade": "C",
       "setup": "breakout",
       "setupNote": "Closed 1.0% above the 20-day high on 1.0× volume",
@@ -3414,7 +3414,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -3456,8 +3456,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 35082,
       "close": 26625,
-      "rawScore": 67.98,
-      "score": 62.98,
+      "rawScore": 68.02,
+      "score": 63.02,
       "grade": "C",
       "setup": "consolidation",
       "setupNote": "10-day range 9.6% wide, 1.8% below the 20-day high",
@@ -3487,7 +3487,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -3524,13 +3524,86 @@
       "daysListed": 1
     },
     {
+      "symbol": "SMSPHARMA",
+      "name": "SMS Pharmaceuticals Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 4672,
+      "close": 498.9,
+      "rawScore": 67.9,
+      "score": 62.9,
+      "grade": "C",
+      "setup": "pullback",
+      "setupNote": "Within 0.4% of the rising 20 EMA, RSI 47",
+      "trigger": 509.07,
+      "stop": 486.95,
+      "target": 540.35,
+      "riskPct": 4.35,
+      "rr": 1.41,
+      "triggerGapPct": 2.04,
+      "deliveryPct": 39.44,
+      "fundamentalsCoverage": 1,
+      "components": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 19.49,
+          "max": 20,
+          "note": "73% of 26 weeks above 10w; all checks pass"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 2.23,
+          "max": 15,
+          "note": "+0.6% vs Nifty, +2.8% vs Healthcare"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 9.35,
+          "max": 10,
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 16.38,
+          "max": 25,
+          "note": "pullback: Within 0.4% of the rising 20 EMA, RSI 47"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 11.22,
+          "max": 15,
+          "note": "up-day volume 3.5×, up/down 2.55, delivery 39% vs 43% avg; weak: delivery 39%"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 4.35,
+          "max": 5,
+          "note": "sales growth +30%, earnings growth +50%, ROE 15%, op. margin 16%, D/E 0.41"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 4.88,
+          "max": 10,
+          "note": "4.3% risk, 1.4R to 52-week high + 1%; weak: 1.4R to target"
+        }
+      ],
+      "firstSeen": "2026-12-24",
+      "daysListed": 2
+    },
+    {
       "symbol": "MEESHO",
       "name": "Meesho Limited",
       "sector": "Consumer Cyclical",
       "marketCapCr": 124359,
       "close": 268.4,
-      "rawScore": 67.83,
-      "score": 62.83,
+      "rawScore": 67.87,
+      "score": 62.87,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 1.7% of the rising 20 EMA, RSI 50",
@@ -3560,7 +3633,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -3597,86 +3670,13 @@
       "daysListed": 2
     },
     {
-      "symbol": "SMSPHARMA",
-      "name": "SMS Pharmaceuticals Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 4672,
-      "close": 498.9,
-      "rawScore": 67.82,
-      "score": 62.82,
-      "grade": "C",
-      "setup": "pullback",
-      "setupNote": "Within 0.4% of the rising 20 EMA, RSI 47",
-      "trigger": 509.07,
-      "stop": 486.95,
-      "target": 540.35,
-      "riskPct": 4.35,
-      "rr": 1.41,
-      "triggerGapPct": 2.04,
-      "deliveryPct": 39.44,
-      "fundamentalsCoverage": 1,
-      "components": [
-        {
-          "key": "trend",
-          "label": "Trend strength",
-          "points": 19.49,
-          "max": 20,
-          "note": "73% of 26 weeks above 10w; all checks pass"
-        },
-        {
-          "key": "rs",
-          "label": "Relative strength",
-          "points": 2.08,
-          "max": 15,
-          "note": "+0.6% vs Nifty, +2.5% vs Healthcare"
-        },
-        {
-          "key": "sector",
-          "label": "Sector strength",
-          "points": 9.42,
-          "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
-        },
-        {
-          "key": "setup",
-          "label": "Setup quality",
-          "points": 16.38,
-          "max": 25,
-          "note": "pullback: Within 0.4% of the rising 20 EMA, RSI 47"
-        },
-        {
-          "key": "volume",
-          "label": "Volume confirmation",
-          "points": 11.22,
-          "max": 15,
-          "note": "up-day volume 3.5×, up/down 2.55, delivery 39% vs 43% avg; weak: delivery 39%"
-        },
-        {
-          "key": "fundamentals",
-          "label": "Fundamental health",
-          "points": 4.35,
-          "max": 5,
-          "note": "sales growth +30%, earnings growth +50%, ROE 15%, op. margin 16%, D/E 0.41"
-        },
-        {
-          "key": "riskReward",
-          "label": "Risk/reward",
-          "points": 4.88,
-          "max": 10,
-          "note": "4.3% risk, 1.4R to 52-week high + 1%; weak: 1.4R to target"
-        }
-      ],
-      "firstSeen": "2026-12-24",
-      "daysListed": 2
-    },
-    {
       "symbol": "LMW",
       "name": "LMW Limited",
       "sector": "Industrials",
       "marketCapCr": 19687,
       "close": 18428,
-      "rawScore": 67.68,
-      "score": 62.68,
+      "rawScore": 67.73,
+      "score": 62.73,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 0.7% of the rising 20 EMA, RSI 57",
@@ -3701,14 +3701,14 @@
           "label": "Relative strength",
           "points": 7.74,
           "max": 15,
-          "note": "+3.3% vs Nifty, +12.5% vs Industrials"
+          "note": "+3.3% vs Nifty, +12.4% vs Industrials"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.54,
+          "points": 0.59,
           "max": 10,
-          "note": "Industrials -1.1% vs Nifty, 30% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
+          "note": "Industrials -1.1% vs Nifty, 31% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
         {
           "key": "setup",
@@ -3743,86 +3743,13 @@
       "daysListed": 3
     },
     {
-      "symbol": "IOC",
-      "name": "Indian Oil Corporation Limited",
-      "sector": "Energy",
-      "marketCapCr": 207554,
-      "close": 146.98,
-      "rawScore": 67.64,
-      "score": 62.64,
-      "grade": "C",
-      "setup": "pullback",
-      "setupNote": "Within 1.4% of the rising 20 EMA, RSI 55, turned up today",
-      "trigger": 147.44,
-      "stop": 143.32,
-      "target": 159.81,
-      "riskPct": 2.8,
-      "rr": 3,
-      "triggerGapPct": 0.31,
-      "deliveryPct": 58.46,
-      "fundamentalsCoverage": 1,
-      "components": [
-        {
-          "key": "trend",
-          "label": "Trend strength",
-          "points": 18.5,
-          "max": 20,
-          "note": "42% of 26 weeks above 10w; weak: consistent weekly trend"
-        },
-        {
-          "key": "rs",
-          "label": "Relative strength",
-          "points": 5.65,
-          "max": 15,
-          "note": "+0.8% vs Nifty, +13.2% vs Energy"
-        },
-        {
-          "key": "sector",
-          "label": "Sector strength",
-          "points": 0,
-          "max": 10,
-          "note": "Energy -3.5% vs Nifty, 23% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
-        },
-        {
-          "key": "setup",
-          "label": "Setup quality",
-          "points": 21.84,
-          "max": 25,
-          "note": "pullback: Within 1.4% of the rising 20 EMA, RSI 55, turned up today"
-        },
-        {
-          "key": "volume",
-          "label": "Volume confirmation",
-          "points": 7.69,
-          "max": 15,
-          "note": "up-day volume 0.9×, up/down 2.07, delivery 58% vs 54% avg; weak: up-day volume 0.9×"
-        },
-        {
-          "key": "fundamentals",
-          "label": "Fundamental health",
-          "points": 4.17,
-          "max": 5,
-          "note": "sales growth +42%, earnings growth +174%, ROE 23%, op. margin 8%, D/E 0.58"
-        },
-        {
-          "key": "riskReward",
-          "label": "Risk/reward",
-          "points": 9.79,
-          "max": 10,
-          "note": "2.8% risk, 3.0R to 3R target; all checks pass"
-        }
-      ],
-      "firstSeen": "2026-12-28",
-      "daysListed": 1
-    },
-    {
       "symbol": "MENONBE",
       "name": "Menon Bearings Limited",
       "sector": "Consumer Cyclical",
       "marketCapCr": 2085,
       "close": 372,
-      "rawScore": 67.48,
-      "score": 62.48,
+      "rawScore": 67.52,
+      "score": 62.52,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 2.0% of the rising 20 EMA, RSI 58",
@@ -3852,7 +3779,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -3894,8 +3821,8 @@
       "sector": "Financial Services",
       "marketCapCr": 148722,
       "close": 240.2,
-      "rawScore": 67.35,
-      "score": 62.35,
+      "rawScore": 67.33,
+      "score": 62.33,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 2.4% of the rising 20 EMA, RSI 55",
@@ -3920,12 +3847,12 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+14.2% vs Nifty, +22.4% vs Financial Services"
+          "note": "+14.2% vs Nifty, +22.5% vs Financial Services"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.39,
+          "points": 0.37,
           "max": 10,
           "note": "Financial Services -2.9% vs Nifty, 34% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
@@ -3967,8 +3894,8 @@
       "sector": "Industrials",
       "marketCapCr": 1449,
       "close": 76.68,
-      "rawScore": 67.25,
-      "score": 62.25,
+      "rawScore": 67.3,
+      "score": 62.3,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 0.9% of the rising 20 EMA, RSI 63",
@@ -3998,9 +3925,9 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.54,
+          "points": 0.59,
           "max": 10,
-          "note": "Industrials -1.1% vs Nifty, 30% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
+          "note": "Industrials -1.1% vs Nifty, 31% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
         {
           "key": "setup",
@@ -4040,8 +3967,8 @@
       "sector": "Industrials",
       "marketCapCr": 9968,
       "close": 1958.2,
-      "rawScore": 67.19,
-      "score": 62.19,
+      "rawScore": 67.24,
+      "score": 62.24,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 1.5% of the rising 20 EMA, RSI 50",
@@ -4066,14 +3993,14 @@
           "label": "Relative strength",
           "points": 11.86,
           "max": 15,
-          "note": "+8.2% vs Nifty, +17.4% vs Industrials"
+          "note": "+8.2% vs Nifty, +17.3% vs Industrials"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.54,
+          "points": 0.59,
           "max": 10,
-          "note": "Industrials -1.1% vs Nifty, 30% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
+          "note": "Industrials -1.1% vs Nifty, 31% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
         {
           "key": "setup",
@@ -4113,8 +4040,8 @@
       "sector": "Industrials",
       "marketCapCr": 2151,
       "close": 1440.2,
-      "rawScore": 67.15,
-      "score": 62.15,
+      "rawScore": 67.2,
+      "score": 62.2,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 0.9% of the rising 20 EMA, RSI 42",
@@ -4144,9 +4071,9 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.54,
+          "points": 0.59,
           "max": 10,
-          "note": "Industrials -1.1% vs Nifty, 30% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
+          "note": "Industrials -1.1% vs Nifty, 31% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
         {
           "key": "setup",
@@ -4186,8 +4113,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 21766,
       "close": 348.05,
-      "rawScore": 67.1,
-      "score": 62.1,
+      "rawScore": 67.14,
+      "score": 62.14,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 1.0% of the rising 20 EMA, RSI 46",
@@ -4217,7 +4144,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -4259,8 +4186,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 12095,
       "close": 790.4,
-      "rawScore": 66.96,
-      "score": 61.96,
+      "rawScore": 67,
+      "score": 62,
       "grade": "C",
       "setup": "breakout",
       "setupNote": "Closed 1.3% above the 20-day high on 1.0× volume",
@@ -4290,7 +4217,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -4332,8 +4259,8 @@
       "sector": "Healthcare",
       "marketCapCr": 70423,
       "close": 430,
-      "rawScore": 66.88,
-      "score": 61.88,
+      "rawScore": 66.81,
+      "score": 61.81,
       "grade": "C",
       "setup": "consolidation",
       "setupNote": "10-day range 7.6% wide, 1.7% below the 20-day high",
@@ -4358,14 +4285,14 @@
           "label": "Relative strength",
           "points": 14.53,
           "max": 15,
-          "note": "+11.4% vs Nifty, +13.4% vs Healthcare"
+          "note": "+11.4% vs Nifty, +13.6% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.42,
+          "points": 9.35,
           "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
@@ -4400,13 +4327,86 @@
       "daysListed": 1
     },
     {
+      "symbol": "APOLLOHOSP",
+      "name": "Apollo Hospitals Enterprise Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 136358,
+      "close": 9483.5,
+      "rawScore": 66.78,
+      "score": 61.78,
+      "grade": "C",
+      "setup": "consolidation",
+      "setupNote": "10-day range 3.9% wide, 2.5% below the 20-day high",
+      "trigger": 9739.44,
+      "stop": 9352.5,
+      "target": 10900.26,
+      "riskPct": 3.97,
+      "rr": 3,
+      "triggerGapPct": 2.7,
+      "deliveryPct": 50.21,
+      "fundamentalsCoverage": 1,
+      "components": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 19.65,
+          "max": 20,
+          "note": "77% of 26 weeks above 10w; all checks pass"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 1.61,
+          "max": 15,
+          "note": "+0.2% vs Nifty, +2.4% vs Healthcare"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 9.35,
+          "max": 10,
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 19.13,
+          "max": 25,
+          "note": "consolidation: 10-day range 3.9% wide, 2.5% below the 20-day high"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 5.12,
+          "max": 15,
+          "note": "up-day volume 0.5×, up/down 1.48, delivery 50% vs 55% avg; weak: up-day volume 0.5×, delivery 50%"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 4.25,
+          "max": 5,
+          "note": "sales growth +21%, earnings growth +32%, ROE 23%, op. margin 12%, D/E 0.73"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 7.67,
+          "max": 10,
+          "note": "4.0% risk, 3.0R to blue-sky 3R target; weak: 2.7% to trigger"
+        }
+      ],
+      "firstSeen": "2026-12-28",
+      "daysListed": 1
+    },
+    {
       "symbol": "ANGELONE",
       "name": "Angel One Limited",
       "sector": "Financial Services",
       "marketCapCr": 34783,
       "close": 380,
-      "rawScore": 66.75,
-      "score": 61.75,
+      "rawScore": 66.73,
+      "score": 61.73,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 0.3% of the rising 20 EMA, RSI 47",
@@ -4431,12 +4431,12 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+13.3% vs Nifty, +21.5% vs Financial Services"
+          "note": "+13.3% vs Nifty, +21.6% vs Financial Services"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.39,
+          "points": 0.37,
           "max": 10,
           "note": "Financial Services -2.9% vs Nifty, 34% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
@@ -4473,86 +4473,13 @@
       "daysListed": 4
     },
     {
-      "symbol": "APOLLOHOSP",
-      "name": "Apollo Hospitals Enterprise Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 136358,
-      "close": 9483.5,
-      "rawScore": 66.7,
-      "score": 61.7,
-      "grade": "C",
-      "setup": "consolidation",
-      "setupNote": "10-day range 3.9% wide, 2.5% below the 20-day high",
-      "trigger": 9739.44,
-      "stop": 9352.5,
-      "target": 10900.26,
-      "riskPct": 3.97,
-      "rr": 3,
-      "triggerGapPct": 2.7,
-      "deliveryPct": 50.21,
-      "fundamentalsCoverage": 1,
-      "components": [
-        {
-          "key": "trend",
-          "label": "Trend strength",
-          "points": 19.65,
-          "max": 20,
-          "note": "77% of 26 weeks above 10w; all checks pass"
-        },
-        {
-          "key": "rs",
-          "label": "Relative strength",
-          "points": 1.46,
-          "max": 15,
-          "note": "+0.2% vs Nifty, +2.1% vs Healthcare"
-        },
-        {
-          "key": "sector",
-          "label": "Sector strength",
-          "points": 9.42,
-          "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
-        },
-        {
-          "key": "setup",
-          "label": "Setup quality",
-          "points": 19.13,
-          "max": 25,
-          "note": "consolidation: 10-day range 3.9% wide, 2.5% below the 20-day high"
-        },
-        {
-          "key": "volume",
-          "label": "Volume confirmation",
-          "points": 5.12,
-          "max": 15,
-          "note": "up-day volume 0.5×, up/down 1.48, delivery 50% vs 55% avg; weak: up-day volume 0.5×, delivery 50%"
-        },
-        {
-          "key": "fundamentals",
-          "label": "Fundamental health",
-          "points": 4.25,
-          "max": 5,
-          "note": "sales growth +21%, earnings growth +32%, ROE 23%, op. margin 12%, D/E 0.73"
-        },
-        {
-          "key": "riskReward",
-          "label": "Risk/reward",
-          "points": 7.67,
-          "max": 10,
-          "note": "4.0% risk, 3.0R to blue-sky 3R target; weak: 2.7% to trigger"
-        }
-      ],
-      "firstSeen": "2026-12-28",
-      "daysListed": 1
-    },
-    {
       "symbol": "MOTILALOFS",
       "name": "Motilal Oswal Financial Services Limited",
       "sector": "Financial Services",
       "marketCapCr": 78189,
       "close": 1295.5,
-      "rawScore": 66.63,
-      "score": 61.63,
+      "rawScore": 66.61,
+      "score": 61.61,
       "grade": "C",
       "setup": "consolidation",
       "setupNote": "10-day range 7.5% wide, 2.7% below the 20-day high",
@@ -4582,7 +4509,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.39,
+          "points": 0.37,
           "max": 10,
           "note": "Financial Services -2.9% vs Nifty, 34% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
@@ -4624,8 +4551,8 @@
       "sector": "Healthcare",
       "marketCapCr": 124326,
       "close": 1538.9,
-      "rawScore": 66.48,
-      "score": 61.48,
+      "rawScore": 66.56,
+      "score": 61.56,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 2.3% of the rising 20 EMA, RSI 58",
@@ -4648,16 +4575,16 @@
         {
           "key": "rs",
           "label": "Relative strength",
-          "points": 6.68,
+          "points": 6.83,
           "max": 15,
-          "note": "+3.7% vs Nifty, +5.7% vs Healthcare"
+          "note": "+3.7% vs Nifty, +5.9% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.42,
+          "points": 9.35,
           "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
@@ -4697,8 +4624,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 4800,
       "close": 144.62,
-      "rawScore": 66.41,
-      "score": 61.41,
+      "rawScore": 66.45,
+      "score": 61.45,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 0.8% of the rising 20 EMA, RSI 58",
@@ -4728,7 +4655,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -4765,13 +4692,86 @@
       "daysListed": 1
     },
     {
+      "symbol": "MEDANTA",
+      "name": "Global Health Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 42791,
+      "close": 1591.5,
+      "rawScore": 66.41,
+      "score": 61.41,
+      "grade": "C",
+      "setup": "consolidation",
+      "setupNote": "10-day range 9.0% wide, 1.8% below the 20-day high",
+      "trigger": 1623.24,
+      "stop": 1518.81,
+      "target": 1936.54,
+      "riskPct": 6.43,
+      "rr": 3,
+      "triggerGapPct": 1.99,
+      "deliveryPct": 50.6,
+      "fundamentalsCoverage": 1,
+      "components": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 19.82,
+          "max": 20,
+          "note": "81% of 26 weeks above 10w; all checks pass"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 7.51,
+          "max": 15,
+          "note": "+4.2% vs Nifty, +6.4% vs Healthcare"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 9.35,
+          "max": 10,
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 14.26,
+          "max": 25,
+          "note": "consolidation: 10-day range 9.0% wide, 1.8% below the 20-day high"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 4.66,
+          "max": 15,
+          "note": "up-day volume 0.7×, up/down 1.36, delivery 51% vs 54% avg; weak: up-day volume 0.7×, delivery 51%"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 4.52,
+          "max": 5,
+          "note": "sales growth +34%, earnings growth +39%, ROE 15%, op. margin 17%, D/E 0.31"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 6.29,
+          "max": 10,
+          "note": "6.4% risk, 3.0R to blue-sky 3R target; weak: 6.4% risk"
+        }
+      ],
+      "firstSeen": "2026-12-28",
+      "daysListed": 1
+    },
+    {
       "symbol": "GLENMARK",
       "name": "Glenmark Pharmaceuticals Limited",
       "sector": "Healthcare",
       "marketCapCr": 92324,
       "close": 3271.3,
-      "rawScore": 66.37,
-      "score": 61.37,
+      "rawScore": 66.3,
+      "score": 61.3,
       "grade": "C",
       "setup": null,
       "setupNote": "",
@@ -4796,14 +4796,14 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+22.7% vs Nifty, +24.7% vs Healthcare"
+          "note": "+22.7% vs Nifty, +24.9% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.42,
+          "points": 9.35,
           "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
@@ -4838,73 +4838,73 @@
       "daysListed": 2
     },
     {
-      "symbol": "MEDANTA",
-      "name": "Global Health Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 42791,
-      "close": 1591.5,
-      "rawScore": 66.33,
-      "score": 61.33,
+      "symbol": "APOLLOTYRE",
+      "name": "Apollo Tyres Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 27663,
+      "close": 437.3,
+      "rawScore": 65.98,
+      "score": 60.98,
       "grade": "C",
-      "setup": "consolidation",
-      "setupNote": "10-day range 9.0% wide, 1.8% below the 20-day high",
-      "trigger": 1623.24,
-      "stop": 1518.81,
-      "target": 1936.54,
-      "riskPct": 6.43,
+      "setup": "pullback",
+      "setupNote": "Within 0.7% of the rising 20 EMA, RSI 62",
+      "trigger": 441.38,
+      "stop": 423.2,
+      "target": 495.93,
+      "riskPct": 4.12,
       "rr": 3,
-      "triggerGapPct": 1.99,
-      "deliveryPct": 50.6,
+      "triggerGapPct": 0.93,
+      "deliveryPct": 54.82,
       "fundamentalsCoverage": 1,
       "components": [
         {
           "key": "trend",
           "label": "Trend strength",
-          "points": 19.82,
+          "points": 17.66,
           "max": 20,
-          "note": "81% of 26 weeks above 10w; all checks pass"
+          "note": "65% of 26 weeks above 10w; weak: 10w > 30w, consistent weekly trend"
         },
         {
           "key": "rs",
           "label": "Relative strength",
-          "points": 7.36,
+          "points": 6.61,
           "max": 15,
-          "note": "+4.2% vs Nifty, +6.2% vs Healthcare"
+          "note": "+2.1% vs Nifty, +7.7% vs Consumer Cyclical"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.42,
+          "points": 4.88,
           "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
+          "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
         {
           "key": "setup",
           "label": "Setup quality",
-          "points": 14.26,
+          "points": 17.57,
           "max": 25,
-          "note": "consolidation: 10-day range 9.0% wide, 1.8% below the 20-day high"
+          "note": "pullback: Within 0.7% of the rising 20 EMA, RSI 62"
         },
         {
           "key": "volume",
           "label": "Volume confirmation",
-          "points": 4.66,
+          "points": 7.56,
           "max": 15,
-          "note": "up-day volume 0.7×, up/down 1.36, delivery 51% vs 54% avg; weak: up-day volume 0.7×, delivery 51%"
+          "note": "up-day volume 0.7×, up/down 2.42, delivery 55% vs 48% avg; weak: up-day volume 0.7×"
         },
         {
           "key": "fundamentals",
           "label": "Fundamental health",
-          "points": 4.52,
+          "points": 3.13,
           "max": 5,
-          "note": "sales growth +34%, earnings growth +39%, ROE 15%, op. margin 17%, D/E 0.31"
+          "note": "sales growth +17%, earnings growth +14%, ROE 11%, op. margin 8%, D/E 0.31"
         },
         {
           "key": "riskReward",
           "label": "Risk/reward",
-          "points": 6.29,
+          "points": 8.57,
           "max": 10,
-          "note": "6.4% risk, 3.0R to blue-sky 3R target; weak: 6.4% risk"
+          "note": "4.1% risk, 3.0R to 3R target; all checks pass"
         }
       ],
       "firstSeen": "2026-12-28",
@@ -4984,86 +4984,13 @@
       "daysListed": 3
     },
     {
-      "symbol": "APOLLOTYRE",
-      "name": "Apollo Tyres Limited",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 27663,
-      "close": 437.3,
-      "rawScore": 65.94,
-      "score": 60.94,
-      "grade": "C",
-      "setup": "pullback",
-      "setupNote": "Within 0.7% of the rising 20 EMA, RSI 62",
-      "trigger": 441.38,
-      "stop": 423.2,
-      "target": 495.93,
-      "riskPct": 4.12,
-      "rr": 3,
-      "triggerGapPct": 0.93,
-      "deliveryPct": 54.82,
-      "fundamentalsCoverage": 1,
-      "components": [
-        {
-          "key": "trend",
-          "label": "Trend strength",
-          "points": 17.66,
-          "max": 20,
-          "note": "65% of 26 weeks above 10w; weak: 10w > 30w, consistent weekly trend"
-        },
-        {
-          "key": "rs",
-          "label": "Relative strength",
-          "points": 6.61,
-          "max": 15,
-          "note": "+2.1% vs Nifty, +7.7% vs Consumer Cyclical"
-        },
-        {
-          "key": "sector",
-          "label": "Sector strength",
-          "points": 4.84,
-          "max": 10,
-          "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
-        },
-        {
-          "key": "setup",
-          "label": "Setup quality",
-          "points": 17.57,
-          "max": 25,
-          "note": "pullback: Within 0.7% of the rising 20 EMA, RSI 62"
-        },
-        {
-          "key": "volume",
-          "label": "Volume confirmation",
-          "points": 7.56,
-          "max": 15,
-          "note": "up-day volume 0.7×, up/down 2.42, delivery 55% vs 48% avg; weak: up-day volume 0.7×"
-        },
-        {
-          "key": "fundamentals",
-          "label": "Fundamental health",
-          "points": 3.13,
-          "max": 5,
-          "note": "sales growth +17%, earnings growth +14%, ROE 11%, op. margin 8%, D/E 0.31"
-        },
-        {
-          "key": "riskReward",
-          "label": "Risk/reward",
-          "points": 8.57,
-          "max": 10,
-          "note": "4.1% risk, 3.0R to 3R target; all checks pass"
-        }
-      ],
-      "firstSeen": "2026-12-28",
-      "daysListed": 1
-    },
-    {
       "symbol": "KDDL",
       "name": "KDDL Limited",
       "sector": "Consumer Cyclical",
       "marketCapCr": 5495,
       "close": 4467.4,
-      "rawScore": 65.82,
-      "score": 60.82,
+      "rawScore": 65.86,
+      "score": 60.86,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 0.7% of the rising 20 EMA, RSI 48, turned up today",
@@ -5093,7 +5020,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -5130,86 +5057,13 @@
       "daysListed": 1
     },
     {
-      "symbol": "APLLTD",
-      "name": "Alembic Pharmaceuticals Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 23116,
-      "close": 1176,
-      "rawScore": 65.61,
-      "score": 60.61,
-      "grade": "C",
-      "setup": null,
-      "setupNote": "",
-      "trigger": 1193.68,
-      "stop": 1108.11,
-      "target": 1450.4,
-      "riskPct": 7.17,
-      "rr": 3,
-      "triggerGapPct": 1.5,
-      "deliveryPct": 47.69,
-      "fundamentalsCoverage": 1,
-      "components": [
-        {
-          "key": "trend",
-          "label": "Trend strength",
-          "points": 19.32,
-          "max": 20,
-          "note": "69% of 26 weeks above 10w; all checks pass"
-        },
-        {
-          "key": "rs",
-          "label": "Relative strength",
-          "points": 15,
-          "max": 15,
-          "note": "+21.5% vs Nifty, +23.5% vs Healthcare"
-        },
-        {
-          "key": "sector",
-          "label": "Sector strength",
-          "points": 9.42,
-          "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
-        },
-        {
-          "key": "setup",
-          "label": "Setup quality",
-          "points": 0,
-          "max": 25,
-          "note": "no breakout, pullback or consolidation setup"
-        },
-        {
-          "key": "volume",
-          "label": "Volume confirmation",
-          "points": 11.56,
-          "max": 15,
-          "note": "up-day volume 3.9×, up/down 2.29, delivery 48% vs 54% avg; weak: delivery 48%"
-        },
-        {
-          "key": "fundamentals",
-          "label": "Fundamental health",
-          "points": 4.28,
-          "max": 5,
-          "note": "sales growth +36%, earnings growth +81%, ROE 15%, op. margin 12%, D/E 0.26"
-        },
-        {
-          "key": "riskReward",
-          "label": "Risk/reward",
-          "points": 6.03,
-          "max": 10,
-          "note": "7.2% risk, 3.0R to blue-sky 3R target; weak: 7.2% risk"
-        }
-      ],
-      "firstSeen": "2026-12-17",
-      "daysListed": 7
-    },
-    {
       "symbol": "BSE",
       "name": "BSE Limited",
       "sector": "Financial Services",
       "marketCapCr": 171488,
       "close": 4222.5,
-      "rawScore": 65.6,
-      "score": 60.6,
+      "rawScore": 65.58,
+      "score": 60.58,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 2.7% of the rising 20 EMA, RSI 58",
@@ -5234,12 +5088,12 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+16.4% vs Nifty, +24.6% vs Financial Services"
+          "note": "+16.4% vs Nifty, +24.7% vs Financial Services"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.39,
+          "points": 0.37,
           "max": 10,
           "note": "Financial Services -2.9% vs Nifty, 34% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
@@ -5276,13 +5130,86 @@
       "daysListed": 1
     },
     {
+      "symbol": "APLLTD",
+      "name": "Alembic Pharmaceuticals Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 23116,
+      "close": 1176,
+      "rawScore": 65.54,
+      "score": 60.54,
+      "grade": "C",
+      "setup": null,
+      "setupNote": "",
+      "trigger": 1193.68,
+      "stop": 1108.11,
+      "target": 1450.4,
+      "riskPct": 7.17,
+      "rr": 3,
+      "triggerGapPct": 1.5,
+      "deliveryPct": 47.69,
+      "fundamentalsCoverage": 1,
+      "components": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 19.32,
+          "max": 20,
+          "note": "69% of 26 weeks above 10w; all checks pass"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 15,
+          "max": 15,
+          "note": "+21.5% vs Nifty, +23.7% vs Healthcare"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 9.35,
+          "max": 10,
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 0,
+          "max": 25,
+          "note": "no breakout, pullback or consolidation setup"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 11.56,
+          "max": 15,
+          "note": "up-day volume 3.9×, up/down 2.29, delivery 48% vs 54% avg; weak: delivery 48%"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 4.28,
+          "max": 5,
+          "note": "sales growth +36%, earnings growth +81%, ROE 15%, op. margin 12%, D/E 0.26"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 6.03,
+          "max": 10,
+          "note": "7.2% risk, 3.0R to blue-sky 3R target; weak: 7.2% risk"
+        }
+      ],
+      "firstSeen": "2026-12-17",
+      "daysListed": 7
+    },
+    {
       "symbol": "SKYGOLD",
       "name": "Sky Gold and Diamonds Limited",
       "sector": "Consumer Cyclical",
       "marketCapCr": 15768,
       "close": 901.15,
-      "rawScore": 65.48,
-      "score": 60.48,
+      "rawScore": 65.52,
+      "score": 60.52,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 0.4% of the rising 20 EMA, RSI 45",
@@ -5312,7 +5239,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -5354,8 +5281,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 42302,
       "close": 1235,
-      "rawScore": 65.41,
-      "score": 60.41,
+      "rawScore": 65.45,
+      "score": 60.45,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 0.6% of the rising 20 EMA, RSI 57",
@@ -5385,7 +5312,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -5422,86 +5349,13 @@
       "daysListed": 3
     },
     {
-      "symbol": "YESBANK",
-      "name": "Yes Bank Limited",
-      "sector": "Financial Services",
-      "marketCapCr": 66552,
-      "close": 21.2,
-      "rawScore": 65.35,
-      "score": 60.35,
-      "grade": "C",
-      "setup": "breakout",
-      "setupNote": "Closed 4.7% above the 20-day high on 7.4× volume",
-      "trigger": 21.35,
-      "stop": 20.28,
-      "target": 24.57,
-      "riskPct": 5.03,
-      "rr": 3,
-      "triggerGapPct": 0.71,
-      "deliveryPct": 30.25,
-      "fundamentalsCoverage": 1,
-      "components": [
-        {
-          "key": "trend",
-          "label": "Trend strength",
-          "points": 12,
-          "max": 20,
-          "note": "27% of 26 weeks above 10w; weak: 20 > 50 EMA, 10w > 30w, 30w rising, consistent weekly trend"
-        },
-        {
-          "key": "rs",
-          "label": "Relative strength",
-          "points": 8.58,
-          "max": 15,
-          "note": "+4.3% vs Nifty, +12.6% vs Financial Services"
-        },
-        {
-          "key": "sector",
-          "label": "Sector strength",
-          "points": 0.39,
-          "max": 10,
-          "note": "Financial Services -2.9% vs Nifty, 34% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
-        },
-        {
-          "key": "setup",
-          "label": "Setup quality",
-          "points": 21.82,
-          "max": 25,
-          "note": "breakout: Closed 4.7% above the 20-day high on 7.4× volume"
-        },
-        {
-          "key": "volume",
-          "label": "Volume confirmation",
-          "points": 10.51,
-          "max": 15,
-          "note": "up-day volume 8.7×, up/down 2.71, delivery 30% vs 41% avg; weak: delivery 30%"
-        },
-        {
-          "key": "fundamentals",
-          "label": "Fundamental health",
-          "points": 4.01,
-          "max": 5,
-          "note": "sales growth +24%, earnings growth +62%, ROE 8%, op. margin 31%"
-        },
-        {
-          "key": "riskReward",
-          "label": "Risk/reward",
-          "points": 8.04,
-          "max": 10,
-          "note": "5.0% risk, 3.0R to 3R target; all checks pass"
-        }
-      ],
-      "firstSeen": "2026-12-28",
-      "daysListed": 1
-    },
-    {
       "symbol": "STUDDS",
       "name": "Studds Accessories Limited",
       "sector": "Consumer Cyclical",
       "marketCapCr": 1774,
       "close": 450.75,
-      "rawScore": 65.35,
-      "score": 60.35,
+      "rawScore": 65.39,
+      "score": 60.39,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 1.0% of the rising 20 EMA, RSI 44",
@@ -5531,7 +5385,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -5573,8 +5427,8 @@
       "sector": "Healthcare",
       "marketCapCr": 109095,
       "close": 1120.4,
-      "rawScore": 65.28,
-      "score": 60.28,
+      "rawScore": 65.36,
+      "score": 60.36,
       "grade": "C",
       "setup": "consolidation",
       "setupNote": "10-day range 5.7% wide, 2.0% below the 20-day high",
@@ -5597,16 +5451,16 @@
         {
           "key": "rs",
           "label": "Relative strength",
-          "points": 5.6,
+          "points": 5.75,
           "max": 15,
-          "note": "+3.0% vs Nifty, +5.0% vs Healthcare"
+          "note": "+3.0% vs Nifty, +5.2% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.42,
+          "points": 9.35,
           "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
@@ -5641,13 +5495,86 @@
       "daysListed": 1
     },
     {
+      "symbol": "YESBANK",
+      "name": "Yes Bank Limited",
+      "sector": "Financial Services",
+      "marketCapCr": 66552,
+      "close": 21.2,
+      "rawScore": 65.33,
+      "score": 60.33,
+      "grade": "C",
+      "setup": "breakout",
+      "setupNote": "Closed 4.7% above the 20-day high on 7.4× volume",
+      "trigger": 21.35,
+      "stop": 20.28,
+      "target": 24.57,
+      "riskPct": 5.03,
+      "rr": 3,
+      "triggerGapPct": 0.71,
+      "deliveryPct": 30.25,
+      "fundamentalsCoverage": 1,
+      "components": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 12,
+          "max": 20,
+          "note": "27% of 26 weeks above 10w; weak: 20 > 50 EMA, 10w > 30w, 30w rising, consistent weekly trend"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 8.58,
+          "max": 15,
+          "note": "+4.3% vs Nifty, +12.6% vs Financial Services"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 0.37,
+          "max": 10,
+          "note": "Financial Services -2.9% vs Nifty, 34% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 21.82,
+          "max": 25,
+          "note": "breakout: Closed 4.7% above the 20-day high on 7.4× volume"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 10.51,
+          "max": 15,
+          "note": "up-day volume 8.7×, up/down 2.71, delivery 30% vs 41% avg; weak: delivery 30%"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 4.01,
+          "max": 5,
+          "note": "sales growth +24%, earnings growth +62%, ROE 8%, op. margin 31%"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 8.04,
+          "max": 10,
+          "note": "5.0% risk, 3.0R to 3R target; all checks pass"
+        }
+      ],
+      "firstSeen": "2026-12-28",
+      "daysListed": 1
+    },
+    {
       "symbol": "LAURUSLABS",
       "name": "Laurus Labs Limited",
       "sector": "Healthcare",
       "marketCapCr": 153449,
       "close": 2840,
-      "rawScore": 65.24,
-      "score": 60.24,
+      "rawScore": 65.17,
+      "score": 60.17,
       "grade": "C",
       "setup": null,
       "setupNote": "",
@@ -5672,14 +5599,14 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+22.0% vs Nifty, +24.0% vs Healthcare"
+          "note": "+22.0% vs Nifty, +24.2% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.42,
+          "points": 9.35,
           "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
@@ -5719,8 +5646,8 @@
       "sector": "Healthcare",
       "marketCapCr": 32021,
       "close": 762.4,
-      "rawScore": 65.22,
-      "score": 60.22,
+      "rawScore": 65.15,
+      "score": 60.15,
       "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 0.4% of the rising 20 EMA, RSI 50",
@@ -5745,14 +5672,14 @@
           "label": "Relative strength",
           "points": 0,
           "max": 15,
-          "note": "-7.0% vs Nifty, -5.1% vs Healthcare"
+          "note": "-7.0% vs Nifty, -4.8% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.42,
+          "points": 9.35,
           "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
@@ -5792,9 +5719,9 @@
       "sector": "Industrials",
       "marketCapCr": 580637,
       "close": 4220,
-      "rawScore": 64.98,
-      "score": 59.98,
-      "grade": null,
+      "rawScore": 65.03,
+      "score": 60.03,
+      "grade": "C",
       "setup": "pullback",
       "setupNote": "Within 0.3% of the rising 20 EMA, RSI 58",
       "trigger": 4261.41,
@@ -5823,9 +5750,9 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.54,
+          "points": 0.59,
           "max": 10,
-          "note": "Industrials -1.1% vs Nifty, 30% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
+          "note": "Industrials -1.1% vs Nifty, 31% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
         {
           "key": "setup",
@@ -5857,7 +5784,7 @@
         }
       ],
       "firstSeen": "2026-12-28",
-      "daysListed": 0
+      "daysListed": 1
     },
     {
       "symbol": "QUICKHEAL",
@@ -5865,8 +5792,8 @@
       "sector": "Technology",
       "marketCapCr": 1267,
       "close": 233.39,
-      "rawScore": 64.95,
-      "score": 59.95,
+      "rawScore": 64.96,
+      "score": 59.96,
       "grade": null,
       "setup": "pullback",
       "setupNote": "Within 0.5% of the rising 20 EMA, RSI 65",
@@ -5891,12 +5818,12 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+57.2% vs Nifty, +65.4% vs Technology"
+          "note": "+57.2% vs Nifty, +65.5% vs Technology"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 1.03,
+          "points": 1.04,
           "max": 10,
           "note": "Technology -0.2% vs Nifty, 30% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
@@ -6011,8 +5938,8 @@
       "sector": "Real Estate",
       "marketCapCr": 5187,
       "close": 353.25,
-      "rawScore": 64.68,
-      "score": 59.68,
+      "rawScore": 64.75,
+      "score": 59.75,
       "grade": null,
       "setup": "consolidation",
       "setupNote": "10-day range 8.6% wide, 0.6% below the 20-day high",
@@ -6037,14 +5964,14 @@
           "label": "Relative strength",
           "points": 14.71,
           "max": 15,
-          "note": "+11.7% vs Nifty, +22.2% vs Real Estate"
+          "note": "+11.7% vs Nifty, +22.1% vs Real Estate"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.04,
+          "points": 0.11,
           "max": 10,
-          "note": "Real Estate -5.8% vs Nifty, 30% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
+          "note": "Real Estate -5.5% vs Nifty, 31% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
         {
           "key": "setup",
@@ -6079,73 +6006,73 @@
       "daysListed": 0
     },
     {
-      "symbol": "METROPOLIS",
-      "name": "Metropolis Healthcare Limited",
+      "symbol": "AGARWALEYE",
+      "name": "Dr. Agarwal's Health Care Limited",
       "sector": "Healthcare",
-      "marketCapCr": 13743,
-      "close": 662.05,
-      "rawScore": 64.53,
-      "score": 59.53,
+      "marketCapCr": 19339,
+      "close": 581.8,
+      "rawScore": 64.56,
+      "score": 59.56,
       "grade": null,
-      "setup": null,
-      "setupNote": "",
-      "trigger": 665.68,
-      "stop": 623.16,
-      "target": 793.24,
-      "riskPct": 6.39,
-      "rr": 3,
-      "triggerGapPct": 0.55,
-      "deliveryPct": 42.18,
+      "setup": "pullback",
+      "setupNote": "Within 2.2% of the rising 20 EMA, RSI 61",
+      "trigger": 585.22,
+      "stop": 567.25,
+      "target": 624.48,
+      "riskPct": 3.07,
+      "rr": 2.18,
+      "triggerGapPct": 0.59,
+      "deliveryPct": 57.42,
       "fundamentalsCoverage": 1,
       "components": [
         {
           "key": "trend",
           "label": "Trend strength",
-          "points": 19.49,
+          "points": 19.65,
           "max": 20,
-          "note": "73% of 26 weeks above 10w; all checks pass"
+          "note": "77% of 26 weeks above 10w; all checks pass"
         },
         {
           "key": "rs",
           "label": "Relative strength",
-          "points": 12.93,
+          "points": 5.02,
           "max": 15,
-          "note": "+9.5% vs Nifty, +11.5% vs Healthcare"
+          "note": "+2.5% vs Nifty, +4.7% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.42,
+          "points": 9.35,
           "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
           "label": "Setup quality",
-          "points": 0,
+          "points": 14.92,
           "max": 25,
-          "note": "no breakout, pullback or consolidation setup"
+          "note": "pullback: Within 2.2% of the rising 20 EMA, RSI 61"
         },
         {
           "key": "volume",
           "label": "Volume confirmation",
-          "points": 11.23,
+          "points": 3.08,
           "max": 15,
-          "note": "up-day volume 3.9×, up/down 2.67, delivery 42% vs 55% avg; weak: delivery 42%"
+          "note": "up-day volume 0.9×, up/down 0.39, delivery 57% vs 54% avg; weak: up-day volume 0.9×, up/down volume 0.39"
         },
         {
           "key": "fundamentals",
           "label": "Fundamental health",
-          "points": 4.31,
+          "points": 3.85,
           "max": 5,
-          "note": "sales growth +16%, earnings growth +42%, ROE 15%, op. margin 18%, D/E 0.16"
+          "note": "sales growth +31%, earnings growth +76%, ROE 10%, op. margin 15%, D/E 0.53"
         },
         {
           "key": "riskReward",
           "label": "Risk/reward",
-          "points": 7.15,
+          "points": 8.69,
           "max": 10,
-          "note": "6.4% risk, 3.0R to blue-sky 3R target; weak: 6.4% risk"
+          "note": "3.1% risk, 2.2R to 52-week high + 1%; all checks pass"
         }
       ],
       "firstSeen": "2026-12-28",
@@ -6157,8 +6084,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 3231,
       "close": 161.97,
-      "rawScore": 64.52,
-      "score": 59.52,
+      "rawScore": 64.56,
+      "score": 59.56,
       "grade": null,
       "setup": "pullback",
       "setupNote": "Within 2.9% of the rising 20 EMA, RSI 45",
@@ -6188,7 +6115,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -6225,73 +6152,73 @@
       "daysListed": 0
     },
     {
-      "symbol": "AGARWALEYE",
-      "name": "Dr. Agarwal's Health Care Limited",
+      "symbol": "METROPOLIS",
+      "name": "Metropolis Healthcare Limited",
       "sector": "Healthcare",
-      "marketCapCr": 19339,
-      "close": 581.8,
-      "rawScore": 64.48,
-      "score": 59.48,
+      "marketCapCr": 13743,
+      "close": 662.05,
+      "rawScore": 64.46,
+      "score": 59.46,
       "grade": null,
-      "setup": "pullback",
-      "setupNote": "Within 2.2% of the rising 20 EMA, RSI 61",
-      "trigger": 585.22,
-      "stop": 567.25,
-      "target": 624.48,
-      "riskPct": 3.07,
-      "rr": 2.18,
-      "triggerGapPct": 0.59,
-      "deliveryPct": 57.42,
+      "setup": null,
+      "setupNote": "",
+      "trigger": 665.68,
+      "stop": 623.16,
+      "target": 793.24,
+      "riskPct": 6.39,
+      "rr": 3,
+      "triggerGapPct": 0.55,
+      "deliveryPct": 42.18,
       "fundamentalsCoverage": 1,
       "components": [
         {
           "key": "trend",
           "label": "Trend strength",
-          "points": 19.65,
+          "points": 19.49,
           "max": 20,
-          "note": "77% of 26 weeks above 10w; all checks pass"
+          "note": "73% of 26 weeks above 10w; all checks pass"
         },
         {
           "key": "rs",
           "label": "Relative strength",
-          "points": 4.87,
+          "points": 12.93,
           "max": 15,
-          "note": "+2.5% vs Nifty, +4.5% vs Healthcare"
+          "note": "+9.5% vs Nifty, +11.7% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.42,
+          "points": 9.35,
           "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
           "label": "Setup quality",
-          "points": 14.92,
+          "points": 0,
           "max": 25,
-          "note": "pullback: Within 2.2% of the rising 20 EMA, RSI 61"
+          "note": "no breakout, pullback or consolidation setup"
         },
         {
           "key": "volume",
           "label": "Volume confirmation",
-          "points": 3.08,
+          "points": 11.23,
           "max": 15,
-          "note": "up-day volume 0.9×, up/down 0.39, delivery 57% vs 54% avg; weak: up-day volume 0.9×, up/down volume 0.39"
+          "note": "up-day volume 3.9×, up/down 2.67, delivery 42% vs 55% avg; weak: delivery 42%"
         },
         {
           "key": "fundamentals",
           "label": "Fundamental health",
-          "points": 3.85,
+          "points": 4.31,
           "max": 5,
-          "note": "sales growth +31%, earnings growth +76%, ROE 10%, op. margin 15%, D/E 0.53"
+          "note": "sales growth +16%, earnings growth +42%, ROE 15%, op. margin 18%, D/E 0.16"
         },
         {
           "key": "riskReward",
           "label": "Risk/reward",
-          "points": 8.69,
+          "points": 7.15,
           "max": 10,
-          "note": "3.1% risk, 2.2R to 52-week high + 1%; all checks pass"
+          "note": "6.4% risk, 3.0R to blue-sky 3R target; weak: 6.4% risk"
         }
       ],
       "firstSeen": "2026-12-28",
@@ -6303,8 +6230,8 @@
       "sector": "Financial Services",
       "marketCapCr": 41223,
       "close": 2482.7,
-      "rawScore": 64.41,
-      "score": 59.41,
+      "rawScore": 64.39,
+      "score": 59.39,
       "grade": null,
       "setup": "pullback",
       "setupNote": "Within 1.2% of the rising 20 EMA, RSI 58",
@@ -6334,7 +6261,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.39,
+          "points": 0.37,
           "max": 10,
           "note": "Financial Services -2.9% vs Nifty, 34% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
@@ -6365,6 +6292,79 @@
           "points": 8.46,
           "max": 10,
           "note": "2.1% risk, 2.0R to 52-week high + 1%; all checks pass"
+        }
+      ],
+      "firstSeen": "2026-12-28",
+      "daysListed": 0
+    },
+    {
+      "symbol": "MRF",
+      "name": "MRF Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 55724,
+      "close": 131390,
+      "rawScore": 64.25,
+      "score": 59.25,
+      "grade": null,
+      "setup": "pullback",
+      "setupNote": "Within 1.2% of the rising 20 EMA, RSI 62, turned up today",
+      "trigger": 131778.03,
+      "stop": 129256.42,
+      "target": 139342.85,
+      "riskPct": 1.91,
+      "rr": 3,
+      "triggerGapPct": 0.3,
+      "deliveryPct": 46.11,
+      "fundamentalsCoverage": 1,
+      "components": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 17.49,
+          "max": 20,
+          "note": "62% of 26 weeks above 10w; weak: 10w > 30w, consistent weekly trend"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 3.03,
+          "max": 15,
+          "note": "-0.8% vs Nifty, +4.8% vs Consumer Cyclical"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 4.88,
+          "max": 10,
+          "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 21.09,
+          "max": 25,
+          "note": "pullback: Within 1.2% of the rising 20 EMA, RSI 62, turned up today"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 5.05,
+          "max": 15,
+          "note": "up-day volume 0.6×, up/down 1.44, delivery 46% vs 47% avg; weak: up-day volume 0.6×, delivery 46%"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 2.71,
+          "max": 5,
+          "note": "sales growth +17%, earnings growth -26%, ROE 11%, op. margin 9%, D/E 0.19"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 10,
+          "max": 10,
+          "note": "1.9% risk, 3.0R to 3R target; all checks pass"
         }
       ],
       "firstSeen": "2026-12-28",
@@ -6444,146 +6444,73 @@
       "daysListed": 0
     },
     {
-      "symbol": "MRF",
-      "name": "MRF Limited",
-      "sector": "Consumer Cyclical",
-      "marketCapCr": 55724,
-      "close": 131390,
-      "rawScore": 64.21,
-      "score": 59.21,
+      "symbol": "SYNGENE",
+      "name": "Syngene International Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 17911,
+      "close": 445.65,
+      "rawScore": 64.11,
+      "score": 59.11,
       "grade": null,
       "setup": "pullback",
-      "setupNote": "Within 1.2% of the rising 20 EMA, RSI 62, turned up today",
-      "trigger": 131778.03,
-      "stop": 129256.42,
-      "target": 139342.85,
-      "riskPct": 1.91,
+      "setupNote": "Within 0.9% of the rising 20 EMA, RSI 43",
+      "trigger": 452,
+      "stop": 428.33,
+      "target": 523.02,
+      "riskPct": 5.24,
       "rr": 3,
-      "triggerGapPct": 0.3,
-      "deliveryPct": 46.11,
+      "triggerGapPct": 1.42,
+      "deliveryPct": 51.02,
       "fundamentalsCoverage": 1,
       "components": [
         {
           "key": "trend",
           "label": "Trend strength",
-          "points": 17.49,
+          "points": 17,
           "max": 20,
-          "note": "62% of 26 weeks above 10w; weak: 10w > 30w, consistent weekly trend"
+          "note": "38% of 26 weeks above 10w; weak: 30w rising, consistent weekly trend"
         },
         {
           "key": "rs",
           "label": "Relative strength",
-          "points": 3.03,
+          "points": 6.79,
           "max": 15,
-          "note": "-0.8% vs Nifty, +4.8% vs Consumer Cyclical"
+          "note": "+3.7% vs Nifty, +5.9% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 9.35,
           "max": 10,
-          "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
           "label": "Setup quality",
-          "points": 21.09,
+          "points": 17.91,
           "max": 25,
-          "note": "pullback: Within 1.2% of the rising 20 EMA, RSI 62, turned up today"
+          "note": "pullback: Within 0.9% of the rising 20 EMA, RSI 43"
         },
         {
           "key": "volume",
           "label": "Volume confirmation",
-          "points": 5.05,
+          "points": 3.93,
           "max": 15,
-          "note": "up-day volume 0.6×, up/down 1.44, delivery 46% vs 47% avg; weak: up-day volume 0.6×, delivery 46%"
+          "note": "up-day volume 0.8×, up/down 1.15, delivery 51% vs 51% avg; weak: up-day volume 0.8×, up/down volume 1.15, delivery 51%"
         },
         {
           "key": "fundamentals",
           "label": "Fundamental health",
-          "points": 2.71,
+          "points": 1.65,
           "max": 5,
-          "note": "sales growth +17%, earnings growth -26%, ROE 11%, op. margin 9%, D/E 0.19"
+          "note": "sales growth -9%, earnings growth -52%, ROE 4%, op. margin 13%, D/E 0.10"
         },
         {
           "key": "riskReward",
           "label": "Risk/reward",
-          "points": 10,
+          "points": 7.48,
           "max": 10,
-          "note": "1.9% risk, 3.0R to 3R target; all checks pass"
-        }
-      ],
-      "firstSeen": "2026-12-28",
-      "daysListed": 0
-    },
-    {
-      "symbol": "SAILIFE",
-      "name": "Sai Life Sciences Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 47151,
-      "close": 2218,
-      "rawScore": 64.05,
-      "score": 59.05,
-      "grade": null,
-      "setup": null,
-      "setupNote": "",
-      "trigger": 2260.51,
-      "stop": 2114.4,
-      "target": 2698.85,
-      "riskPct": 6.46,
-      "rr": 3,
-      "triggerGapPct": 1.92,
-      "deliveryPct": 45.28,
-      "fundamentalsCoverage": 1,
-      "components": [
-        {
-          "key": "trend",
-          "label": "Trend strength",
-          "points": 20,
-          "max": 20,
-          "note": "88% of 26 weeks above 10w; all checks pass"
-        },
-        {
-          "key": "rs",
-          "label": "Relative strength",
-          "points": 15,
-          "max": 15,
-          "note": "+26.2% vs Nifty, +28.1% vs Healthcare"
-        },
-        {
-          "key": "sector",
-          "label": "Sector strength",
-          "points": 9.42,
-          "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
-        },
-        {
-          "key": "setup",
-          "label": "Setup quality",
-          "points": 0,
-          "max": 25,
-          "note": "no breakout, pullback or consolidation setup"
-        },
-        {
-          "key": "volume",
-          "label": "Volume confirmation",
-          "points": 8.98,
-          "max": 15,
-          "note": "up-day volume 1.5×, up/down 1.94, delivery 45% vs 48% avg; weak: delivery 45%"
-        },
-        {
-          "key": "fundamentals",
-          "label": "Fundamental health",
-          "points": 4.34,
-          "max": 5,
-          "note": "sales growth +23%, earnings growth +17%, ROE 15%, op. margin 22%, D/E 0.23"
-        },
-        {
-          "key": "riskReward",
-          "label": "Risk/reward",
-          "points": 6.31,
-          "max": 10,
-          "note": "6.5% risk, 3.0R to blue-sky 3R target; weak: 6.5% risk"
+          "note": "5.2% risk, 3.0R to 3R target; all checks pass"
         }
       ],
       "firstSeen": "2026-12-28",
@@ -6621,14 +6548,14 @@
           "label": "Relative strength",
           "points": 11.38,
           "max": 15,
-          "note": "+7.7% vs Nifty, +20.1% vs Energy"
+          "note": "+7.7% vs Nifty, +20.6% vs Energy"
         },
         {
           "key": "sector",
           "label": "Sector strength",
           "points": 0,
           "max": 10,
-          "note": "Energy -3.5% vs Nifty, 23% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
+          "note": "Energy -3.7% vs Nifty, 21% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
         {
           "key": "setup",
@@ -6663,73 +6590,73 @@
       "daysListed": 0
     },
     {
-      "symbol": "SYNGENE",
-      "name": "Syngene International Limited",
+      "symbol": "SAILIFE",
+      "name": "Sai Life Sciences Limited",
       "sector": "Healthcare",
-      "marketCapCr": 17911,
-      "close": 445.65,
-      "rawScore": 64.03,
-      "score": 59.03,
+      "marketCapCr": 47151,
+      "close": 2218,
+      "rawScore": 63.98,
+      "score": 58.98,
       "grade": null,
-      "setup": "pullback",
-      "setupNote": "Within 0.9% of the rising 20 EMA, RSI 43",
-      "trigger": 452,
-      "stop": 428.33,
-      "target": 523.02,
-      "riskPct": 5.24,
+      "setup": null,
+      "setupNote": "",
+      "trigger": 2260.51,
+      "stop": 2114.4,
+      "target": 2698.85,
+      "riskPct": 6.46,
       "rr": 3,
-      "triggerGapPct": 1.42,
-      "deliveryPct": 51.02,
+      "triggerGapPct": 1.92,
+      "deliveryPct": 45.28,
       "fundamentalsCoverage": 1,
       "components": [
         {
           "key": "trend",
           "label": "Trend strength",
-          "points": 17,
+          "points": 20,
           "max": 20,
-          "note": "38% of 26 weeks above 10w; weak: 30w rising, consistent weekly trend"
+          "note": "88% of 26 weeks above 10w; all checks pass"
         },
         {
           "key": "rs",
           "label": "Relative strength",
-          "points": 6.64,
+          "points": 15,
           "max": 15,
-          "note": "+3.7% vs Nifty, +5.7% vs Healthcare"
+          "note": "+26.2% vs Nifty, +28.4% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.42,
+          "points": 9.35,
           "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
           "label": "Setup quality",
-          "points": 17.91,
+          "points": 0,
           "max": 25,
-          "note": "pullback: Within 0.9% of the rising 20 EMA, RSI 43"
+          "note": "no breakout, pullback or consolidation setup"
         },
         {
           "key": "volume",
           "label": "Volume confirmation",
-          "points": 3.93,
+          "points": 8.98,
           "max": 15,
-          "note": "up-day volume 0.8×, up/down 1.15, delivery 51% vs 51% avg; weak: up-day volume 0.8×, up/down volume 1.15, delivery 51%"
+          "note": "up-day volume 1.5×, up/down 1.94, delivery 45% vs 48% avg; weak: delivery 45%"
         },
         {
           "key": "fundamentals",
           "label": "Fundamental health",
-          "points": 1.65,
+          "points": 4.34,
           "max": 5,
-          "note": "sales growth -9%, earnings growth -52%, ROE 4%, op. margin 13%, D/E 0.10"
+          "note": "sales growth +23%, earnings growth +17%, ROE 15%, op. margin 22%, D/E 0.23"
         },
         {
           "key": "riskReward",
           "label": "Risk/reward",
-          "points": 7.48,
+          "points": 6.31,
           "max": 10,
-          "note": "5.2% risk, 3.0R to 3R target; all checks pass"
+          "note": "6.5% risk, 3.0R to blue-sky 3R target; weak: 6.5% risk"
         }
       ],
       "firstSeen": "2026-12-28",
@@ -6741,8 +6668,8 @@
       "sector": "Financial Services",
       "marketCapCr": 690657,
       "close": 1089.7,
-      "rawScore": 63.9,
-      "score": 58.9,
+      "rawScore": 63.88,
+      "score": 58.88,
       "grade": null,
       "setup": "pullback",
       "setupNote": "Within 0.7% of the rising 20 EMA, RSI 51, turned up today",
@@ -6767,12 +6694,12 @@
           "label": "Relative strength",
           "points": 5.38,
           "max": 15,
-          "note": "+0.5% vs Nifty, +8.7% vs Financial Services"
+          "note": "+0.5% vs Nifty, +8.8% vs Financial Services"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.39,
+          "points": 0.37,
           "max": 10,
           "note": "Financial Services -2.9% vs Nifty, 34% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
@@ -6814,8 +6741,8 @@
       "sector": "Healthcare",
       "marketCapCr": 23016,
       "close": 843.75,
-      "rawScore": 63.85,
-      "score": 58.85,
+      "rawScore": 63.78,
+      "score": 58.78,
       "grade": null,
       "setup": "pullback",
       "setupNote": "Within 0.1% of the rising 20 EMA, RSI 52",
@@ -6840,14 +6767,14 @@
           "label": "Relative strength",
           "points": 0,
           "max": 15,
-          "note": "-4.7% vs Nifty, -2.7% vs Healthcare"
+          "note": "-4.7% vs Nifty, -2.4% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.42,
+          "points": 9.35,
           "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
@@ -6887,8 +6814,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 29215,
       "close": 1146,
-      "rawScore": 63.45,
-      "score": 58.45,
+      "rawScore": 63.49,
+      "score": 58.49,
       "grade": null,
       "setup": "pullback",
       "setupNote": "Within 2.1% of the rising 20 EMA, RSI 42",
@@ -6918,7 +6845,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -6960,8 +6887,8 @@
       "sector": "Industrials",
       "marketCapCr": 54141,
       "close": 4413.4,
-      "rawScore": 63.42,
-      "score": 58.42,
+      "rawScore": 63.47,
+      "score": 58.47,
       "grade": null,
       "setup": "pullback",
       "setupNote": "Within 1.9% of the rising 20 EMA, RSI 57",
@@ -6986,14 +6913,14 @@
           "label": "Relative strength",
           "points": 9.33,
           "max": 15,
-          "note": "+5.2% vs Nifty, +14.4% vs Industrials"
+          "note": "+5.2% vs Nifty, +14.3% vs Industrials"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.54,
+          "points": 0.59,
           "max": 10,
-          "note": "Industrials -1.1% vs Nifty, 30% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
+          "note": "Industrials -1.1% vs Nifty, 31% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
         {
           "key": "setup",
@@ -7031,10 +6958,10 @@
       "symbol": "FAZE3Q",
       "name": "Faze Three Limited",
       "sector": "Consumer Cyclical",
-      "marketCapCr": 1563,
+      "marketCapCr": 1546,
       "close": 636.85,
-      "rawScore": 63.16,
-      "score": 58.16,
+      "rawScore": 63.2,
+      "score": 58.2,
       "grade": null,
       "setup": "pullback",
       "setupNote": "Within 1.9% of the rising 20 EMA, RSI 64",
@@ -7064,7 +6991,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -7101,86 +7028,13 @@
       "daysListed": 0
     },
     {
-      "symbol": "SUDEEPPHRM",
-      "name": "Sudeep Pharma Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 18083,
-      "close": 1601,
-      "rawScore": 63.08,
-      "score": 58.08,
-      "grade": null,
-      "setup": null,
-      "setupNote": "",
-      "trigger": 1611.22,
-      "stop": 1440.7,
-      "target": 1666.6,
-      "riskPct": 10.58,
-      "rr": 0.32,
-      "triggerGapPct": 0.64,
-      "deliveryPct": 47.31,
-      "fundamentalsCoverage": 1,
-      "components": [
-        {
-          "key": "trend",
-          "label": "Trend strength",
-          "points": 19.98,
-          "max": 20,
-          "note": "85% of 26 weeks above 10w; all checks pass"
-        },
-        {
-          "key": "rs",
-          "label": "Relative strength",
-          "points": 15,
-          "max": 15,
-          "note": "+26.9% vs Nifty, +28.8% vs Healthcare"
-        },
-        {
-          "key": "sector",
-          "label": "Sector strength",
-          "points": 9.42,
-          "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
-        },
-        {
-          "key": "setup",
-          "label": "Setup quality",
-          "points": 0,
-          "max": 25,
-          "note": "no breakout, pullback or consolidation setup"
-        },
-        {
-          "key": "volume",
-          "label": "Volume confirmation",
-          "points": 12.39,
-          "max": 15,
-          "note": "up-day volume 3.8×, up/down 2.29, delivery 47% vs 46% avg; weak: delivery 47%"
-        },
-        {
-          "key": "fundamentals",
-          "label": "Fundamental health",
-          "points": 4.37,
-          "max": 5,
-          "note": "sales growth +21%, earnings growth +9%, ROE 22%, op. margin 33%, D/E 0.19"
-        },
-        {
-          "key": "riskReward",
-          "label": "Risk/reward",
-          "points": 1.92,
-          "max": 10,
-          "note": "10.6% risk, 0.3R to 52-week high + 1%; weak: 10.6% risk, 0.3R to target"
-        }
-      ],
-      "firstSeen": "2026-12-28",
-      "daysListed": 0
-    },
-    {
       "symbol": "DIACABS",
       "name": "Diamond Power Infrastructure Limited",
       "sector": "Industrials",
       "marketCapCr": 24010,
       "close": 401.45,
-      "rawScore": 63.04,
-      "score": 58.04,
+      "rawScore": 63.09,
+      "score": 58.09,
       "grade": null,
       "setup": "pullback",
       "setupNote": "Within 1.5% of the rising 20 EMA, RSI 64",
@@ -7210,9 +7064,9 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.54,
+          "points": 0.59,
           "max": 10,
-          "note": "Industrials -1.1% vs Nifty, 30% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
+          "note": "Industrials -1.1% vs Nifty, 31% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
         {
           "key": "setup",
@@ -7247,13 +7101,86 @@
       "daysListed": 0
     },
     {
+      "symbol": "SUDEEPPHRM",
+      "name": "Sudeep Pharma Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 18083,
+      "close": 1601,
+      "rawScore": 63.01,
+      "score": 58.01,
+      "grade": null,
+      "setup": null,
+      "setupNote": "",
+      "trigger": 1611.22,
+      "stop": 1440.7,
+      "target": 1666.6,
+      "riskPct": 10.58,
+      "rr": 0.32,
+      "triggerGapPct": 0.64,
+      "deliveryPct": 47.31,
+      "fundamentalsCoverage": 1,
+      "components": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 19.98,
+          "max": 20,
+          "note": "85% of 26 weeks above 10w; all checks pass"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 15,
+          "max": 15,
+          "note": "+26.9% vs Nifty, +29.1% vs Healthcare"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 9.35,
+          "max": 10,
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 0,
+          "max": 25,
+          "note": "no breakout, pullback or consolidation setup"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 12.39,
+          "max": 15,
+          "note": "up-day volume 3.8×, up/down 2.29, delivery 47% vs 46% avg; weak: delivery 47%"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 4.37,
+          "max": 5,
+          "note": "sales growth +21%, earnings growth +9%, ROE 22%, op. margin 33%, D/E 0.19"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 1.92,
+          "max": 10,
+          "note": "10.6% risk, 0.3R to 52-week high + 1%; weak: 10.6% risk, 0.3R to target"
+        }
+      ],
+      "firstSeen": "2026-12-28",
+      "daysListed": 0
+    },
+    {
       "symbol": "M&M",
       "name": "Mahindra & Mahindra Limited",
       "sector": "Consumer Cyclical",
       "marketCapCr": 414503,
       "close": 3452,
-      "rawScore": 62.96,
-      "score": 57.96,
+      "rawScore": 63,
+      "score": 58,
       "grade": null,
       "setup": "consolidation",
       "setupNote": "10-day range 4.0% wide, 2.6% below the 20-day high",
@@ -7283,7 +7210,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -7325,8 +7252,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 42206,
       "close": 3000.5,
-      "rawScore": 62.95,
-      "score": 57.95,
+      "rawScore": 62.99,
+      "score": 57.99,
       "grade": null,
       "setup": "consolidation",
       "setupNote": "10-day range 8.6% wide, 2.2% below the 20-day high",
@@ -7356,7 +7283,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -7398,8 +7325,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 8043,
       "close": 1641.4,
-      "rawScore": 62.84,
-      "score": 57.84,
+      "rawScore": 62.88,
+      "score": 57.88,
       "grade": null,
       "setup": "pullback",
       "setupNote": "Within 2.2% of the rising 20 EMA, RSI 63",
@@ -7429,7 +7356,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -7471,8 +7398,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 35220,
       "close": 414.35,
-      "rawScore": 62.8,
-      "score": 57.8,
+      "rawScore": 62.84,
+      "score": 57.84,
       "grade": null,
       "setup": "breakout",
       "setupNote": "Closed 0.6% above the 20-day high on 1.3× volume",
@@ -7502,7 +7429,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -7617,8 +7544,8 @@
       "sector": "Healthcare",
       "marketCapCr": 2860,
       "close": 231.93,
-      "rawScore": 62.45,
-      "score": 57.45,
+      "rawScore": 62.54,
+      "score": 57.54,
       "grade": null,
       "setup": "pullback",
       "setupNote": "Within 0.7% of the rising 20 EMA, RSI 52",
@@ -7641,16 +7568,16 @@
         {
           "key": "rs",
           "label": "Relative strength",
-          "points": 1.9,
+          "points": 2.06,
           "max": 15,
-          "note": "+0.5% vs Nifty, +2.4% vs Healthcare"
+          "note": "+0.5% vs Nifty, +2.7% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.42,
+          "points": 9.35,
           "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
@@ -7690,8 +7617,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 176596,
       "close": 166.12,
-      "rawScore": 62.42,
-      "score": 57.42,
+      "rawScore": 62.46,
+      "score": 57.46,
       "grade": null,
       "setup": "pullback",
       "setupNote": "Within 0.1% of the rising 20 EMA, RSI 49, turned up today",
@@ -7721,7 +7648,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -7763,8 +7690,8 @@
       "sector": "Industrials",
       "marketCapCr": 14597,
       "close": 1400.1,
-      "rawScore": 62.19,
-      "score": 57.19,
+      "rawScore": 62.24,
+      "score": 57.24,
       "grade": null,
       "setup": "pullback",
       "setupNote": "Within 0.3% of the rising 20 EMA, RSI 51",
@@ -7789,14 +7716,14 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+19.9% vs Nifty, +29.1% vs Industrials"
+          "note": "+19.9% vs Nifty, +29.0% vs Industrials"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.54,
+          "points": 0.59,
           "max": 10,
-          "note": "Industrials -1.1% vs Nifty, 30% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
+          "note": "Industrials -1.1% vs Nifty, 31% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
         {
           "key": "setup",
@@ -7836,8 +7763,8 @@
       "sector": "Industrials",
       "marketCapCr": 26916,
       "close": 1183.5,
-      "rawScore": 62.17,
-      "score": 57.17,
+      "rawScore": 62.22,
+      "score": 57.22,
       "grade": null,
       "setup": "pullback",
       "setupNote": "Within 3.0% of the rising 20 EMA, RSI 50",
@@ -7862,14 +7789,14 @@
           "label": "Relative strength",
           "points": 10.96,
           "max": 15,
-          "note": "+7.2% vs Nifty, +16.3% vs Industrials"
+          "note": "+7.2% vs Nifty, +16.2% vs Industrials"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.54,
+          "points": 0.59,
           "max": 10,
-          "note": "Industrials -1.1% vs Nifty, 30% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
+          "note": "Industrials -1.1% vs Nifty, 31% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
         {
           "key": "setup",
@@ -7909,8 +7836,8 @@
       "sector": "Healthcare",
       "marketCapCr": 20117,
       "close": 1984.7,
-      "rawScore": 62.09,
-      "score": 57.09,
+      "rawScore": 62.02,
+      "score": 57.02,
       "grade": null,
       "setup": null,
       "setupNote": "",
@@ -7935,14 +7862,14 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+16.6% vs Nifty, +18.6% vs Healthcare"
+          "note": "+16.6% vs Nifty, +18.8% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.42,
+          "points": 9.35,
           "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
@@ -7977,86 +7904,13 @@
       "daysListed": 0
     },
     {
-      "symbol": "AKUMS",
-      "name": "Akums Drugs and Pharmaceuticals Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 14310,
-      "close": 934.65,
-      "rawScore": 61.82,
-      "score": 56.82,
-      "grade": null,
-      "setup": null,
-      "setupNote": "",
-      "trigger": 971.44,
-      "stop": 909.68,
-      "target": 1156.71,
-      "riskPct": 6.36,
-      "rr": 3,
-      "triggerGapPct": 3.94,
-      "deliveryPct": 49.28,
-      "fundamentalsCoverage": 1,
-      "components": [
-        {
-          "key": "trend",
-          "label": "Trend strength",
-          "points": 19.49,
-          "max": 20,
-          "note": "73% of 26 weeks above 10w; all checks pass"
-        },
-        {
-          "key": "rs",
-          "label": "Relative strength",
-          "points": 15,
-          "max": 15,
-          "note": "+14.9% vs Nifty, +16.8% vs Healthcare"
-        },
-        {
-          "key": "sector",
-          "label": "Sector strength",
-          "points": 9.42,
-          "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
-        },
-        {
-          "key": "setup",
-          "label": "Setup quality",
-          "points": 0,
-          "max": 25,
-          "note": "no breakout, pullback or consolidation setup"
-        },
-        {
-          "key": "volume",
-          "label": "Volume confirmation",
-          "points": 8.76,
-          "max": 15,
-          "note": "up-day volume 1.3×, up/down 3.26, delivery 49% vs 49% avg; weak: up-day volume 1.3×, delivery 49%"
-        },
-        {
-          "key": "fundamentals",
-          "label": "Fundamental health",
-          "points": 3.92,
-          "max": 5,
-          "note": "sales growth +32%, earnings growth +177%, ROE 11%, op. margin 10%, D/E 0.03"
-        },
-        {
-          "key": "riskReward",
-          "label": "Risk/reward",
-          "points": 5.23,
-          "max": 10,
-          "note": "6.4% risk, 3.0R to blue-sky 3R target; weak: 6.4% risk, 3.9% to trigger"
-        }
-      ],
-      "firstSeen": "2026-12-28",
-      "daysListed": 0
-    },
-    {
       "symbol": "LENSKART",
       "name": "Lenskart Solutions Limited",
       "sector": "Healthcare",
       "marketCapCr": 124269,
       "close": 717.25,
-      "rawScore": 61.77,
-      "score": 56.77,
+      "rawScore": 61.85,
+      "score": 56.85,
       "grade": null,
       "setup": "pullback",
       "setupNote": "Within 0.1% of the rising 20 EMA, RSI 48",
@@ -8079,16 +7933,16 @@
         {
           "key": "rs",
           "label": "Relative strength",
-          "points": 0.82,
+          "points": 0.97,
           "max": 15,
-          "note": "-0.6% vs Nifty, +1.3% vs Healthcare"
+          "note": "-0.6% vs Nifty, +1.6% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.42,
+          "points": 9.35,
           "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
@@ -8117,6 +7971,152 @@
           "points": 8.25,
           "max": 10,
           "note": "3.3% risk, 2.1R to 52-week high + 1%; all checks pass"
+        }
+      ],
+      "firstSeen": "2026-12-28",
+      "daysListed": 0
+    },
+    {
+      "symbol": "TORNTPHARM",
+      "name": "Torrent Pharmaceuticals Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 197031,
+      "close": 5180,
+      "rawScore": 61.75,
+      "score": 56.75,
+      "grade": null,
+      "setup": "pullback",
+      "setupNote": "Within 2.2% of the rising 20 EMA, RSI 60, turned up today",
+      "trigger": 5194.87,
+      "stop": 5028.5,
+      "target": 5372.7,
+      "riskPct": 3.2,
+      "rr": 1.07,
+      "triggerGapPct": 0.29,
+      "deliveryPct": 56.41,
+      "fundamentalsCoverage": 1,
+      "components": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 18.99,
+          "max": 20,
+          "note": "62% of 26 weeks above 10w; weak: consistent weekly trend"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 0.96,
+          "max": 15,
+          "note": "-0.7% vs Nifty, +1.5% vs Healthcare"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 9.35,
+          "max": 10,
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 19.5,
+          "max": 25,
+          "note": "pullback: Within 2.2% of the rising 20 EMA, RSI 60, turned up today"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 3.96,
+          "max": 15,
+          "note": "up-day volume 0.5×, up/down 1.19, delivery 56% vs 61% avg; weak: up-day volume 0.5×, up/down volume 1.19, delivery 56%"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 3.32,
+          "max": 5,
+          "note": "sales growth +51%, earnings growth -20%, ROE 16%, op. margin 22%, D/E 0.77"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 5.67,
+          "max": 10,
+          "note": "3.2% risk, 1.1R to 52-week high + 1%; weak: 1.1R to target"
+        }
+      ],
+      "firstSeen": "2026-12-28",
+      "daysListed": 0
+    },
+    {
+      "symbol": "AKUMS",
+      "name": "Akums Drugs and Pharmaceuticals Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 14310,
+      "close": 934.65,
+      "rawScore": 61.75,
+      "score": 56.75,
+      "grade": null,
+      "setup": null,
+      "setupNote": "",
+      "trigger": 971.44,
+      "stop": 909.68,
+      "target": 1156.71,
+      "riskPct": 6.36,
+      "rr": 3,
+      "triggerGapPct": 3.94,
+      "deliveryPct": 49.28,
+      "fundamentalsCoverage": 1,
+      "components": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 19.49,
+          "max": 20,
+          "note": "73% of 26 weeks above 10w; all checks pass"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 15,
+          "max": 15,
+          "note": "+14.9% vs Nifty, +17.1% vs Healthcare"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 9.35,
+          "max": 10,
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 0,
+          "max": 25,
+          "note": "no breakout, pullback or consolidation setup"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 8.76,
+          "max": 15,
+          "note": "up-day volume 1.3×, up/down 3.26, delivery 49% vs 49% avg; weak: up-day volume 1.3×, delivery 49%"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 3.92,
+          "max": 5,
+          "note": "sales growth +32%, earnings growth +177%, ROE 11%, op. margin 10%, D/E 0.03"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 5.23,
+          "max": 10,
+          "note": "6.4% risk, 3.0R to blue-sky 3R target; weak: 6.4% risk, 3.9% to trigger"
         }
       ],
       "firstSeen": "2026-12-28",
@@ -8196,73 +8196,73 @@
       "daysListed": 0
     },
     {
-      "symbol": "TORNTPHARM",
-      "name": "Torrent Pharmaceuticals Limited",
-      "sector": "Healthcare",
-      "marketCapCr": 197031,
-      "close": 5180,
-      "rawScore": 61.67,
-      "score": 56.67,
+      "symbol": "JAYKAY",
+      "name": "Jaykay Enterprises Limited",
+      "sector": "Industrials",
+      "marketCapCr": 3134,
+      "close": 207.76,
+      "rawScore": 61.61,
+      "score": 56.61,
       "grade": null,
       "setup": "pullback",
-      "setupNote": "Within 2.2% of the rising 20 EMA, RSI 60, turned up today",
-      "trigger": 5194.87,
-      "stop": 5028.5,
-      "target": 5372.7,
-      "riskPct": 3.2,
-      "rr": 1.07,
-      "triggerGapPct": 0.29,
-      "deliveryPct": 56.41,
+      "setupNote": "Within 0.4% of the rising 20 EMA, RSI 65",
+      "trigger": 210.48,
+      "stop": 201.3,
+      "target": 238.02,
+      "riskPct": 4.36,
+      "rr": 3,
+      "triggerGapPct": 1.31,
+      "deliveryPct": 37.02,
       "fundamentalsCoverage": 1,
       "components": [
         {
           "key": "trend",
           "label": "Trend strength",
-          "points": 18.99,
+          "points": 18.83,
           "max": 20,
-          "note": "62% of 26 weeks above 10w; weak: consistent weekly trend"
+          "note": "58% of 26 weeks above 10w; weak: consistent weekly trend"
         },
         {
           "key": "rs",
           "label": "Relative strength",
-          "points": 0.81,
+          "points": 8.25,
           "max": 15,
-          "note": "-0.7% vs Nifty, +1.3% vs Healthcare"
+          "note": "+3.9% vs Nifty, +13.0% vs Industrials"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.42,
+          "points": 0.59,
           "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
+          "note": "Industrials -1.1% vs Nifty, 31% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
         {
           "key": "setup",
           "label": "Setup quality",
-          "points": 19.5,
+          "points": 17.56,
           "max": 25,
-          "note": "pullback: Within 2.2% of the rising 20 EMA, RSI 60, turned up today"
+          "note": "pullback: Within 0.4% of the rising 20 EMA, RSI 65"
         },
         {
           "key": "volume",
           "label": "Volume confirmation",
-          "points": 3.96,
+          "points": 5.2,
           "max": 15,
-          "note": "up-day volume 0.5×, up/down 1.19, delivery 56% vs 61% avg; weak: up-day volume 0.5×, up/down volume 1.19, delivery 56%"
+          "note": "up-day volume 0.0×, up/down 2.86, delivery 37% vs 39% avg; weak: up-day volume 0.0×, delivery 37%"
         },
         {
           "key": "fundamentals",
           "label": "Fundamental health",
-          "points": 3.32,
+          "points": 3,
           "max": 5,
-          "note": "sales growth +51%, earnings growth -20%, ROE 16%, op. margin 22%, D/E 0.77"
+          "note": "sales growth +36%, earnings growth -8%, ROE 31%, op. margin -0%, D/E 0.09"
         },
         {
           "key": "riskReward",
           "label": "Risk/reward",
-          "points": 5.67,
+          "points": 8.18,
           "max": 10,
-          "note": "3.2% risk, 1.1R to 52-week high + 1%; weak: 1.1R to target"
+          "note": "4.4% risk, 3.0R to 3R target; all checks pass"
         }
       ],
       "firstSeen": "2026-12-28",
@@ -8342,86 +8342,13 @@
       "daysListed": 0
     },
     {
-      "symbol": "JAYKAY",
-      "name": "Jaykay Enterprises Limited",
-      "sector": "Industrials",
-      "marketCapCr": 3134,
-      "close": 207.76,
-      "rawScore": 61.56,
-      "score": 56.56,
-      "grade": null,
-      "setup": "pullback",
-      "setupNote": "Within 0.4% of the rising 20 EMA, RSI 65",
-      "trigger": 210.48,
-      "stop": 201.3,
-      "target": 238.02,
-      "riskPct": 4.36,
-      "rr": 3,
-      "triggerGapPct": 1.31,
-      "deliveryPct": 37.02,
-      "fundamentalsCoverage": 1,
-      "components": [
-        {
-          "key": "trend",
-          "label": "Trend strength",
-          "points": 18.83,
-          "max": 20,
-          "note": "58% of 26 weeks above 10w; weak: consistent weekly trend"
-        },
-        {
-          "key": "rs",
-          "label": "Relative strength",
-          "points": 8.25,
-          "max": 15,
-          "note": "+3.9% vs Nifty, +13.1% vs Industrials"
-        },
-        {
-          "key": "sector",
-          "label": "Sector strength",
-          "points": 0.54,
-          "max": 10,
-          "note": "Industrials -1.1% vs Nifty, 30% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
-        },
-        {
-          "key": "setup",
-          "label": "Setup quality",
-          "points": 17.56,
-          "max": 25,
-          "note": "pullback: Within 0.4% of the rising 20 EMA, RSI 65"
-        },
-        {
-          "key": "volume",
-          "label": "Volume confirmation",
-          "points": 5.2,
-          "max": 15,
-          "note": "up-day volume 0.0×, up/down 2.86, delivery 37% vs 39% avg; weak: up-day volume 0.0×, delivery 37%"
-        },
-        {
-          "key": "fundamentals",
-          "label": "Fundamental health",
-          "points": 3,
-          "max": 5,
-          "note": "sales growth +36%, earnings growth -8%, ROE 31%, op. margin -0%, D/E 0.09"
-        },
-        {
-          "key": "riskReward",
-          "label": "Risk/reward",
-          "points": 8.18,
-          "max": 10,
-          "note": "4.4% risk, 3.0R to 3R target; all checks pass"
-        }
-      ],
-      "firstSeen": "2026-12-28",
-      "daysListed": 0
-    },
-    {
       "symbol": "SBIN",
       "name": "State Bank of India",
       "sector": "Financial Services",
       "marketCapCr": 1017029,
       "close": 1101.8,
-      "rawScore": 61.48,
-      "score": 56.48,
+      "rawScore": 61.46,
+      "score": 56.46,
       "grade": null,
       "setup": "pullback",
       "setupNote": "Within 0.1% of the rising 20 EMA, RSI 42, turned up today",
@@ -8446,12 +8373,12 @@
           "label": "Relative strength",
           "points": 5.81,
           "max": 15,
-          "note": "+1.0% vs Nifty, +9.2% vs Financial Services"
+          "note": "+1.0% vs Nifty, +9.3% vs Financial Services"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.39,
+          "points": 0.37,
           "max": 10,
           "note": "Financial Services -2.9% vs Nifty, 34% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
@@ -8566,8 +8493,8 @@
       "sector": "Financial Services",
       "marketCapCr": 49343,
       "close": 523.15,
-      "rawScore": 61.38,
-      "score": 56.38,
+      "rawScore": 61.36,
+      "score": 56.36,
       "grade": null,
       "setup": "pullback",
       "setupNote": "Within 0.8% of the rising 20 EMA, RSI 57",
@@ -8597,7 +8524,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.39,
+          "points": 0.37,
           "max": 10,
           "note": "Financial Services -2.9% vs Nifty, 34% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
@@ -8665,14 +8592,14 @@
           "label": "Relative strength",
           "points": 9.98,
           "max": 15,
-          "note": "+6.0% vs Nifty, +18.4% vs Energy"
+          "note": "+6.0% vs Nifty, +18.9% vs Energy"
         },
         {
           "key": "sector",
           "label": "Sector strength",
           "points": 0,
           "max": 10,
-          "note": "Energy -3.5% vs Nifty, 23% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
+          "note": "Energy -3.7% vs Nifty, 21% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
         {
           "key": "setup",
@@ -8712,8 +8639,8 @@
       "sector": "Industrials",
       "marketCapCr": 118834,
       "close": 3336.9,
-      "rawScore": 60.48,
-      "score": 55.48,
+      "rawScore": 60.53,
+      "score": 55.53,
       "grade": null,
       "setup": "pullback",
       "setupNote": "Within 0.3% of the rising 20 EMA, RSI 56",
@@ -8738,14 +8665,14 @@
           "label": "Relative strength",
           "points": 5.67,
           "max": 15,
-          "note": "+0.8% vs Nifty, +10.0% vs Industrials"
+          "note": "+0.8% vs Nifty, +9.9% vs Industrials"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.54,
+          "points": 0.59,
           "max": 10,
-          "note": "Industrials -1.1% vs Nifty, 30% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
+          "note": "Industrials -1.1% vs Nifty, 31% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
         {
           "key": "setup",
@@ -8785,8 +8712,8 @@
       "sector": "Industrials",
       "marketCapCr": 16729,
       "close": 1859.8,
-      "rawScore": 60.45,
-      "score": 55.45,
+      "rawScore": 60.5,
+      "score": 55.5,
       "grade": null,
       "setup": "pullback",
       "setupNote": "Within 1.4% of the rising 20 EMA, RSI 44",
@@ -8811,14 +8738,14 @@
           "label": "Relative strength",
           "points": 7.63,
           "max": 15,
-          "note": "+3.2% vs Nifty, +12.3% vs Industrials"
+          "note": "+3.2% vs Nifty, +12.2% vs Industrials"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.54,
+          "points": 0.59,
           "max": 10,
-          "note": "Industrials -1.1% vs Nifty, 30% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
+          "note": "Industrials -1.1% vs Nifty, 31% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
         {
           "key": "setup",
@@ -8858,8 +8785,8 @@
       "sector": "Industrials",
       "marketCapCr": 18408,
       "close": 312.6,
-      "rawScore": 60.38,
-      "score": 55.38,
+      "rawScore": 60.43,
+      "score": 55.43,
       "grade": null,
       "setup": "pullback",
       "setupNote": "Within 1.4% of the rising 20 EMA, RSI 47",
@@ -8889,9 +8816,9 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.54,
+          "points": 0.59,
           "max": 10,
-          "note": "Industrials -1.1% vs Nifty, 30% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
+          "note": "Industrials -1.1% vs Nifty, 31% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
         {
           "key": "setup",
@@ -8931,8 +8858,8 @@
       "sector": "Industrials",
       "marketCapCr": 20087,
       "close": 2411.7,
-      "rawScore": 60.36,
-      "score": 55.36,
+      "rawScore": 60.41,
+      "score": 55.41,
       "grade": null,
       "setup": "pullback",
       "setupNote": "Within 2.8% of the rising 20 EMA, RSI 48",
@@ -8957,14 +8884,14 @@
           "label": "Relative strength",
           "points": 10.44,
           "max": 15,
-          "note": "+6.5% vs Nifty, +15.7% vs Industrials"
+          "note": "+6.5% vs Nifty, +15.6% vs Industrials"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.54,
+          "points": 0.59,
           "max": 10,
-          "note": "Industrials -1.1% vs Nifty, 30% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
+          "note": "Industrials -1.1% vs Nifty, 31% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
         {
           "key": "setup",
@@ -9004,8 +8931,8 @@
       "sector": "Consumer Cyclical",
       "marketCapCr": 5233,
       "close": 630.4,
-      "rawScore": 60.35,
-      "score": 55.35,
+      "rawScore": 60.39,
+      "score": 55.39,
       "grade": null,
       "setup": "pullback",
       "setupNote": "Within 2.3% of the rising 20 EMA, RSI 57",
@@ -9035,7 +8962,7 @@
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 4.84,
+          "points": 4.88,
           "max": 10,
           "note": "Consumer Cyclical +0.7% vs Nifty, 43% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth"
         },
@@ -9072,6 +8999,79 @@
       "daysListed": 0
     },
     {
+      "symbol": "BHEL",
+      "name": "Bharat Heavy Electricals Limited",
+      "sector": "Industrials",
+      "marketCapCr": 157877,
+      "close": 453.4,
+      "rawScore": 60.33,
+      "score": 55.33,
+      "grade": null,
+      "setup": "consolidation",
+      "setupNote": "10-day range 7.9% wide, 1.4% below the 20-day high",
+      "trigger": 460.82,
+      "stop": 440.1,
+      "target": 522.97,
+      "riskPct": 4.5,
+      "rr": 3,
+      "triggerGapPct": 1.64,
+      "deliveryPct": 39.05,
+      "fundamentalsCoverage": 1,
+      "components": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 19.49,
+          "max": 20,
+          "note": "73% of 26 weeks above 10w; all checks pass"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 7.88,
+          "max": 15,
+          "note": "+3.5% vs Nifty, +12.5% vs Industrials"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 0.59,
+          "max": 10,
+          "note": "Industrials -1.1% vs Nifty, 31% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 15.69,
+          "max": 25,
+          "note": "consolidation: 10-day range 7.9% wide, 1.4% below the 20-day high"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 4.94,
+          "max": 15,
+          "note": "up-day volume 0.9×, up/down 1.43, delivery 39% vs 41% avg; weak: up-day volume 0.9×, delivery 39%"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 3.84,
+          "max": 5,
+          "note": "sales growth +27%, earnings growth +119%, ROE 11%, op. margin 8%, D/E 0.22"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 7.9,
+          "max": 10,
+          "note": "4.5% risk, 3.0R to blue-sky 3R target; all checks pass"
+        }
+      ],
+      "firstSeen": "2026-12-28",
+      "daysListed": 0
+    },
+    {
       "symbol": "RELIGARE",
       "name": "Religare Enterprises Limited",
       "sector": "Financial Services",
@@ -9101,14 +9101,14 @@
         {
           "key": "rs",
           "label": "Relative strength",
-          "points": 3.26,
+          "points": 3.28,
           "max": 15,
-          "note": "-3.1% vs Nifty, +5.2% vs Financial Services"
+          "note": "-3.1% vs Nifty, +5.3% vs Financial Services"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 0.39,
+          "points": 0.37,
           "max": 10,
           "note": "Financial Services -2.9% vs Nifty, 34% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
@@ -9139,79 +9139,6 @@
           "points": 8.71,
           "max": 10,
           "note": "4.1% risk, 3.0R to 3R target; all checks pass"
-        }
-      ],
-      "firstSeen": "2026-12-28",
-      "daysListed": 0
-    },
-    {
-      "symbol": "BHEL",
-      "name": "Bharat Heavy Electricals Limited",
-      "sector": "Industrials",
-      "marketCapCr": 157877,
-      "close": 453.4,
-      "rawScore": 60.28,
-      "score": 55.28,
-      "grade": null,
-      "setup": "consolidation",
-      "setupNote": "10-day range 7.9% wide, 1.4% below the 20-day high",
-      "trigger": 460.82,
-      "stop": 440.1,
-      "target": 522.97,
-      "riskPct": 4.5,
-      "rr": 3,
-      "triggerGapPct": 1.64,
-      "deliveryPct": 39.05,
-      "fundamentalsCoverage": 1,
-      "components": [
-        {
-          "key": "trend",
-          "label": "Trend strength",
-          "points": 19.49,
-          "max": 20,
-          "note": "73% of 26 weeks above 10w; all checks pass"
-        },
-        {
-          "key": "rs",
-          "label": "Relative strength",
-          "points": 7.88,
-          "max": 15,
-          "note": "+3.5% vs Nifty, +12.6% vs Industrials"
-        },
-        {
-          "key": "sector",
-          "label": "Sector strength",
-          "points": 0.54,
-          "max": 10,
-          "note": "Industrials -1.1% vs Nifty, 30% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
-        },
-        {
-          "key": "setup",
-          "label": "Setup quality",
-          "points": 15.69,
-          "max": 25,
-          "note": "consolidation: 10-day range 7.9% wide, 1.4% below the 20-day high"
-        },
-        {
-          "key": "volume",
-          "label": "Volume confirmation",
-          "points": 4.94,
-          "max": 15,
-          "note": "up-day volume 0.9×, up/down 1.43, delivery 39% vs 41% avg; weak: up-day volume 0.9×, delivery 39%"
-        },
-        {
-          "key": "fundamentals",
-          "label": "Fundamental health",
-          "points": 3.84,
-          "max": 5,
-          "note": "sales growth +27%, earnings growth +119%, ROE 11%, op. margin 8%, D/E 0.22"
-        },
-        {
-          "key": "riskReward",
-          "label": "Risk/reward",
-          "points": 7.9,
-          "max": 10,
-          "note": "4.5% risk, 3.0R to blue-sky 3R target; all checks pass"
         }
       ],
       "firstSeen": "2026-12-28",
@@ -9291,13 +9218,86 @@
       "daysListed": 0
     },
     {
+      "symbol": "BBOX",
+      "name": "Black Box Limited",
+      "sector": "Technology",
+      "marketCapCr": 17654,
+      "close": 994.05,
+      "rawScore": 59.98,
+      "score": 54.98,
+      "grade": null,
+      "setup": "pullback",
+      "setupNote": "Within 2.9% of the rising 20 EMA, RSI 44",
+      "trigger": 1029.2,
+      "stop": 970.05,
+      "target": 1176.65,
+      "riskPct": 5.75,
+      "rr": 2.49,
+      "triggerGapPct": 3.54,
+      "deliveryPct": 23.46,
+      "fundamentalsCoverage": 1,
+      "components": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 15.33,
+          "max": 20,
+          "note": "58% of 26 weeks above 10w; weak: close > 20 EMA, consistent weekly trend"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 15,
+          "max": 15,
+          "note": "+15.9% vs Nifty, +24.2% vs Technology"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 1.04,
+          "max": 10,
+          "note": "Technology -0.2% vs Nifty, 30% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 14.53,
+          "max": 25,
+          "note": "pullback: Within 2.9% of the rising 20 EMA, RSI 44"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 4.5,
+          "max": 15,
+          "note": "up-day volume 0.7×, up/down 2.78, delivery 23% vs 29% avg; weak: up-day volume 0.7×, delivery 23%"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 3.7,
+          "max": 5,
+          "note": "sales growth +22%, earnings growth +26%, ROE 21%, op. margin 7%, D/E 1.10"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 5.88,
+          "max": 10,
+          "note": "5.7% risk, 2.5R to 52-week high + 1%; weak: 5.7% risk, 3.5% to trigger"
+        }
+      ],
+      "firstSeen": "2026-12-28",
+      "daysListed": 0
+    },
+    {
       "symbol": "UNICHEMLAB",
       "name": "Unichem Laboratories Limited",
       "sector": "Healthcare",
       "marketCapCr": 3576,
       "close": 507.9,
-      "rawScore": 60.01,
-      "score": 55.01,
+      "rawScore": 59.94,
+      "score": 54.94,
       "grade": null,
       "setup": "pullback",
       "setupNote": "Within 0.7% of the rising 20 EMA, RSI 58",
@@ -9322,14 +9322,14 @@
           "label": "Relative strength",
           "points": 0,
           "max": 15,
-          "note": "-5.6% vs Nifty, -3.7% vs Healthcare"
+          "note": "-5.6% vs Nifty, -3.4% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 9.42,
+          "points": 9.35,
           "max": 10,
-          "note": "Healthcare +4.6% vs Nifty, 66% above 50-DMA; all checks pass"
+          "note": "Healthcare +4.5% vs Nifty, 66% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
@@ -9364,73 +9364,73 @@
       "daysListed": 0
     },
     {
-      "symbol": "BBOX",
-      "name": "Black Box Limited",
-      "sector": "Technology",
-      "marketCapCr": 17654,
-      "close": 994.05,
-      "rawScore": 59.97,
-      "score": 54.97,
+      "symbol": "NELCAST",
+      "name": "Nelcast Limited",
+      "sector": "Industrials",
+      "marketCapCr": 1680,
+      "close": 192.62,
+      "rawScore": 59.67,
+      "score": 54.67,
       "grade": null,
       "setup": "pullback",
-      "setupNote": "Within 2.9% of the rising 20 EMA, RSI 44",
-      "trigger": 1029.2,
-      "stop": 970.05,
-      "target": 1176.65,
-      "riskPct": 5.75,
-      "rr": 2.49,
-      "triggerGapPct": 3.54,
-      "deliveryPct": 23.46,
+      "setupNote": "Within 1.2% of the rising 20 EMA, RSI 65",
+      "trigger": 210.2,
+      "stop": 190,
+      "target": 224.17,
+      "riskPct": 9.61,
+      "rr": 0.69,
+      "triggerGapPct": 9.13,
+      "deliveryPct": 37.44,
       "fundamentalsCoverage": 1,
       "components": [
         {
           "key": "trend",
           "label": "Trend strength",
-          "points": 15.33,
+          "points": 18.5,
           "max": 20,
-          "note": "58% of 26 weeks above 10w; weak: close > 20 EMA, consistent weekly trend"
+          "note": "50% of 26 weeks above 10w; weak: consistent weekly trend"
         },
         {
           "key": "rs",
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+15.9% vs Nifty, +24.1% vs Technology"
+          "note": "+42.4% vs Nifty, +51.5% vs Industrials"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 1.03,
+          "points": 0.59,
           "max": 10,
-          "note": "Technology -0.2% vs Nifty, 30% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
+          "note": "Industrials -1.1% vs Nifty, 31% above 50-DMA; weak: sector lagging Nifty, narrow sector breadth, sector index below 50-DMA"
         },
         {
           "key": "setup",
           "label": "Setup quality",
-          "points": 14.53,
+          "points": 16.25,
           "max": 25,
-          "note": "pullback: Within 2.9% of the rising 20 EMA, RSI 44"
+          "note": "pullback: Within 1.2% of the rising 20 EMA, RSI 65"
         },
         {
           "key": "volume",
           "label": "Volume confirmation",
-          "points": 4.5,
+          "points": 5.84,
           "max": 15,
-          "note": "up-day volume 0.7×, up/down 2.78, delivery 23% vs 29% avg; weak: up-day volume 0.7×, delivery 23%"
+          "note": "up-day volume 0.7×, up/down 9.43, delivery 37% vs 36% avg; weak: up-day volume 0.7×, delivery 37%"
         },
         {
           "key": "fundamentals",
           "label": "Fundamental health",
-          "points": 3.7,
+          "points": 3.49,
           "max": 5,
-          "note": "sales growth +22%, earnings growth +26%, ROE 21%, op. margin 7%, D/E 1.10"
+          "note": "sales growth +36%, earnings growth +236%, ROE 9%, op. margin 6%, D/E 0.38"
         },
         {
           "key": "riskReward",
           "label": "Risk/reward",
-          "points": 5.88,
+          "points": 0,
           "max": 10,
-          "note": "5.7% risk, 2.5R to 52-week high + 1%; weak: 5.7% risk, 3.5% to trigger"
+          "note": "9.6% risk, 0.7R to 52-week high + 1%; weak: 9.6% risk, 9.1% to trigger, 0.7R to target"
         }
       ],
       "firstSeen": "2026-12-28",
