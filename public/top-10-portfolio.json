@@ -1,0 +1,102 @@
+{
+  "updatedAt": "2026-12-28T16:39:22.221Z",
+  "asOf": "2026-12-28",
+  "lastReviewWeek": "2026-12-21",
+  "rules": {
+    "minMarketCapCr": 1000,
+    "minTradedValueCr": 10,
+    "maxBelowHighPct": 25,
+    "maxExtension": 1.25,
+    "maxRsi": 75,
+    "baseMinWeeks": 6,
+    "baseMaxRangePct": 15,
+    "baseTopPct": 25,
+    "benchSize": 30,
+    "keepRank": 40,
+    "maxSlots": 10,
+    "maxPerSector": 2,
+    "maxNewPerWeek": 3,
+    "watchReviews": 2,
+    "triggerBufferPct": 0.5,
+    "atrWeeks": 10,
+    "atrStopMultiple": 2,
+    "maxRiskPct": 12,
+    "breakevenR": 1,
+    "partialR": 2,
+    "trailWeeks": 3,
+    "timeStopWeeks": 13,
+    "weights": {
+      "rs": 0.4,
+      "sector": 0.2,
+      "trend": 0.2,
+      "setup": 0.2
+    },
+    "confidenceWeights": {
+      "score": 0.5,
+      "risk": 0.25,
+      "proximity": 0.25
+    },
+    "idealRiskPct": 4,
+    "maxTriggerGapPct": 8,
+    "swapMargin": 10,
+    "minQualityScore": 60
+  },
+  "slots": [
+    {
+      "id": "2026-12-21_APLLTD",
+      "symbol": "APLLTD",
+      "name": "Alembic Pharmaceuticals Limited",
+      "sector": "Healthcare",
+      "setup": "breakout",
+      "setupNote": "Closed 3.81% above the 1132.8 range high on 1.87× volume",
+      "addedWeek": "2026-12-21",
+      "reviewsWaiting": 0,
+      "rankAtAdd": 3,
+      "lastRank": 3,
+      "status": "watch",
+      "trigger": 1211.02,
+      "initialStop": 1127.8,
+      "stop": 1127.8,
+      "riskPct": 6.87,
+      "target": 1460.7,
+      "confidence": 66.24,
+      "lastDate": "2026-12-28",
+      "lastClose": 1176,
+      "events": [
+        {
+          "date": "2026-12-28",
+          "type": "added",
+          "note": "Added to watch at #3, confidence 66.24, quality 74.43: buy above 1211.02, stop 1127.8 (6.87% risk), target 1460.7"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21_ANTHEM",
+      "symbol": "ANTHEM",
+      "name": "Anthem Biosciences Limited",
+      "sector": "Healthcare",
+      "setup": "pullback",
+      "setupNote": "31.44% pullback of a 41.57% rally, turned up last week",
+      "addedWeek": "2026-12-21",
+      "reviewsWaiting": 0,
+      "rankAtAdd": 4,
+      "lastRank": 4,
+      "status": "watch",
+      "trigger": 1092.74,
+      "initialStop": 1006.6,
+      "stop": 1006.6,
+      "riskPct": 7.88,
+      "target": 1351.15,
+      "confidence": 64.46,
+      "lastDate": "2026-12-28",
+      "lastClose": 1067.9,
+      "events": [
+        {
+          "date": "2026-12-28",
+          "type": "added",
+          "note": "Added to watch at #4, confidence 64.46, quality 68.78: buy above 1092.74, stop 1006.6 (7.88% risk), target 1351.15"
+        }
+      ]
+    }
+  ]
+}
