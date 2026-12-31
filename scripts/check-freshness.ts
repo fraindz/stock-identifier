@@ -42,6 +42,17 @@ for (const file of NIFTY_DATED) {
   }
 }
 
+// A run during market hours (e.g. a manual re-run) gets today's unfinished candle from Yahoo,
+// which looks fresh but isn't a close. NSE closes at 15:30 IST; give Yahoo until 16:00.
+const CLOSE_SETTLED_IST = '16:00'
+const istNow = new Date(Date.now() + 5.5 * 60 * 60 * 1000).toISOString() // shifted, read as IST
+const [istToday, istTime] = [istNow.slice(0, 10), istNow.slice(11, 16)]
+if (istTime < CLOSE_SETTLED_IST) {
+  for (const [file, date] of fresh) {
+    if (date >= istToday) problems.push(`${file}: asOf ${date} is today's unfinished session (now ${istTime} IST, before ${CLOSE_SETTLED_IST})`)
+  }
+}
+
 if (problems.length) {
   console.error('Not publishing stale data:\n  ' + problems.join('\n  '))
   process.exit(1)

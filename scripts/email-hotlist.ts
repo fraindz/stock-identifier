@@ -4,6 +4,7 @@
 // Sign-ups, confirmation and unsubscribing are handled by the `api` Cloud Function (functions/).
 //   RESEND_API_KEY=... EMAIL_FROM='Hotlist Stocks <hotlist@example.com>' FIREBASE_SERVICE_ACCOUNT='{...}' npx tsx scripts/email-hotlist.ts
 //   npx tsx scripts/email-hotlist.ts --dry-run          print the email only (no Firebase or Resend needed)
+import { createHash } from 'node:crypto'
 import { readFile } from 'node:fs/promises'
 import { cert, initializeApp } from 'firebase-admin/app'
 import { FieldValue, getFirestore, Timestamp } from 'firebase-admin/firestore'
@@ -102,7 +103,9 @@ for (const [to, id] of subscribers) {
       // The sending subdomain has no mailbox: replies go to EMAIL_REPLY_TO when it is set.
       ...(process.env.EMAIL_REPLY_TO ? { reply_to: process.env.EMAIL_REPLY_TO } : {}),
     },
-    `hotlist-${hotlist.asOf}-${id}`,
+    // Keyed on the content too, so a corrected hotlist for the same date isn't refused by Resend as
+    // a reused key (keys live 24h); identical retries still dedupe.
+    `hotlist-${hotlist.asOf}-${id}-${createHash('sha256').update(email.subject + email.text).digest('hex').slice(0, 12)}`,
   )
   if (!res.ok) {
     failed++
