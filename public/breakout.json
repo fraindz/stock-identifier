@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-31T06:11:33.724Z",
+  "generatedAt": "2026-12-29T16:53:39.378Z",
   "minMarketCapCr": 1000,
   "lookbackWeeks": 20,
   "volumeMultiple": 1.5,
-  "universeSize": 1454,
+  "universeSize": 1473,
   "failed": [],
   "weeks": {
     "currentWeek": {
       "start": "2026-12-28",
-      "end": "2026-12-31"
+      "end": "2026-12-29"
     },
     "lastWeek": {
       "start": "2026-12-21",
@@ -23,9 +23,17 @@
     {
       "symbol": "BELRISE",
       "name": "Belrise Industries Limited",
-      "marketCapCr": 26367,
+      "marketCapCr": 27828,
       "sector": "Consumer Cyclical",
       "days": [
+        {
+          "date": "2025-12-15",
+          "open": 158.85,
+          "high": 162.9,
+          "low": 158.44,
+          "close": 161.25,
+          "volume": 3467953
+        },
         {
           "date": "2025-12-16",
           "open": 161.4,
@@ -2064,23 +2072,7 @@
           "high": 300,
           "low": 286.05,
           "close": 287.73,
-          "volume": 12345657
-        },
-        {
-          "date": "2026-12-30",
-          "open": 289,
-          "high": 290.42,
-          "low": 275,
-          "close": 276.01,
-          "volume": 8569484
-        },
-        {
-          "date": "2026-12-31",
-          "open": 276.01,
-          "high": 279.99,
-          "low": 270.55,
-          "close": 272.68,
-          "volume": 2627914
+          "volume": 12343121
         }
       ],
       "rangeHigh": 268.2,
@@ -2097,19 +2089,27 @@
       },
       "currentWeek": {
         "start": "2026-12-28",
-        "end": "2026-12-31",
+        "end": "2026-12-29",
         "high": 300,
-        "low": 270.55,
-        "close": 272.68,
-        "volume": 32770079
+        "low": 284.5,
+        "close": 287.73,
+        "volume": 21570145
       }
     },
     {
       "symbol": "APLLTD",
       "name": "Alembic Pharmaceuticals Limited",
-      "marketCapCr": 21974,
+      "marketCapCr": 23000,
       "sector": "Healthcare",
       "days": [
+        {
+          "date": "2025-12-15",
+          "open": 875.8,
+          "high": 878.85,
+          "low": 862.95,
+          "close": 864.7,
+          "volume": 59628
+        },
         {
           "date": "2025-12-16",
           "open": 864.7,
@@ -4148,23 +4148,7 @@
           "high": 1186.1,
           "low": 1164.1,
           "close": 1170.1,
-          "volume": 192383
-        },
-        {
-          "date": "2026-12-30",
-          "open": 1177.7,
-          "high": 1178.8,
-          "low": 1134.1,
-          "close": 1140.4,
-          "volume": 220659
-        },
-        {
-          "date": "2026-12-31",
-          "open": 1146,
-          "high": 1157.1,
-          "low": 1116.9,
-          "close": 1117.4,
-          "volume": 133612
+          "volume": 192382
         }
       ],
       "rangeHigh": 1132.8,
@@ -4181,19 +4165,27 @@
       },
       "currentWeek": {
         "start": "2026-12-28",
-        "end": "2026-12-31",
+        "end": "2026-12-29",
         "high": 1191.3,
-        "low": 1116.9,
-        "close": 1117.4,
-        "volume": 802182
+        "low": 1158.7,
+        "close": 1170.1,
+        "volume": 447910
       }
     },
     {
       "symbol": "FINEORG",
       "name": "Fine Organic Industries Limited",
-      "marketCapCr": 20752,
+      "marketCapCr": 21917,
       "sector": "Basic Materials",
       "days": [
+        {
+          "date": "2025-12-15",
+          "open": 4350,
+          "high": 4451.2,
+          "low": 4350,
+          "close": 4353,
+          "volume": 6125
+        },
         {
           "date": "2025-12-16",
           "open": 4353,
@@ -6232,23 +6224,7 @@
           "high": 7655,
           "low": 7110,
           "close": 7148.5,
-          "volume": 75106
-        },
-        {
-          "date": "2026-12-30",
-          "open": 7150,
-          "high": 7213.5,
-          "low": 6850,
-          "close": 6918,
-          "volume": 42046
-        },
-        {
-          "date": "2026-12-31",
-          "open": 6918,
-          "high": 6945,
-          "low": 6763.5,
-          "close": 6768.5,
-          "volume": 8977
+          "volume": 75090
         }
       ],
       "rangeHigh": 6727,
@@ -6265,19 +6241,27 @@
       },
       "currentWeek": {
         "start": "2026-12-28",
-        "end": "2026-12-31",
+        "end": "2026-12-29",
         "high": 7699,
-        "low": 6763.5,
-        "close": 6768.5,
-        "volume": 315297
+        "low": 7101,
+        "close": 7148.5,
+        "volume": 264258
       }
     },
     {
       "symbol": "POLYMED",
       "name": "Poly Medicure Limited",
-      "marketCapCr": 19358,
+      "marketCapCr": 20090,
       "sector": "Healthcare",
       "days": [
+        {
+          "date": "2025-12-15",
+          "open": 1894.9,
+          "high": 1894.9,
+          "low": 1868,
+          "close": 1873.7,
+          "volume": 22874
+        },
         {
           "date": "2025-12-16",
           "open": 1870.1,
@@ -8316,23 +8300,7 @@
           "high": 2008,
           "low": 1960.1,
           "close": 1982,
-          "volume": 86340
-        },
-        {
-          "date": "2026-12-30",
-          "open": 1972.2,
-          "high": 1972.2,
-          "low": 1840,
-          "close": 1887.7,
-          "volume": 541771
-        },
-        {
-          "date": "2026-12-31",
-          "open": 1897,
-          "high": 1945.9,
-          "low": 1888.2,
-          "close": 1907.8,
-          "volume": 72715
+          "volume": 86315
         }
       ],
       "rangeHigh": 1913.7,
@@ -8349,19 +8317,27 @@
       },
       "currentWeek": {
         "start": "2026-12-28",
-        "end": "2026-12-31",
+        "end": "2026-12-29",
         "high": 2008,
-        "low": 1840,
-        "close": 1907.8,
-        "volume": 790149
+        "low": 1932.7,
+        "close": 1982,
+        "volume": 175638
       }
     },
     {
       "symbol": "ENGINERSIN",
       "name": "Engineers India Limited",
-      "marketCapCr": 19090,
+      "marketCapCr": 19286,
       "sector": "Industrials",
       "days": [
+        {
+          "date": "2025-12-15",
+          "open": 192.1,
+          "high": 196.4,
+          "low": 192.1,
+          "close": 193.81,
+          "volume": 1386426
+        },
         {
           "date": "2025-12-16",
           "open": 193.2,
@@ -10400,23 +10376,7 @@
           "high": 347.4,
           "low": 336.25,
           "close": 343.15,
-          "volume": 4010729
-        },
-        {
-          "date": "2026-12-30",
-          "open": 341,
-          "high": 342.9,
-          "low": 327,
-          "close": 336.8,
-          "volume": 3737899
-        },
-        {
-          "date": "2026-12-31",
-          "open": 335.2,
-          "high": 344.8,
-          "low": 332.15,
-          "close": 339.25,
-          "volume": 1579525
+          "volume": 4009385
         }
       ],
       "rangeHigh": 323.65,
@@ -10433,19 +10393,27 @@
       },
       "currentWeek": {
         "start": "2026-12-28",
-        "end": "2026-12-31",
+        "end": "2026-12-29",
         "high": 347.4,
-        "low": 327,
-        "close": 339.25,
-        "volume": 17042526
+        "low": 330.3,
+        "close": 343.15,
+        "volume": 11723758
       }
     },
     {
       "symbol": "PRIVISCL",
       "name": "Privi Speciality Chemicals Limited",
-      "marketCapCr": 15725,
+      "marketCapCr": 16283,
       "sector": "Basic Materials",
       "days": [
+        {
+          "date": "2025-12-15",
+          "open": 3099.8,
+          "high": 3180,
+          "low": 3092.4,
+          "close": 3140.3,
+          "volume": 36154
+        },
         {
           "date": "2025-12-16",
           "open": 3133.6,
@@ -12477,14 +12445,6 @@
           "low": 4138.5,
           "close": 4168.5,
           "volume": 83189
-        },
-        {
-          "date": "2026-12-31",
-          "open": 4100,
-          "high": 4100,
-          "low": 4004.5,
-          "close": 4028.9,
-          "volume": 35257
         }
       ],
       "rangeHigh": 4010,
@@ -12501,19 +12461,27 @@
       },
       "currentWeek": {
         "start": "2026-12-28",
-        "end": "2026-12-31",
+        "end": "2026-12-29",
         "high": 4214,
-        "low": 4004.5,
-        "close": 4028.9,
-        "volume": 249445
+        "low": 4019.4,
+        "close": 4168.5,
+        "volume": 214188
       }
     },
     {
       "symbol": "JSWHL",
       "name": "JSW Holdings Limited",
-      "marketCapCr": 13902,
+      "marketCapCr": 14310,
       "sector": "Financial Services",
       "days": [
+        {
+          "date": "2025-12-15",
+          "open": 22285,
+          "high": 22550,
+          "low": 21350,
+          "close": 21415,
+          "volume": 5178
+        },
         {
           "date": "2025-12-16",
           "open": 21385,
@@ -14552,23 +14520,7 @@
           "high": 13295,
           "low": 12750,
           "close": 12893,
-          "volume": 27305
-        },
-        {
-          "date": "2026-12-30",
-          "open": 12894,
-          "high": 13199,
-          "low": 12212,
-          "close": 12285,
-          "volume": 16854
-        },
-        {
-          "date": "2026-12-31",
-          "open": 12531,
-          "high": 12800,
-          "low": 12120,
-          "close": 12529,
-          "volume": 9796
+          "volume": 27304
         }
       ],
       "rangeHigh": 12453,
@@ -14585,19 +14537,27 @@
       },
       "currentWeek": {
         "start": "2026-12-28",
-        "end": "2026-12-31",
+        "end": "2026-12-29",
         "high": 13749,
-        "low": 12120,
-        "close": 12529,
-        "volume": 78992
+        "low": 12600,
+        "close": 12893,
+        "volume": 52341
       }
     },
     {
       "symbol": "AJAXENGG",
       "name": "Ajax Engineering Limited",
-      "marketCapCr": 8569,
+      "marketCapCr": 8402,
       "sector": "Industrials",
       "days": [
+        {
+          "date": "2025-12-15",
+          "open": 606.9,
+          "high": 611.85,
+          "low": 600.1,
+          "close": 608.65,
+          "volume": 23827
+        },
         {
           "date": "2025-12-16",
           "open": 609,
@@ -16636,15 +16596,7 @@
           "high": 743.5,
           "low": 716,
           "close": 734.35,
-          "volume": 132054
-        },
-        {
-          "date": "2026-12-31",
-          "open": 735.2,
-          "high": 763.8,
-          "low": 730,
-          "close": 749,
-          "volume": 165242
+          "volume": 131976
         }
       ],
       "rangeHigh": 718,
@@ -16661,19 +16613,27 @@
       },
       "currentWeek": {
         "start": "2026-12-28",
-        "end": "2026-12-31",
-        "high": 763.8,
+        "end": "2026-12-29",
+        "high": 760,
         "low": 713.5,
-        "close": 749,
-        "volume": 468681
+        "close": 734.35,
+        "volume": 303361
       }
     },
     {
       "symbol": "HARSHA",
       "name": "Harsha Engineers International Limited",
-      "marketCapCr": 4616,
+      "marketCapCr": 4872,
       "sector": "Industrials",
       "days": [
+        {
+          "date": "2025-12-15",
+          "open": 376,
+          "high": 377.5,
+          "low": 363.8,
+          "close": 371.65,
+          "volume": 22221
+        },
         {
           "date": "2025-12-16",
           "open": 367.95,
@@ -18704,23 +18664,7 @@
           "high": 542,
           "low": 520.4,
           "close": 535.15,
-          "volume": 755950
-        },
-        {
-          "date": "2026-12-30",
-          "open": 535.55,
-          "high": 541.75,
-          "low": 507,
-          "close": 510.65,
-          "volume": 460965
-        },
-        {
-          "date": "2026-12-31",
-          "open": 510.65,
-          "high": 516.7,
-          "low": 503.2,
-          "close": 507,
-          "volume": 157447
+          "volume": 755948
         }
       ],
       "rangeHigh": 484.8,
@@ -18737,19 +18681,27 @@
       },
       "currentWeek": {
         "start": "2026-12-28",
-        "end": "2026-12-31",
+        "end": "2026-12-29",
         "high": 556.9,
-        "low": 503.2,
-        "close": 507,
-        "volume": 8786452
+        "low": 509,
+        "close": 535.15,
+        "volume": 8168038
       }
     },
     {
       "symbol": "BBL",
       "name": "Bharat Bijlee Limited",
-      "marketCapCr": 3137,
+      "marketCapCr": 3231,
       "sector": "Industrials",
       "days": [
+        {
+          "date": "2025-12-15",
+          "open": 2807.2,
+          "high": 2838.4,
+          "low": 2793,
+          "close": 2827,
+          "volume": 7229
+        },
         {
           "date": "2025-12-16",
           "open": 2806,
@@ -20788,15 +20740,7 @@
           "high": 2884.7,
           "low": 2740,
           "close": 2858.4,
-          "volume": 124527
-        },
-        {
-          "date": "2026-12-31",
-          "open": 2799,
-          "high": 2859,
-          "low": 2765,
-          "close": 2771.6,
-          "volume": 38217
+          "volume": 124523
         }
       ],
       "rangeHigh": 2789,
@@ -20813,19 +20757,27 @@
       },
       "currentWeek": {
         "start": "2026-12-28",
-        "end": "2026-12-31",
+        "end": "2026-12-29",
         "high": 2884.7,
         "low": 2695.6,
-        "close": 2771.6,
-        "volume": 260380
+        "close": 2858.4,
+        "volume": 222159
       }
     },
     {
       "symbol": "LINCOLN",
       "name": "Lincoln Pharmaceuticals Limited",
-      "marketCapCr": 1254,
+      "marketCapCr": 1243,
       "sector": "Healthcare",
       "days": [
+        {
+          "date": "2025-12-15",
+          "open": 470.15,
+          "high": 489.7,
+          "low": 464.4,
+          "close": 484.15,
+          "volume": 24571
+        },
         {
           "date": "2025-12-16",
           "open": 486.5,
@@ -22856,15 +22808,7 @@
           "high": 659,
           "low": 615.35,
           "close": 620.65,
-          "volume": 140536
-        },
-        {
-          "date": "2026-12-31",
-          "open": 644,
-          "high": 644,
-          "low": 623.9,
-          "close": 626.3,
-          "volume": 28231
+          "volume": 140535
         }
       ],
       "rangeHigh": 648.4,
@@ -22881,11 +22825,11 @@
       },
       "currentWeek": {
         "start": "2026-12-28",
-        "end": "2026-12-31",
+        "end": "2026-12-29",
         "high": 670.8,
         "low": 615.35,
-        "close": 626.3,
-        "volume": 543815
+        "close": 620.65,
+        "volume": 515583
       }
     }
   ]
