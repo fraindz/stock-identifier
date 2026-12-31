@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-29T16:53:39.390Z",
+  "generatedAt": "2026-12-31T06:11:33.738Z",
   "minMarketCapCr": 1000,
   "peakWithinWeeks": 12,
   "rallyWeeks": 12,
   "minRallyPct": 20,
   "minRetracePct": 25,
   "maxRetracePct": 62,
-  "universeSize": 1473,
+  "universeSize": 1454,
   "failed": [],
   "weeks": {
     "currentWeek": {
       "start": "2026-12-28",
-      "end": "2026-12-29"
+      "end": "2026-12-31"
     },
     "lastWeek": {
       "start": "2026-12-21",
@@ -22,17 +22,9 @@
     {
       "symbol": "ANTHEM",
       "name": "Anthem Biosciences Limited",
-      "marketCapCr": 60197,
+      "marketCapCr": 59538,
       "sector": "Healthcare",
       "days": [
-        {
-          "date": "2025-12-15",
-          "open": 690,
-          "high": 701,
-          "low": 690,
-          "close": 699.05,
-          "volume": 1649634
-        },
         {
           "date": "2025-12-16",
           "open": 691,
@@ -2072,6 +2064,14 @@
           "low": 1056.1,
           "close": 1067.8,
           "volume": 624364
+        },
+        {
+          "date": "2026-12-31",
+          "open": 1075.1,
+          "high": 1090,
+          "low": 1055.1,
+          "close": 1056.5,
+          "volume": 125472
         }
       ],
       "rally": {
@@ -2099,27 +2099,19 @@
       },
       "currentWeek": {
         "start": "2026-12-28",
-        "end": "2026-12-29",
-        "high": 1073.5,
-        "low": 1055.2,
-        "close": 1067.8,
-        "volume": 855164
+        "end": "2026-12-31",
+        "high": 1090,
+        "low": 1055.1,
+        "close": 1056.5,
+        "volume": 980636
       }
     },
     {
       "symbol": "TIMKEN",
       "name": "Timken India Limited",
-      "marketCapCr": 24803,
+      "marketCapCr": 23718,
       "sector": "Industrials",
       "days": [
-        {
-          "date": "2025-12-15",
-          "open": 3090,
-          "high": 3110,
-          "low": 3036.8,
-          "close": 3095.6,
-          "volume": 20650
-        },
         {
           "date": "2025-12-16",
           "open": 3096.8,
@@ -4150,7 +4142,15 @@
           "high": 3310,
           "low": 3205,
           "close": 3297.4,
-          "volume": 117182
+          "volume": 117249
+        },
+        {
+          "date": "2026-12-31",
+          "open": 3178.6,
+          "high": 3220.6,
+          "low": 3143.6,
+          "close": 3150.6,
+          "volume": 11315
         }
       ],
       "rally": {
@@ -4178,27 +4178,19 @@
       },
       "currentWeek": {
         "start": "2026-12-28",
-        "end": "2026-12-29",
+        "end": "2026-12-31",
         "high": 3310,
         "low": 3136,
-        "close": 3297.4,
-        "volume": 157963
+        "close": 3150.6,
+        "volume": 169345
       }
     },
     {
       "symbol": "ALIVUS",
       "name": "Alivus Life Sciences Limited",
-      "marketCapCr": 19124,
+      "marketCapCr": 18768,
       "sector": "Healthcare",
       "days": [
-        {
-          "date": "2025-12-15",
-          "open": 882,
-          "high": 915,
-          "low": 881.55,
-          "close": 910.8,
-          "volume": 80189
-        },
         {
           "date": "2025-12-16",
           "open": 919.8,
@@ -6230,6 +6222,14 @@
           "low": 1510.3,
           "close": 1555,
           "volume": 246013
+        },
+        {
+          "date": "2026-12-31",
+          "open": 1531,
+          "high": 1549,
+          "low": 1504.8,
+          "close": 1522.7,
+          "volume": 39107
         }
       ],
       "rally": {
@@ -6257,27 +6257,19 @@
       },
       "currentWeek": {
         "start": "2026-12-28",
-        "end": "2026-12-29",
+        "end": "2026-12-31",
         "high": 1568,
         "low": 1485,
-        "close": 1555,
-        "volume": 329682
+        "close": 1522.7,
+        "volume": 368789
       }
     },
     {
       "symbol": "KMEW",
       "name": "Knowledge Marine & Engineering Works Limited",
-      "marketCapCr": 9237,
+      "marketCapCr": 8871,
       "sector": "Industrials",
       "days": [
-        {
-          "date": "2025-12-15",
-          "open": 328.19,
-          "high": 362.86,
-          "low": 325.05,
-          "close": 358.3,
-          "volume": 2973210
-        },
         {
           "date": "2025-12-16",
           "open": 358.29,
@@ -8316,7 +8308,15 @@
           "high": 763.8,
           "low": 723.2,
           "close": 728.35,
-          "volume": 295843
+          "volume": 295855
+        },
+        {
+          "date": "2026-12-31",
+          "open": 705,
+          "high": 705.75,
+          "low": 685.45,
+          "close": 699.6,
+          "volume": 165447
         }
       ],
       "rally": {
@@ -8344,27 +8344,19 @@
       },
       "currentWeek": {
         "start": "2026-12-28",
-        "end": "2026-12-29",
+        "end": "2026-12-31",
         "high": 764,
-        "low": 723.2,
-        "close": 728.35,
-        "volume": 603072
+        "low": 685.45,
+        "close": 699.6,
+        "volume": 768531
       }
     },
     {
       "symbol": "BECTORFOOD",
       "name": "Mrs. Bectors Food Specialities Limited",
-      "marketCapCr": 6803,
+      "marketCapCr": 6750,
       "sector": "Consumer Defensive",
       "days": [
-        {
-          "date": "2025-12-15",
-          "open": 264.9,
-          "high": 272,
-          "low": 260.4,
-          "close": 270.3,
-          "volume": 352261
-        },
         {
           "date": "2025-12-16",
           "open": 265,
@@ -10403,7 +10395,23 @@
           "high": 226.99,
           "low": 219.92,
           "close": 221.6,
-          "volume": 1232632
+          "volume": 1232683
+        },
+        {
+          "date": "2026-12-30",
+          "open": 222.43,
+          "high": 224.82,
+          "low": 217.21,
+          "close": 218.7,
+          "volume": 369685
+        },
+        {
+          "date": "2026-12-31",
+          "open": 219.38,
+          "high": 221.27,
+          "low": 216.01,
+          "close": 219.88,
+          "volume": 84851
         }
       ],
       "rally": {
@@ -10431,27 +10439,19 @@
       },
       "currentWeek": {
         "start": "2026-12-28",
-        "end": "2026-12-29",
+        "end": "2026-12-31",
         "high": 228.26,
-        "low": 219.92,
-        "close": 221.6,
-        "volume": 1417888
+        "low": 216.01,
+        "close": 219.88,
+        "volume": 1872475
       }
     },
     {
       "symbol": "VSSL",
       "name": "Vardhman Special Steels Limited",
-      "marketCapCr": 4013,
+      "marketCapCr": 3960,
       "sector": "Basic Materials",
       "days": [
-        {
-          "date": "2025-12-15",
-          "open": 285.05,
-          "high": 293.5,
-          "low": 285.05,
-          "close": 292.1,
-          "volume": 36629
-        },
         {
           "date": "2025-12-16",
           "open": 292.1,
@@ -12491,6 +12491,14 @@
           "low": 404.25,
           "close": 414.95,
           "volume": 91077
+        },
+        {
+          "date": "2026-12-31",
+          "open": 406,
+          "high": 414.25,
+          "low": 400.2,
+          "close": 408.45,
+          "volume": 43713
         }
       ],
       "rally": {
@@ -12518,27 +12526,19 @@
       },
       "currentWeek": {
         "start": "2026-12-28",
-        "end": "2026-12-29",
+        "end": "2026-12-31",
         "high": 430,
-        "low": 404.25,
-        "close": 414.95,
-        "volume": 184607
+        "low": 400.2,
+        "close": 408.45,
+        "volume": 228320
       }
     },
     {
       "symbol": "NDRAUTO",
       "name": "NDR Auto Components Limited",
-      "marketCapCr": 1890,
+      "marketCapCr": 1854,
       "sector": "Consumer Cyclical",
       "days": [
-        {
-          "date": "2025-12-15",
-          "open": 815.15,
-          "high": 854.4,
-          "low": 808,
-          "close": 839.4,
-          "volume": 52215
-        },
         {
           "date": "2025-12-16",
           "open": 836.6,
@@ -14570,6 +14570,14 @@
           "low": 765,
           "close": 792.45,
           "volume": 38653
+        },
+        {
+          "date": "2026-12-31",
+          "open": 792.2,
+          "high": 793.4,
+          "low": 766.15,
+          "close": 777.05,
+          "volume": 6574
         }
       ],
       "rally": {
@@ -14597,27 +14605,19 @@
       },
       "currentWeek": {
         "start": "2026-12-28",
-        "end": "2026-12-29",
+        "end": "2026-12-31",
         "high": 796.7,
         "low": 752,
-        "close": 792.45,
-        "volume": 64982
+        "close": 777.05,
+        "volume": 71556
       }
     },
     {
       "symbol": "TEXINFRA",
       "name": "Texmaco Infrastructure & Holdings Limited",
-      "marketCapCr": 1566,
+      "marketCapCr": 1564,
       "sector": "Real Estate",
       "days": [
-        {
-          "date": "2025-12-15",
-          "open": 104.3,
-          "high": 105.6,
-          "low": 104.3,
-          "close": 105.03,
-          "volume": 52945
-        },
         {
           "date": "2025-12-16",
           "open": 104.16,
@@ -16657,6 +16657,14 @@
           "low": 122.46,
           "close": 122.92,
           "volume": 37405
+        },
+        {
+          "date": "2026-12-31",
+          "open": 122.8,
+          "high": 124.09,
+          "low": 122.75,
+          "close": 122.76,
+          "volume": 107243
         }
       ],
       "rally": {
@@ -16684,27 +16692,19 @@
       },
       "currentWeek": {
         "start": "2026-12-28",
-        "end": "2026-12-29",
+        "end": "2026-12-31",
         "high": 130.35,
         "low": 122.46,
-        "close": 122.92,
-        "volume": 250962
+        "close": 122.76,
+        "volume": 358205
       }
     },
     {
       "symbol": "PANACHE",
       "name": "Panache Digilife Limited",
-      "marketCapCr": 1462,
+      "marketCapCr": 1401,
       "sector": "Technology",
       "days": [
-        {
-          "date": "2025-12-15",
-          "open": 325.05,
-          "high": 347.3,
-          "low": 320.6,
-          "close": 344.45,
-          "volume": 7649
-        },
         {
           "date": "2025-12-16",
           "open": 344.4,
@@ -18736,6 +18736,14 @@
           "low": 891.3,
           "close": 912.95,
           "volume": 8523
+        },
+        {
+          "date": "2026-12-31",
+          "open": 841.25,
+          "high": 914,
+          "low": 840.7,
+          "close": 875,
+          "volume": 3637
         }
       ],
       "rally": {
@@ -18763,11 +18771,11 @@
       },
       "currentWeek": {
         "start": "2026-12-28",
-        "end": "2026-12-29",
+        "end": "2026-12-31",
         "high": 943.95,
-        "low": 891.3,
-        "close": 912.95,
-        "volume": 21579
+        "low": 840.7,
+        "close": 875,
+        "volume": 25216
       }
     }
   ]

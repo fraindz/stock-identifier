@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T16:53:59.339Z",
-  "asOf": "2026-12-29",
+  "updatedAt": "2026-12-31T06:11:49.275Z",
+  "asOf": "2026-12-31",
   "startedOn": "2026-12-28",
   "rules": {
     "version": 2,
@@ -55,16 +55,16 @@
       "target": 14535,
       "status": "active",
       "barsWaiting": 0,
-      "lastDate": "2026-12-29",
-      "lastClose": 13253,
+      "lastDate": "2026-12-31",
+      "lastClose": 12821,
       "rules": 2,
       "entry": 13253,
       "entryGapPct": 1.43,
       "entryDate": "2026-12-29",
       "r": 676.56,
       "partialBooked": false,
-      "maxHigh": 13253,
-      "barsHeld": 0
+      "maxHigh": 13298,
+      "barsHeld": 2
     },
     {
       "id": "swing_2026-12-28_LUMAXTECH",
@@ -121,10 +121,18 @@
       "initialStop": 973.8,
       "stop": 973.8,
       "target": 1140.33,
-      "status": "watch",
+      "status": "active",
       "barsWaiting": 1,
-      "lastDate": "2026-12-29",
-      "lastClose": 1010
+      "lastDate": "2026-12-31",
+      "lastClose": 1003.1,
+      "rules": 2,
+      "entry": 1034,
+      "entryGapPct": 1.83,
+      "entryDate": "2026-12-30",
+      "r": 60.2,
+      "partialBooked": false,
+      "maxHigh": 1034,
+      "barsHeld": 1
     },
     {
       "id": "swing_2026-12-28_FINEORG",
@@ -182,9 +190,9 @@
       "stop": 398.84,
       "target": 462.79,
       "status": "watch",
-      "barsWaiting": 1,
-      "lastDate": "2026-12-29",
-      "lastClose": 412.35
+      "barsWaiting": 3,
+      "lastDate": "2026-12-31",
+      "lastClose": 409.05
     },
     {
       "id": "swing_2026-12-28_MANKIND",
@@ -211,9 +219,9 @@
       "stop": 2776.69,
       "target": 3151.65,
       "status": "watch",
-      "barsWaiting": 1,
-      "lastDate": "2026-12-29",
-      "lastClose": 2828
+      "barsWaiting": 2,
+      "lastDate": "2026-12-31",
+      "lastClose": 2773
     },
     {
       "id": "swing_2026-12-28_INDGN",
@@ -241,8 +249,8 @@
       "target": 788.32,
       "status": "active",
       "barsWaiting": 0,
-      "lastDate": "2026-12-29",
-      "lastClose": 724.3,
+      "lastDate": "2026-12-31",
+      "lastClose": 703.7,
       "rules": 2,
       "entry": 724.3,
       "entryGapPct": 0.83,
@@ -250,7 +258,7 @@
       "r": 29.3,
       "partialBooked": false,
       "maxHigh": 724.3,
-      "barsHeld": 0
+      "barsHeld": 1
     },
     {
       "id": "swing_2026-12-28_ITCHOTELS",
@@ -276,10 +284,18 @@
       "initialStop": 193.47,
       "stop": 193.47,
       "target": 209.42,
-      "status": "watch",
+      "status": "active",
       "barsWaiting": 1,
-      "lastDate": "2026-12-29",
-      "lastClose": 197.48
+      "lastDate": "2026-12-31",
+      "lastClose": 199.33,
+      "rules": 2,
+      "entry": 199.83,
+      "entryGapPct": 0.52,
+      "entryDate": "2026-12-30",
+      "r": 6.36,
+      "partialBooked": false,
+      "maxHigh": 201.22,
+      "barsHeld": 1
     },
     {
       "id": "swing_2026-12-28_HARSHA",
@@ -337,9 +353,9 @@
       "stop": 260.5,
       "target": 326.3,
       "status": "watch",
-      "barsWaiting": 1,
-      "lastDate": "2026-12-29",
-      "lastClose": 269.86
+      "barsWaiting": 2,
+      "lastDate": "2026-12-31",
+      "lastClose": 265.29
     },
     {
       "id": "swing_2026-12-28_STARHEALTH",
@@ -366,9 +382,9 @@
       "stop": 628.45,
       "target": 735.89,
       "status": "watch",
-      "barsWaiting": 1,
-      "lastDate": "2026-12-29",
-      "lastClose": 649.9
+      "barsWaiting": 2,
+      "lastDate": "2026-12-31",
+      "lastClose": 622.05
     },
     {
       "id": "swing_2026-12-28_SANSERA",
@@ -394,10 +410,18 @@
       "initialStop": 5172.5,
       "stop": 5172.5,
       "target": 6526.5,
-      "status": "watch",
+      "status": "active",
       "barsWaiting": 1,
-      "lastDate": "2026-12-29",
-      "lastClose": 5266.3
+      "lastDate": "2026-12-31",
+      "lastClose": 5301.2,
+      "rules": 2,
+      "entry": 5511.5,
+      "entryGapPct": 0.01,
+      "entryDate": "2026-12-30",
+      "r": 339,
+      "partialBooked": false,
+      "maxHigh": 5544,
+      "barsHeld": 1
     },
     {
       "id": "swing_2026-12-28_RUBICON",
@@ -423,10 +447,12 @@
       "initialStop": 2023.8,
       "stop": 2023.8,
       "target": 2255.94,
-      "status": "watch",
-      "barsWaiting": 1,
-      "lastDate": "2026-12-29",
-      "lastClose": 2081.4
+      "status": "cancelled",
+      "barsWaiting": 2,
+      "lastDate": "2026-12-31",
+      "lastClose": 2090.9,
+      "endedDate": "2026-12-31",
+      "cancelReason": "score fell to 53.29 (below C)"
     },
     {
       "id": "positional_2026-12-28_ALIVUS",
@@ -454,8 +480,8 @@
       "target": 2007.88,
       "status": "active",
       "barsWaiting": 0,
-      "lastDate": "2026-12-29",
-      "lastClose": 1555,
+      "lastDate": "2026-12-31",
+      "lastClose": 1522.7,
       "rules": 2,
       "entry": 1555,
       "entryGapPct": 1.46,
@@ -463,7 +489,7 @@
       "r": 180.8,
       "partialBooked": false,
       "maxHigh": 1555,
-      "barsHeld": 0
+      "barsHeld": 1
     },
     {
       "id": "positional_2026-12-28_APLLTD",
@@ -490,9 +516,9 @@
       "stop": 1127.8,
       "target": 1460.68,
       "status": "watch",
-      "barsWaiting": 1,
-      "lastDate": "2026-12-29",
-      "lastClose": 1170.1
+      "barsWaiting": 3,
+      "lastDate": "2026-12-31",
+      "lastClose": 1117.4
     },
     {
       "id": "hotlist_2026-12-28_DIVISLAB",
@@ -520,16 +546,16 @@
       "target": 14535,
       "status": "active",
       "barsWaiting": 0,
-      "lastDate": "2026-12-29",
-      "lastClose": 13253,
+      "lastDate": "2026-12-31",
+      "lastClose": 12821,
       "rules": 2,
       "entry": 13253,
       "entryGapPct": 1.43,
       "entryDate": "2026-12-29",
       "r": 676.56,
       "partialBooked": false,
-      "maxHigh": 13253,
-      "barsHeld": 0
+      "maxHigh": 13298,
+      "barsHeld": 2
     },
     {
       "id": "hotlist_2026-12-28_INDGN",
@@ -557,8 +583,8 @@
       "target": 788.32,
       "status": "active",
       "barsWaiting": 0,
-      "lastDate": "2026-12-29",
-      "lastClose": 724.3,
+      "lastDate": "2026-12-31",
+      "lastClose": 703.7,
       "rules": 2,
       "entry": 724.3,
       "entryGapPct": 0.83,
@@ -566,7 +592,7 @@
       "r": 29.3,
       "partialBooked": false,
       "maxHigh": 724.3,
-      "barsHeld": 0
+      "barsHeld": 1
     },
     {
       "id": "hotlist_2026-12-28_APLLTD",
@@ -623,10 +649,12 @@
       "initialStop": 2776.69,
       "stop": 2776.69,
       "target": 3151.65,
-      "status": "watch",
-      "barsWaiting": 1,
-      "lastDate": "2026-12-29",
-      "lastClose": 2828
+      "status": "cancelled",
+      "barsWaiting": 2,
+      "lastDate": "2026-12-31",
+      "lastClose": 2773,
+      "endedDate": "2026-12-31",
+      "cancelReason": "dropped off the hotlist"
     },
     {
       "id": "hotlist_2026-12-28_RUBICON",
@@ -715,9 +743,9 @@
       "stop": 29.68,
       "target": 41.64,
       "status": "watch",
-      "barsWaiting": 0,
-      "lastDate": "2026-12-29",
-      "lastClose": 32.21
+      "barsWaiting": 2,
+      "lastDate": "2026-12-31",
+      "lastClose": 29.03
     },
     {
       "id": "swing_2026-12-29_KRISHANA",
@@ -744,9 +772,9 @@
       "stop": 251.31,
       "target": 287.72,
       "status": "watch",
-      "barsWaiting": 0,
-      "lastDate": "2026-12-29",
-      "lastClose": 258.48
+      "barsWaiting": 1,
+      "lastDate": "2026-12-31",
+      "lastClose": 252.25
     },
     {
       "id": "swing_2026-12-29_PGIL",
@@ -773,9 +801,9 @@
       "stop": 1714.73,
       "target": 2138.33,
       "status": "watch",
-      "barsWaiting": 0,
-      "lastDate": "2026-12-29",
-      "lastClose": 1776.9
+      "barsWaiting": 1,
+      "lastDate": "2026-12-31",
+      "lastClose": 1658.8
     },
     {
       "id": "swing_2026-12-29_ALIVUS",
@@ -801,10 +829,12 @@
       "initialStop": 1498.58,
       "stop": 1498.58,
       "target": 1788.81,
-      "status": "watch",
-      "barsWaiting": 0,
-      "lastDate": "2026-12-29",
-      "lastClose": 1555
+      "status": "cancelled",
+      "barsWaiting": 1,
+      "lastDate": "2026-12-31",
+      "lastClose": 1522.7,
+      "endedDate": "2026-12-31",
+      "cancelReason": "score fell to 53.69 (below C)"
     },
     {
       "id": "swing_2026-12-29_AARTIDRUGS",
@@ -830,10 +860,12 @@
       "initialStop": 518,
       "stop": 518,
       "target": 575.5,
-      "status": "watch",
-      "barsWaiting": 0,
-      "lastDate": "2026-12-29",
-      "lastClose": 531.7
+      "status": "cancelled",
+      "barsWaiting": 2,
+      "lastDate": "2026-12-31",
+      "lastClose": 499.3,
+      "endedDate": "2026-12-31",
+      "cancelReason": "score fell to 44.3 (below C)"
     },
     {
       "id": "swing_2026-12-29_SEDEMAC",
@@ -859,10 +891,12 @@
       "initialStop": 3653.68,
       "stop": 3653.68,
       "target": 4546.73,
-      "status": "watch",
-      "barsWaiting": 0,
-      "lastDate": "2026-12-29",
-      "lastClose": 3817.6
+      "status": "cancelled",
+      "barsWaiting": 1,
+      "lastDate": "2026-12-31",
+      "lastClose": 3716.8,
+      "endedDate": "2026-12-31",
+      "cancelReason": "score fell to 42.44 (below C)"
     },
     {
       "id": "swing_2026-12-29_AUROPHARMA",
@@ -889,9 +923,9 @@
       "stop": 1906.9,
       "target": 2116.14,
       "status": "watch",
-      "barsWaiting": 0,
-      "lastDate": "2026-12-29",
-      "lastClose": 1950.1
+      "barsWaiting": 1,
+      "lastDate": "2026-12-31",
+      "lastClose": 1910.8
     },
     {
       "id": "swing_2026-12-29_MEDANTA",
@@ -918,9 +952,9 @@
       "stop": 1539.58,
       "target": 1874.23,
       "status": "watch",
-      "barsWaiting": 0,
-      "lastDate": "2026-12-29",
-      "lastClose": 1606.4
+      "barsWaiting": 2,
+      "lastDate": "2026-12-31",
+      "lastClose": 1598.8
     },
     {
       "id": "swing_2026-12-29_INDHOTEL",
@@ -947,9 +981,9 @@
       "stop": 876.63,
       "target": 1034.43,
       "status": "watch",
-      "barsWaiting": 0,
-      "lastDate": "2026-12-29",
-      "lastClose": 911
+      "barsWaiting": 2,
+      "lastDate": "2026-12-31",
+      "lastClose": 913.45
     },
     {
       "id": "swing_2026-12-29_VADILALIND",
@@ -975,10 +1009,12 @@
       "initialStop": 7861.14,
       "stop": 7861.14,
       "target": 8531.47,
-      "status": "watch",
-      "barsWaiting": 0,
-      "lastDate": "2026-12-29",
-      "lastClose": 8182.5
+      "status": "cancelled",
+      "barsWaiting": 2,
+      "lastDate": "2026-12-31",
+      "lastClose": 8001.5,
+      "endedDate": "2026-12-31",
+      "cancelReason": "score fell to 46.01 (below C)"
     },
     {
       "id": "swing_2026-12-29_MSUMI",
@@ -1004,10 +1040,12 @@
       "initialStop": 41.05,
       "stop": 41.05,
       "target": 47.7,
-      "status": "watch",
-      "barsWaiting": 0,
-      "lastDate": "2026-12-29",
-      "lastClose": 41.9
+      "status": "cancelled",
+      "barsWaiting": 2,
+      "lastDate": "2026-12-31",
+      "lastClose": 37.17,
+      "endedDate": "2026-12-31",
+      "cancelReason": "score fell to 26.8 (below C)"
     },
     {
       "id": "swing_2026-12-29_COFORGE",
@@ -1033,10 +1071,18 @@
       "initialStop": 2168.4,
       "stop": 2168.4,
       "target": 2376.53,
-      "status": "watch",
+      "status": "active",
       "barsWaiting": 0,
-      "lastDate": "2026-12-29",
-      "lastClose": 2248
+      "lastDate": "2026-12-31",
+      "lastClose": 2235.5,
+      "rules": 2,
+      "entry": 2291,
+      "entryGapPct": 1.71,
+      "entryDate": "2026-12-30",
+      "r": 122.6,
+      "partialBooked": false,
+      "maxHigh": 2291,
+      "barsHeld": 1
     },
     {
       "id": "swing_2026-12-29_EICHERMOT",
@@ -1063,9 +1109,9 @@
       "stop": 8307.59,
       "target": 9265.47,
       "status": "watch",
-      "barsWaiting": 0,
-      "lastDate": "2026-12-29",
-      "lastClose": 8400
+      "barsWaiting": 1,
+      "lastDate": "2026-12-31",
+      "lastClose": 8436.5
     },
     {
       "id": "hotlist_2026-12-29_ALIVUS",
@@ -1091,10 +1137,12 @@
       "initialStop": 1498.58,
       "stop": 1498.58,
       "target": 1788.81,
-      "status": "watch",
-      "barsWaiting": 0,
-      "lastDate": "2026-12-29",
-      "lastClose": 1555
+      "status": "cancelled",
+      "barsWaiting": 1,
+      "lastDate": "2026-12-31",
+      "lastClose": 1522.7,
+      "endedDate": "2026-12-31",
+      "cancelReason": "dropped off the hotlist"
     },
     {
       "id": "hotlist_2026-12-29_AUROPHARMA",
@@ -1121,9 +1169,444 @@
       "stop": 1906.9,
       "target": 2116.14,
       "status": "watch",
+      "barsWaiting": 1,
+      "lastDate": "2026-12-31",
+      "lastClose": 1910.8
+    },
+    {
+      "id": "swing_2026-12-31_AGARWALEYE",
+      "mode": "swing",
+      "symbol": "AGARWALEYE",
+      "name": "Dr. Agarwal's Health Care Limited",
+      "sector": "Healthcare",
+      "grade": "B",
+      "score": 78.3,
+      "components": {
+        "trend": 19.65,
+        "rs": 10.56,
+        "sector": 6.6,
+        "setup": 17.65,
+        "volume": 10.08,
+        "fundamentals": 3.85,
+        "riskReward": 9.91
+      },
+      "setup": "pullback",
+      "regime": "risk-off",
+      "addedDate": "2026-12-31",
+      "trigger": 579.11,
+      "initialStop": 566.65,
+      "stop": 566.65,
+      "target": 616.49,
+      "status": "watch",
       "barsWaiting": 0,
-      "lastDate": "2026-12-29",
-      "lastClose": 1950.1
+      "lastDate": "2026-12-31",
+      "lastClose": 575.35
+    },
+    {
+      "id": "swing_2026-12-31_NYKAA",
+      "mode": "swing",
+      "symbol": "NYKAA",
+      "name": "FSN E-Commerce Ventures Limited",
+      "sector": "Consumer Cyclical",
+      "grade": "B",
+      "score": 73.94,
+      "components": {
+        "trend": 20,
+        "rs": 9.93,
+        "sector": 0.63,
+        "setup": 19.16,
+        "volume": 13.21,
+        "fundamentals": 3.77,
+        "riskReward": 7.24
+      },
+      "setup": "consolidation",
+      "regime": "risk-off",
+      "addedDate": "2026-12-31",
+      "trigger": 387.77,
+      "initialStop": 369.6,
+      "stop": 369.6,
+      "target": 442.28,
+      "status": "watch",
+      "barsWaiting": 0,
+      "lastDate": "2026-12-31",
+      "lastClose": 378.15
+    },
+    {
+      "id": "swing_2026-12-31_AKUMS",
+      "mode": "swing",
+      "symbol": "AKUMS",
+      "name": "Akums Drugs and Pharmaceuticals Limited",
+      "sector": "Healthcare",
+      "grade": "B",
+      "score": 73.67,
+      "components": {
+        "trend": 19.49,
+        "rs": 11.7,
+        "sector": 6.6,
+        "setup": 19.75,
+        "volume": 6.06,
+        "fundamentals": 3.92,
+        "riskReward": 6.15
+      },
+      "setup": "pullback",
+      "regime": "risk-off",
+      "addedDate": "2026-12-31",
+      "trigger": 910.22,
+      "initialStop": 867.6,
+      "stop": 867.6,
+      "target": 986.47,
+      "status": "watch",
+      "barsWaiting": 0,
+      "lastDate": "2026-12-31",
+      "lastClose": 900
+    },
+    {
+      "id": "swing_2026-12-31_PWL",
+      "mode": "swing",
+      "symbol": "PWL",
+      "name": "Physicswallah Limited",
+      "sector": "Consumer Defensive",
+      "grade": "B",
+      "score": 73.15,
+      "components": {
+        "trend": 19.32,
+        "rs": 10.81,
+        "sector": 0,
+        "setup": 18.31,
+        "volume": 12.01,
+        "fundamentals": 2.99,
+        "riskReward": 9.71
+      },
+      "setup": "pullback",
+      "regime": "risk-off",
+      "addedDate": "2026-12-31",
+      "trigger": 143.43,
+      "initialStop": 139.28,
+      "stop": 139.28,
+      "target": 155.88,
+      "status": "watch",
+      "barsWaiting": 0,
+      "lastDate": "2026-12-31",
+      "lastClose": 142.77
+    },
+    {
+      "id": "swing_2026-12-31_APOLLOHOSP",
+      "mode": "swing",
+      "symbol": "APOLLOHOSP",
+      "name": "Apollo Hospitals Enterprise Limited",
+      "sector": "Healthcare",
+      "grade": "B",
+      "score": 71.98,
+      "components": {
+        "trend": 19.65,
+        "rs": 9.31,
+        "sector": 6.6,
+        "setup": 19.41,
+        "volume": 4.93,
+        "fundamentals": 4.25,
+        "riskReward": 7.83
+      },
+      "setup": "consolidation",
+      "regime": "risk-off",
+      "addedDate": "2026-12-31",
+      "trigger": 9739.44,
+      "initialStop": 9388.5,
+      "stop": 9388.5,
+      "target": 10792.26,
+      "status": "watch",
+      "barsWaiting": 0,
+      "lastDate": "2026-12-31",
+      "lastClose": 9465
+    },
+    {
+      "id": "swing_2026-12-31_MOTILALOFS",
+      "mode": "swing",
+      "symbol": "MOTILALOFS",
+      "name": "Motilal Oswal Financial Services Limited",
+      "sector": "Financial Services",
+      "grade": "B",
+      "score": 71.46,
+      "components": {
+        "trend": 19.65,
+        "rs": 15,
+        "sector": 0,
+        "setup": 13.3,
+        "volume": 12.07,
+        "fundamentals": 4.91,
+        "riskReward": 6.53
+      },
+      "setup": "consolidation",
+      "regime": "risk-off",
+      "addedDate": "2026-12-31",
+      "trigger": 1361.62,
+      "initialStop": 1278.51,
+      "stop": 1278.51,
+      "target": 1610.96,
+      "status": "watch",
+      "barsWaiting": 0,
+      "lastDate": "2026-12-31",
+      "lastClose": 1335
+    },
+    {
+      "id": "swing_2026-12-31_BIOCON",
+      "mode": "swing",
+      "symbol": "BIOCON",
+      "name": "Biocon Limited",
+      "sector": "Healthcare",
+      "grade": "B",
+      "score": 70.68,
+      "components": {
+        "trend": 15.5,
+        "rs": 14.01,
+        "sector": 6.6,
+        "setup": 14.69,
+        "volume": 11.64,
+        "fundamentals": 1.46,
+        "riskReward": 6.78
+      },
+      "setup": "pullback",
+      "regime": "risk-off",
+      "addedDate": "2026-12-31",
+      "trigger": 444.99,
+      "initialStop": 426.41,
+      "stop": 426.41,
+      "target": 500.73,
+      "status": "watch",
+      "barsWaiting": 0,
+      "lastDate": "2026-12-31",
+      "lastClose": 425.15
+    },
+    {
+      "id": "swing_2026-12-31_AARTIPHARM",
+      "mode": "swing",
+      "symbol": "AARTIPHARM",
+      "name": "Aarti Pharmalabs Limited",
+      "sector": "Healthcare",
+      "grade": "B",
+      "score": 70.23,
+      "components": {
+        "trend": 16.5,
+        "rs": 13.39,
+        "sector": 6.6,
+        "setup": 18.72,
+        "volume": 6.8,
+        "fundamentals": 4.26,
+        "riskReward": 3.96
+      },
+      "setup": "pullback",
+      "regime": "risk-off",
+      "addedDate": "2026-12-31",
+      "trigger": 1189.27,
+      "initialStop": 1141,
+      "stop": 1141,
+      "target": 1257.25,
+      "status": "watch",
+      "barsWaiting": 0,
+      "lastDate": "2026-12-31",
+      "lastClose": 1141.5
+    },
+    {
+      "id": "positional_2026-12-31_ANTHEM",
+      "mode": "positional",
+      "symbol": "ANTHEM",
+      "name": "Anthem Biosciences Limited",
+      "sector": "Healthcare",
+      "grade": "B",
+      "score": 73.57,
+      "components": {
+        "trend": 18.04,
+        "rs": 15,
+        "sector": 4.66,
+        "setup": 10.46,
+        "volume": 1.7,
+        "fundamentals": 12.79,
+        "riskReward": 10.92
+      },
+      "setup": "pullback",
+      "regime": "risk-off",
+      "addedDate": "2026-12-31",
+      "trigger": 1092.74,
+      "initialStop": 1006.6,
+      "stop": 1006.6,
+      "target": 1351.16,
+      "status": "watch",
+      "barsWaiting": 0,
+      "lastDate": "2026-12-31",
+      "lastClose": 1056.5
+    },
+    {
+      "id": "positional_2026-12-31_AUROPHARMA",
+      "mode": "positional",
+      "symbol": "AUROPHARMA",
+      "name": "Aurobindo Pharma Limited",
+      "sector": "Healthcare",
+      "grade": "B",
+      "score": 70.95,
+      "components": {
+        "trend": 20,
+        "rs": 11.68,
+        "sector": 4.66,
+        "setup": 8.25,
+        "volume": 4.73,
+        "fundamentals": 12.47,
+        "riskReward": 9.16
+      },
+      "setup": "base",
+      "regime": "risk-off",
+      "addedDate": "2026-12-31",
+      "trigger": 1987.89,
+      "initialStop": 1791.05,
+      "stop": 1791.05,
+      "target": 2578.41,
+      "status": "watch",
+      "barsWaiting": 0,
+      "lastDate": "2026-12-31",
+      "lastClose": 1910.8
+    },
+    {
+      "id": "positional_2026-12-31_KMEW",
+      "mode": "positional",
+      "symbol": "KMEW",
+      "name": "Knowledge Marine & Engineering Works Limited",
+      "sector": "Industrials",
+      "grade": "B",
+      "score": 70.58,
+      "components": {
+        "trend": 18.5,
+        "rs": 15,
+        "sector": 0,
+        "setup": 12.18,
+        "volume": 3.97,
+        "fundamentals": 14.93,
+        "riskReward": 6
+      },
+      "setup": "pullback",
+      "regime": "risk-off",
+      "addedDate": "2026-12-31",
+      "trigger": 772.84,
+      "initialStop": 679.9,
+      "stop": 679.9,
+      "target": 1051.66,
+      "status": "watch",
+      "barsWaiting": 0,
+      "lastDate": "2026-12-31",
+      "lastClose": 699.6
+    },
+    {
+      "id": "hotlist_2026-12-31_ANTHEM",
+      "mode": "hotlist",
+      "symbol": "ANTHEM",
+      "name": "Anthem Biosciences Limited",
+      "sector": "Healthcare",
+      "grade": "B",
+      "score": 70.93,
+      "components": {
+        "trend": 19.16,
+        "rs": 11.44,
+        "sector": 6.6,
+        "setup": 16.26,
+        "volume": 3.12,
+        "fundamentals": 4.26,
+        "riskReward": 7.44
+      },
+      "setup": "pullback",
+      "regime": "risk-off",
+      "addedDate": "2026-12-31",
+      "trigger": 1092.18,
+      "initialStop": 1051.1,
+      "stop": 1051.1,
+      "target": 1215.42,
+      "status": "watch",
+      "barsWaiting": 0,
+      "lastDate": "2026-12-31",
+      "lastClose": 1056.5
+    },
+    {
+      "id": "hotlist_2026-12-31_AKUMS",
+      "mode": "hotlist",
+      "symbol": "AKUMS",
+      "name": "Akums Drugs and Pharmaceuticals Limited",
+      "sector": "Healthcare",
+      "grade": "B",
+      "score": 69.04,
+      "components": {
+        "trend": 19.49,
+        "rs": 11.7,
+        "sector": 6.6,
+        "setup": 19.75,
+        "volume": 6.06,
+        "fundamentals": 3.92,
+        "riskReward": 6.15
+      },
+      "setup": "pullback",
+      "regime": "risk-off",
+      "addedDate": "2026-12-31",
+      "trigger": 910.22,
+      "initialStop": 867.6,
+      "stop": 867.6,
+      "target": 986.47,
+      "status": "watch",
+      "barsWaiting": 0,
+      "lastDate": "2026-12-31",
+      "lastClose": 900
+    },
+    {
+      "id": "hotlist_2026-12-31_ETERNAL",
+      "mode": "hotlist",
+      "symbol": "ETERNAL",
+      "name": "Eternal Limited",
+      "sector": "Consumer Cyclical",
+      "grade": "B",
+      "score": 67.54,
+      "components": {
+        "trend": 20,
+        "rs": 15,
+        "sector": 0.63,
+        "setup": 18.33,
+        "volume": 9.51,
+        "fundamentals": 3.01,
+        "riskReward": 8.55
+      },
+      "setup": "consolidation",
+      "regime": "risk-off",
+      "addedDate": "2026-12-31",
+      "trigger": 416.33,
+      "initialStop": 401.83,
+      "stop": 401.83,
+      "target": 459.84,
+      "status": "watch",
+      "barsWaiting": 0,
+      "lastDate": "2026-12-31",
+      "lastClose": 409.05
+    },
+    {
+      "id": "hotlist_2026-12-31_AARTIPHARM",
+      "mode": "hotlist",
+      "symbol": "AARTIPHARM",
+      "name": "Aarti Pharmalabs Limited",
+      "sector": "Healthcare",
+      "grade": "B",
+      "score": 65.78,
+      "components": {
+        "trend": 16.5,
+        "rs": 13.39,
+        "sector": 6.6,
+        "setup": 18.72,
+        "volume": 6.8,
+        "fundamentals": 4.26,
+        "riskReward": 3.96
+      },
+      "setup": "pullback",
+      "regime": "risk-off",
+      "addedDate": "2026-12-31",
+      "trigger": 1189.27,
+      "initialStop": 1141,
+      "stop": 1141,
+      "target": 1257.25,
+      "status": "watch",
+      "barsWaiting": 0,
+      "lastDate": "2026-12-31",
+      "lastClose": 1141.5
     }
   ],
   "summary": [
@@ -1153,13 +1636,13 @@
     {
       "mode": "swing",
       "grade": "B",
-      "signals": 23,
-      "watching": 18,
+      "signals": 31,
+      "watching": 16,
       "expired": 0,
-      "cancelled": 3,
-      "triggered": 2,
+      "cancelled": 9,
+      "triggered": 6,
       "triggerRatePct": 40,
-      "active": 2,
+      "active": 6,
       "closed": 0,
       "wins": 0,
       "breakevens": 0,
@@ -1171,18 +1654,18 @@
       "avgLossR": null,
       "avgBarsHeld": null,
       "avgMfeR": null,
-      "openR": 0
+      "openR": -0.5
     },
     {
       "mode": "swing",
       "grade": "all",
-      "signals": 26,
-      "watching": 21,
+      "signals": 34,
+      "watching": 19,
       "expired": 0,
-      "cancelled": 3,
-      "triggered": 2,
+      "cancelled": 9,
+      "triggered": 6,
       "triggerRatePct": 40,
-      "active": 2,
+      "active": 6,
       "closed": 0,
       "wins": 0,
       "breakevens": 0,
@@ -1194,7 +1677,7 @@
       "avgLossR": null,
       "avgBarsHeld": null,
       "avgMfeR": null,
-      "openR": 0
+      "openR": -0.5
     },
     {
       "mode": "positional",
@@ -1222,8 +1705,8 @@
     {
       "mode": "positional",
       "grade": "B",
-      "signals": 2,
-      "watching": 1,
+      "signals": 5,
+      "watching": 4,
       "expired": 0,
       "cancelled": 0,
       "triggered": 1,
@@ -1240,13 +1723,13 @@
       "avgLossR": null,
       "avgBarsHeld": null,
       "avgMfeR": null,
-      "openR": 0
+      "openR": -0.18
     },
     {
       "mode": "positional",
       "grade": "all",
-      "signals": 2,
-      "watching": 1,
+      "signals": 5,
+      "watching": 4,
       "expired": 0,
       "cancelled": 0,
       "triggered": 1,
@@ -1263,7 +1746,7 @@
       "avgLossR": null,
       "avgBarsHeld": null,
       "avgMfeR": null,
-      "openR": 0
+      "openR": -0.18
     },
     {
       "mode": "hotlist",
@@ -1291,12 +1774,12 @@
     {
       "mode": "hotlist",
       "grade": "B",
-      "signals": 8,
-      "watching": 3,
+      "signals": 12,
+      "watching": 5,
       "expired": 0,
-      "cancelled": 3,
+      "cancelled": 5,
       "triggered": 2,
-      "triggerRatePct": 40,
+      "triggerRatePct": 28.57,
       "active": 2,
       "closed": 0,
       "wins": 0,
@@ -1309,17 +1792,17 @@
       "avgLossR": null,
       "avgBarsHeld": null,
       "avgMfeR": null,
-      "openR": 0
+      "openR": -0.67
     },
     {
       "mode": "hotlist",
       "grade": "all",
-      "signals": 8,
-      "watching": 3,
+      "signals": 12,
+      "watching": 5,
       "expired": 0,
-      "cancelled": 3,
+      "cancelled": 5,
       "triggered": 2,
-      "triggerRatePct": 40,
+      "triggerRatePct": 28.57,
       "active": 2,
       "closed": 0,
       "wins": 0,
@@ -1332,7 +1815,7 @@
       "avgLossR": null,
       "avgBarsHeld": null,
       "avgMfeR": null,
-      "openR": 0
+      "openR": -0.67
     }
   ]
 }
