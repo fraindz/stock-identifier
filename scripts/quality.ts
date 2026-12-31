@@ -17,8 +17,8 @@ export const QUALITY_RULES = {
   minDays: 130, // ~26 weeks of daily bars for the positional return windows
   minSectorMembers: 5,
   weights: {
-    swing: { trend: 20, rs: 15, sector: 10, setup: 25, volume: 15, fundamentals: 5, riskReward: 10 },
-    positional: { trend: 20, rs: 15, sector: 10, setup: 15, volume: 10, fundamentals: 15, riskReward: 15 },
+    swing: { trend: 20, rs: 15, sector: 15, setup: 25, volume: 12, fundamentals: 5, riskReward: 8 },
+    positional: { trend: 20, rs: 15, sector: 15, setup: 15, volume: 8, fundamentals: 15, riskReward: 12 },
   } satisfies Record<Mode, Record<ComponentKey, number>>,
   regime: {
     riskOnBreadthPct: 50, // % of the universe above its 50-DMA
@@ -32,6 +32,7 @@ export const QUALITY_RULES = {
     rsFullVsNiftyPct: 12,
     rsFullVsSectorPct: 8,
     sectorRelRange: [-2, 5] as const, // sector index 20-day return minus Nifty's
+    sectorRisingFullPct: 3, // sector-vs-Nifty ratio over 10 days: +3% = full 'rising' points, flat = half, -3% = none
     breakoutLookback: 20,
     maxBreakoutExtensionPct: 5,
     tightRangeDays: 10,
@@ -48,6 +49,7 @@ export const QUALITY_RULES = {
     rsFullVsNiftyPct: 25,
     rsFullVsSectorPct: 15,
     sectorRelRange: [-3, 10] as const, // sector index 13-week return minus Nifty's
+    sectorRisingFullPct: 5, // same over 20 days (~4 weeks): ±5%
     maxRiskPct: 12,
     idealRiskPct: 4,
   },
@@ -88,6 +90,8 @@ export type SectorStats = {
   ret130Pct: number
   rel20Pct: number // vs Nifty
   rel65Pct: number
+  rising10Pct: number // change in the sector-vs-Nifty ratio over 10 days: is the sector gaining on Nifty?
+  rising20Pct: number
   breadthPct: number // % of members above their 50-DMA
   above50: boolean // equal-weight sector index above its own 50-DMA
 }
@@ -213,6 +217,7 @@ export function sectorIndices(universe: (Company & { days: Day[] })[], niftyDays
     const above = members.filter((m) => m.days.at(-1)!.close > sma(m.days.map((d) => d.close), 50)).length
     const ret20Pct = ret(index, 20)
     const ret65Pct = ret(index, 65)
+    const ratio = index.map((v, i) => v / niftyCloses[i])
     out.set(name, {
       name,
       members: members.length,
@@ -222,6 +227,8 @@ export function sectorIndices(universe: (Company & { days: Day[] })[], niftyDays
       ret130Pct: round(ret(index, 130)),
       rel20Pct: round(ret20Pct - ret(niftyCloses, 20)),
       rel65Pct: round(ret65Pct - ret(niftyCloses, 65)),
+      rising10Pct: round(ret(ratio, 10)),
+      rising20Pct: round(ret(ratio, 20)),
       breadthPct: round((above / members.length) * 100),
       above50: index.at(-1)! > sma(index, 50),
     })
@@ -296,16 +303,21 @@ export function sectorScore(mode: Mode, sector: SectorStats | undefined): Compon
   if (!sector) return { key: 'sector', label: 'Sector strength', points: round(max / 2), max, note: 'sector index unavailable: neutral' }
   const rel = mode === 'swing' ? sector.rel20Pct : sector.rel65Pct
   const [lo, hi] = QUALITY_RULES[mode].sectorRelRange
+  // Rising: the sector is gaining on Nifty right now, which catches a rotation into a sector
+  // before its longer relative return turns positive.
+  const [rising, days] = mode === 'swing' ? [sector.rising10Pct, 10] : [sector.rising20Pct, 20]
+  const fullPct = QUALITY_RULES[mode].sectorRisingFullPct
   return fromChecks(
     'sector',
     'Sector strength',
     max,
     [
-      { w: 0.4, v: lin(rel, lo, hi), label: 'sector lagging Nifty' },
-      { w: 0.4, v: lin(sector.breadthPct, 30, 70), label: 'narrow sector breadth' },
-      { w: 0.2, v: sector.above50 ? 1 : 0, label: 'sector index below 50-DMA' },
+      { w: 0.3, v: lin(rel, lo, hi), label: 'sector lagging Nifty' },
+      { w: 0.35, v: lin(rising, -fullPct, fullPct), label: 'sector not gaining on Nifty' }, // flat = half
+      { w: 0.2, v: lin(sector.breadthPct, 30, 70), label: 'narrow sector breadth' },
+      { w: 0.15, v: sector.above50 ? 1 : 0, label: 'sector index below 50-DMA' },
     ],
-    `${sector.name} ${signedPct(rel)} vs Nifty, ${sector.breadthPct.toFixed(0)}% above 50-DMA`,
+    `${sector.name} ${signedPct(rel)} vs Nifty, ${signedPct(rising)} over ${days}d, ${sector.breadthPct.toFixed(0)}% above 50-DMA`,
   )
 }
 

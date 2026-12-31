@@ -60,6 +60,7 @@ export default function QualityPage({ data, title }: { data: QualityData; title:
     )
   }, [data, query, grade, sector, showAll])
 
+  const risingOf = (s: (typeof data.sectors)[number]) => (swing ? s.rising10Pct : s.rising20Pct)
   const topSectors = [...data.sectors].sort((a, b) => (swing ? b.rel20Pct - a.rel20Pct : b.rel65Pct - a.rel65Pct)).slice(0, 6)
   const { regime } = data
   const columns = 12 + componentKeys.length
@@ -84,7 +85,14 @@ export default function QualityPage({ data, title }: { data: QualityData; title:
         {topSectors.map((s) => (
           <li key={s.name}>
             <span>{s.name}</span>
-            <b className={toneOf(swing ? s.rel20Pct : s.rel65Pct)}>{signed(swing ? s.rel20Pct : s.rel65Pct, 1)}%</b> · {s.breadthPct.toFixed(0)}% breadth
+            <b className={toneOf(swing ? s.rel20Pct : s.rel65Pct)}>{signed(swing ? s.rel20Pct : s.rel65Pct, 1)}%</b>
+            {risingOf(s) !== undefined && (
+              <>
+                {' '}
+                · <span className={toneOf(risingOf(s)!)}>{risingOf(s)! > 0 ? 'rising' : 'falling'} {signed(risingOf(s)!, 1)}%</span>
+              </>
+            )}{' '}
+            · {s.breadthPct.toFixed(0)}% breadth
           </li>
         ))}
       </ul>
@@ -211,7 +219,7 @@ export default function QualityPage({ data, title }: { data: QualityData; title:
       <p className="meta performance-note">
         Score out of 100 on absolute thresholds:{' '}
         {componentKeys.map((key, i) => `${i ? ', ' : ''}${data.stocks[0].components[i].label.toLowerCase()} ${data.weights[key]}`).join('')}.
-        Relative strength compares the stock with Nifty 50 (two-thirds) and its equal-weight sector index (one-third). In a Caution market every score loses 5
+        Relative strength compares the stock with Nifty 50 (two-thirds) and its equal-weight sector index (one-third). Sector strength also rewards a sector that is gaining on Nifty right now (its ratio to Nifty rising over the last {swing ? '10 days' : '4 weeks'}), so rotations count before the longer return turns positive. In a Caution market every score loses 5
         points; in a Risk-off market scores are capped at 79. A 80+ = {GRADE_ACTIONS.A.toLowerCase()}; B 70–79 = {GRADE_ACTIONS.B.toLowerCase()}; C 60–69 ={' '}
         {GRADE_ACTIONS.C.toLowerCase()}. {swing ? 'Swing levels use daily bars: buy above the latest high, stop at the setup low or 1.5 daily ATR.' : 'Positional levels use weekly bars: buy above last week’s high, stop at the setup low or 2 weekly ATR.'}{' '}
         Target is the 52-week high + 1% or 3R, whichever is nearer.

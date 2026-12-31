@@ -241,6 +241,8 @@ export type QualitySector = {
   ret65Pct: number
   rel20Pct: number
   rel65Pct: number
+  rising10Pct?: number // missing in data generated before the 'rising' check
+  rising20Pct?: number
   breadthPct: number
   above50: boolean
 }

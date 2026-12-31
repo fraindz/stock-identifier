@@ -17,11 +17,13 @@ import {
   riskRewardScore,
   rsScore,
   sectorIndices,
+  sectorScore,
   swingSetup,
   trendScore,
   volumeScore,
   type Context,
   type MarketRegime,
+  type SectorStats,
 } from './quality'
 
 const addDays = (date: string, n: number) => new Date(Date.parse(`${date}T00:00:00Z`) + n * 86_400_000).toISOString().slice(0, 10)
@@ -101,6 +103,22 @@ test('trend strength: aligned uptrend scores high, downtrend low', () => {
     assert.ok(trendScore(mode, up, weeksOf(up)).points >= 0.95 * QUALITY_RULES.weights[mode].trend)
     assert.ok(trendScore(mode, down, weeksOf(down)).points <= 0.05 * QUALITY_RULES.weights[mode].trend)
   }
+})
+
+test('sector strength rewards a sector gaining on Nifty even when its longer return still lags', () => {
+  const base: SectorStats = {
+    name: 'Healthcare', members: 100, ret20Pct: 0, ret60Pct: 0, ret65Pct: 0, ret130Pct: 0,
+    rel20Pct: 6, rel65Pct: -7, rising10Pct: 0, rising20Pct: 0, breadthPct: 66, above50: true,
+  }
+  const flat = sectorScore('positional', base)
+  const rising = sectorScore('positional', { ...base, rising20Pct: 6 })
+  assert.ok(rising.points - flat.points >= 0.15 * QUALITY_RULES.weights.positional.sector)
+  const falling = sectorScore('positional', { ...base, rising20Pct: -6 })
+  assert.ok(flat.points - falling.points >= 0.15 * QUALITY_RULES.weights.positional.sector) // flat earns half
+  assert.match(falling.note, /not gaining on Nifty/)
+  assert.doesNotMatch(rising.note, /not gaining/)
+  // Swing reads the 10-day change, positional the 20-day one.
+  assert.equal(sectorScore('swing', { ...base, rising20Pct: 6 }).points, sectorScore('swing', base).points)
 })
 
 test('relative strength vs Nifty: in line scores zero, strong outperformance scores full', () => {
