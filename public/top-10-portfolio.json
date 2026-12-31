@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T16:53:59.343Z",
-  "asOf": "2026-12-29",
+  "updatedAt": "2026-12-31T16:39:56.907Z",
+  "asOf": "2026-12-31",
   "lastReviewWeek": "2026-12-21",
   "rules": {
     "minMarketCapCr": 1000,
@@ -60,8 +60,8 @@
       "riskPct": 6.87,
       "target": 1460.7,
       "confidence": 66.24,
-      "lastDate": "2026-12-29",
-      "lastClose": 1170.1,
+      "lastDate": "2026-12-31",
+      "lastClose": 1142.5,
       "events": [
         {
           "date": "2026-12-28",
@@ -81,22 +81,32 @@
       "reviewsWaiting": 0,
       "rankAtAdd": 4,
       "lastRank": 4,
-      "status": "watch",
+      "status": "active",
       "trigger": 1092.74,
       "initialStop": 1006.6,
       "stop": 1006.6,
       "riskPct": 7.88,
       "target": 1351.15,
       "confidence": 64.46,
-      "lastDate": "2026-12-29",
-      "lastClose": 1067.8,
+      "lastDate": "2026-12-31",
+      "lastClose": 1063.5,
       "events": [
         {
           "date": "2026-12-28",
           "type": "added",
           "note": "Added to watch at #4, confidence 64.46, quality 68.78: buy above 1092.74, stop 1006.6 (7.88% risk), target 1351.15"
+        },
+        {
+          "date": "2026-12-30",
+          "type": "triggered",
+          "note": "Bought at 1092.74; stop 1006.6, 1R = 86.14"
         }
-      ]
+      ],
+      "entry": 1092.74,
+      "entryDate": "2026-12-30",
+      "r": 86.14,
+      "partialBooked": false,
+      "maxHigh": 1099.8
     }
   ]
 }
