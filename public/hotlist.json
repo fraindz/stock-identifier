@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-31T16:39:56.898Z",
-  "asOf": "2026-12-31",
+  "generatedAt": "2027-01-01T16:40:35.588Z",
+  "asOf": "2027-01-01",
   "regime": {
     "regime": "caution",
-    "asOf": "2026-12-31",
-    "niftyClose": 25309.9,
-    "niftyVs50Pct": 1.49,
-    "niftyVs200Pct": 5.31,
+    "asOf": "2027-01-01",
+    "niftyClose": 25275.5,
+    "niftyVs50Pct": 1.16,
+    "niftyVs200Pct": 5.15,
     "sma50Rising": true,
-    "breadthPct": 32.98,
+    "breadthPct": 33.84,
     "note": "Mixed market: 5 points deducted from every score"
   },
   "rules": {
@@ -22,21 +22,21 @@
       "symbol": "DIVISLAB",
       "name": "Divi's Laboratories Limited",
       "sector": "Healthcare",
-      "marketCapCr": 347233,
-      "grade": "B",
-      "close": 13080,
-      "avgScore": 71.16,
+      "marketCapCr": 347684,
+      "grade": "A",
+      "close": 13097,
+      "avgScore": 72.63,
       "swing": {
-        "score": 77.78,
-        "grade": "B",
+        "score": 80.78,
+        "grade": "A",
         "setup": "consolidation",
-        "setupNote": "10-day range 6.2% wide, 1.7% below the 20-day high",
+        "setupNote": "10-day range 6.0% wide, 1.5% below the 20-day high, NR7",
         "trigger": 13324.6,
-        "stop": 12785.65,
-        "riskPct": 4.04
+        "stop": 12752.27,
+        "riskPct": 4.3
       },
       "positional": {
-        "score": 64.54,
+        "score": 64.47,
         "grade": "C",
         "setup": null,
         "setupNote": "",
@@ -45,9 +45,9 @@
         "riskPct": 12.04
       },
       "trigger": 13324.6,
-      "stop": 12785.65,
-      "riskPct": 4.04,
-      "target": 14941.45,
+      "stop": 12752.27,
+      "riskPct": 4.3,
+      "target": 15041.59,
       "rr": 3,
       "swingComponents": [
         {
@@ -62,28 +62,28 @@
           "label": "Relative strength",
           "points": 15,
           "max": 15,
-          "note": "+17.5% vs Nifty, +21.3% vs Healthcare"
+          "note": "+17.5% vs Nifty, +19.9% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 11.76,
+          "points": 11.6,
           "max": 15,
-          "note": "Healthcare +2.6% vs Nifty, +1.5% over 10d, 65% above 50-DMA; all checks pass"
+          "note": "Healthcare +2.7% vs Nifty, +1.3% over 10d, 64% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
           "label": "Setup quality",
-          "points": 15.05,
+          "points": 18.43,
           "max": 25,
-          "note": "consolidation: 10-day range 6.2% wide, 1.7% below the 20-day high"
+          "note": "consolidation: 10-day range 6.0% wide, 1.5% below the 20-day high, NR7"
         },
         {
           "key": "volume",
           "label": "Volume confirmation",
-          "points": 9.5,
+          "points": 9.36,
           "max": 12,
-          "note": "up-day volume 4.1×, up/down 1.86, delivery 53% vs 58% avg; weak: delivery 53%"
+          "note": "up-day volume 4.2×, up/down 1.76, delivery 50% vs 58% avg; weak: delivery 50%"
         },
         {
           "key": "fundamentals",
@@ -95,120 +95,206 @@
         {
           "key": "riskReward",
           "label": "Risk/reward",
-          "points": 6.47,
+          "points": 6.39,
           "max": 8,
-          "note": "4.0% risk, 3.0R to blue-sky 3R target; all checks pass"
+          "note": "4.3% risk, 3.0R to blue-sky 3R target; all checks pass"
         }
       ],
       "firstSeen": "2026-12-17",
-      "daysListed": 10
+      "daysListed": 11
     },
     {
       "rank": 2,
-      "symbol": "ANTHEM",
-      "name": "Anthem Biosciences Limited",
+      "symbol": "APLLTD",
+      "name": "Alembic Pharmaceuticals Limited",
       "sector": "Healthcare",
-      "marketCapCr": 59955,
+      "marketCapCr": 23192,
       "grade": "B",
-      "close": 1063.5,
-      "avgScore": 70.4,
+      "close": 1179.9,
+      "avgScore": 71.16,
       "swing": {
-        "score": 70.04,
-        "grade": "B",
-        "setup": "pullback",
-        "setupNote": "Within 2.3% of the rising 20 EMA, RSI 62",
-        "trigger": 1092.18,
-        "stop": 1055,
-        "riskPct": 3.4
+        "score": 68.78,
+        "grade": "C",
+        "setup": "consolidation",
+        "setupNote": "10-day range 8.4% wide, 2.1% below the 20-day high",
+        "trigger": 1207.41,
+        "stop": 1122.43,
+        "riskPct": 7.04
       },
       "positional": {
-        "score": 70.76,
+        "score": 73.55,
         "grade": "B",
-        "setup": "pullback",
-        "setupNote": "31.44% pullback of a 41.57% rally, turned up last week",
-        "trigger": 1092.74,
-        "stop": 1006.6,
-        "riskPct": 7.88
+        "setup": "breakout",
+        "setupNote": "Closed 3.81% above the 1132.8 range high on 1.87× volume",
+        "trigger": 1211.02,
+        "stop": 1127.8,
+        "riskPct": 6.87
       },
-      "trigger": 1092.18,
-      "stop": 1055,
-      "riskPct": 3.4,
-      "target": 1203.72,
+      "trigger": 1207.41,
+      "stop": 1122.43,
+      "riskPct": 7.04,
+      "target": 1462.35,
       "rr": 3,
       "swingComponents": [
         {
           "key": "trend",
           "label": "Trend strength",
-          "points": 19.16,
+          "points": 19.32,
           "max": 20,
-          "note": "65% of 26 weeks above 10w; weak: consistent weekly trend"
+          "note": "69% of 26 weeks above 10w; all checks pass"
         },
         {
           "key": "rs",
           "label": "Relative strength",
-          "points": 12.31,
+          "points": 15,
           "max": 15,
-          "note": "+8.8% vs Nifty, +12.6% vs Healthcare"
+          "note": "+22.6% vs Nifty, +25.0% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 11.76,
+          "points": 11.6,
           "max": 15,
-          "note": "Healthcare +2.6% vs Nifty, +1.5% over 10d, 65% above 50-DMA; all checks pass"
+          "note": "Healthcare +2.7% vs Nifty, +1.3% over 10d, 64% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
           "label": "Setup quality",
-          "points": 14.7,
+          "points": 14.6,
           "max": 25,
-          "note": "pullback: Within 2.3% of the rising 20 EMA, RSI 62"
+          "note": "consolidation: 10-day range 8.4% wide, 2.1% below the 20-day high"
         },
         {
           "key": "volume",
           "label": "Volume confirmation",
-          "points": 6.38,
+          "points": 4.46,
           "max": 12,
-          "note": "up-day volume 1.7×, up/down 0.63, delivery 59% vs 52% avg; weak: up/down volume 0.63"
+          "note": "up-day volume 0.7×, up/down 2.36, delivery 48% vs 53% avg; weak: up-day volume 0.7×, delivery 48%"
         },
         {
           "key": "fundamentals",
           "label": "Fundamental health",
-          "points": 4.26,
+          "points": 4.28,
           "max": 5,
-          "note": "sales growth +8%, earnings growth +22%, ROE 20%, op. margin 35%, D/E 0.01"
+          "note": "sales growth +36%, earnings growth +81%, ROE 15%, op. margin 12%, D/E 0.26"
         },
         {
           "key": "riskReward",
           "label": "Risk/reward",
-          "points": 6.47,
+          "points": 4.52,
           "max": 8,
-          "note": "3.4% risk, 3.0R to blue-sky 3R target; weak: 2.7% to trigger"
+          "note": "7.0% risk, 3.0R to blue-sky 3R target; weak: 7.0% risk, 2.3% to trigger"
         }
       ],
-      "firstSeen": "2026-12-31",
+      "firstSeen": "2027-01-01",
       "daysListed": 1
     },
     {
       "rank": 3,
+      "symbol": "INDGN",
+      "name": "Indegene Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 17240,
+      "grade": "B",
+      "close": 715.7,
+      "avgScore": 68.44,
+      "swing": {
+        "score": 71.07,
+        "grade": "B",
+        "setup": "consolidation",
+        "setupNote": "10-day range 5.7% wide, 2.6% below the 20-day high, NR7",
+        "trigger": 736.02,
+        "stop": 695,
+        "riskPct": 5.57
+      },
+      "positional": {
+        "score": 65.81,
+        "grade": "C",
+        "setup": "base",
+        "setupNote": "6-week base, 13.47% deep, closing near its high",
+        "trigger": 730.13,
+        "stop": 649.26,
+        "riskPct": 11.08
+      },
+      "trigger": 736.02,
+      "stop": 695,
+      "riskPct": 5.57,
+      "target": 859.08,
+      "rr": 3,
+      "swingComponents": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 19.49,
+          "max": 20,
+          "note": "73% of 26 weeks above 10w; all checks pass"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 10.64,
+          "max": 15,
+          "note": "+6.8% vs Nifty, +9.1% vs Healthcare"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 11.6,
+          "max": 15,
+          "note": "Healthcare +2.7% vs Nifty, +1.3% over 10d, 64% above 50-DMA; all checks pass"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 20.14,
+          "max": 25,
+          "note": "consolidation: 10-day range 5.7% wide, 2.6% below the 20-day high, NR7"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 5.5,
+          "max": 12,
+          "note": "up-day volume 1.1×, up/down 1.49, delivery 53% vs 58% avg; weak: up-day volume 1.1×, delivery 53%"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 3.56,
+          "max": 5,
+          "note": "sales growth +40%, earnings growth +10%, ROE 13%, op. margin 12%, D/E 0.05"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 5.14,
+          "max": 8,
+          "note": "5.6% risk, 3.0R to blue-sky 3R target; weak: 5.6% risk, 2.8% to trigger"
+        }
+      ],
+      "firstSeen": "2027-01-01",
+      "daysListed": 1
+    },
+    {
+      "rank": 4,
       "symbol": "AARTIPHARM",
       "name": "Aarti Pharmalabs Limited",
       "sector": "Healthcare",
-      "marketCapCr": 10598,
+      "marketCapCr": 10694,
       "grade": "B",
-      "close": 1168.7,
-      "avgScore": 66.71,
+      "close": 1179.3,
+      "avgScore": 66.79,
       "swing": {
-        "score": 72.99,
+        "score": 72.84,
         "grade": "B",
         "setup": "pullback",
-        "setupNote": "Within 1.4% of the rising 20 EMA, RSI 50",
-        "trigger": 1189.27,
+        "setupNote": "Within 2.1% of the rising 20 EMA, RSI 49",
+        "trigger": 1188.87,
         "stop": 1141,
-        "riskPct": 4.06
+        "riskPct": 4.03
       },
       "positional": {
-        "score": 60.42,
+        "score": 60.74,
         "grade": "C",
         "setup": null,
         "setupNote": "",
@@ -216,11 +302,11 @@
         "stop": 1043.03,
         "riskPct": 16.24
       },
-      "trigger": 1189.27,
+      "trigger": 1188.87,
       "stop": 1141,
-      "riskPct": 4.06,
+      "riskPct": 4.03,
       "target": 1257.25,
-      "rr": 1.41,
+      "rr": 1.43,
       "swingComponents": [
         {
           "key": "trend",
@@ -232,30 +318,30 @@
         {
           "key": "rs",
           "label": "Relative strength",
-          "points": 14.03,
+          "points": 15,
           "max": 15,
-          "note": "+10.8% vs Nifty, +14.6% vs Healthcare"
+          "note": "+12.1% vs Nifty, +14.4% vs Healthcare"
         },
         {
           "key": "sector",
           "label": "Sector strength",
-          "points": 11.76,
+          "points": 11.6,
           "max": 15,
-          "note": "Healthcare +2.6% vs Nifty, +1.5% over 10d, 65% above 50-DMA; all checks pass"
+          "note": "Healthcare +2.7% vs Nifty, +1.3% over 10d, 64% above 50-DMA; all checks pass"
         },
         {
           "key": "setup",
           "label": "Setup quality",
-          "points": 18.03,
+          "points": 16.77,
           "max": 25,
-          "note": "pullback: Within 1.4% of the rising 20 EMA, RSI 50"
+          "note": "pullback: Within 2.1% of the rising 20 EMA, RSI 49"
         },
         {
           "key": "volume",
           "label": "Volume confirmation",
-          "points": 5.72,
+          "points": 5.53,
           "max": 12,
-          "note": "up-day volume 0.7×, up/down 1.80, delivery 49% vs 43% avg; weak: up-day volume 0.7×"
+          "note": "up-day volume 0.5×, up/down 1.64, delivery 48% vs 43% avg; weak: up-day volume 0.5×"
         },
         {
           "key": "fundamentals",
@@ -267,12 +353,184 @@
         {
           "key": "riskReward",
           "label": "Risk/reward",
-          "points": 4.19,
+          "points": 4.68,
           "max": 8,
-          "note": "4.1% risk, 1.4R to 52-week high + 1%; weak: 1.4R to target"
+          "note": "4.0% risk, 1.4R to 52-week high + 1%; weak: 1.4R to target"
         }
       ],
       "firstSeen": "2026-12-31",
+      "daysListed": 2
+    },
+    {
+      "rank": 5,
+      "symbol": "BOSCHLTD",
+      "name": "Bosch Limited",
+      "sector": "Consumer Cyclical",
+      "marketCapCr": 169898,
+      "grade": "B",
+      "close": 2880,
+      "avgScore": 66.46,
+      "swing": {
+        "score": 72.63,
+        "grade": "B",
+        "setup": "pullback",
+        "setupNote": "Within 2.1% of the rising 20 EMA, RSI 51, turned up today",
+        "trigger": 2900.79,
+        "stop": 2745,
+        "riskPct": 5.37
+      },
+      "positional": {
+        "score": 60.28,
+        "grade": "C",
+        "setup": null,
+        "setupNote": "",
+        "trigger": 3291.37,
+        "stop": 2912.37,
+        "riskPct": 11.51
+      },
+      "trigger": 2900.79,
+      "stop": 2745,
+      "riskPct": 5.37,
+      "target": 3307.75,
+      "rr": 2.61,
+      "swingComponents": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 19.98,
+          "max": 20,
+          "note": "85% of 26 weeks above 10w; all checks pass"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 15,
+          "max": 15,
+          "note": "+12.7% vs Nifty, +18.1% vs Consumer Cyclical"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 7.13,
+          "max": 15,
+          "note": "Consumer Cyclical +0.2% vs Nifty, -0.1% over 10d, 42% above 50-DMA; weak: sector lagging Nifty, sector not gaining on Nifty, narrow sector breadth"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 18.16,
+          "max": 25,
+          "note": "pullback: Within 2.1% of the rising 20 EMA, RSI 51, turned up today"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 6.55,
+          "max": 12,
+          "note": "up-day volume 1.5×, up/down 1.64, delivery 32% vs 41% avg; weak: delivery 32%"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 4.58,
+          "max": 5,
+          "note": "sales growth +60%, earnings growth +52%, ROE 23%, op. margin 12%, D/E 0.03"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 6.23,
+          "max": 8,
+          "note": "5.4% risk, 2.6R to 52-week high + 1%; weak: 5.4% risk"
+        }
+      ],
+      "firstSeen": "2027-01-01",
+      "daysListed": 1
+    },
+    {
+      "rank": 6,
+      "symbol": "MANKIND",
+      "name": "Mankind Pharma Limited",
+      "sector": "Healthcare",
+      "marketCapCr": 117109,
+      "grade": "B",
+      "close": 2835,
+      "avgScore": 66.32,
+      "swing": {
+        "score": 72.52,
+        "grade": "B",
+        "setup": "consolidation",
+        "setupNote": "10-day range 4.2% wide, 1.0% below the 20-day high, NR7",
+        "trigger": 2870.43,
+        "stop": 2761.66,
+        "riskPct": 3.79
+      },
+      "positional": {
+        "score": 60.11,
+        "grade": "C",
+        "setup": "base",
+        "setupNote": "7-week base, 10.86% deep, closing near its high",
+        "trigger": 2875.2,
+        "stop": 2600.98,
+        "riskPct": 9.54
+      },
+      "trigger": 2870.43,
+      "stop": 2761.66,
+      "riskPct": 3.79,
+      "target": 3196.74,
+      "rr": 3,
+      "swingComponents": [
+        {
+          "key": "trend",
+          "label": "Trend strength",
+          "points": 18.99,
+          "max": 20,
+          "note": "62% of 26 weeks above 10w; weak: consistent weekly trend"
+        },
+        {
+          "key": "rs",
+          "label": "Relative strength",
+          "points": 6.88,
+          "max": 15,
+          "note": "+3.7% vs Nifty, +6.1% vs Healthcare"
+        },
+        {
+          "key": "sector",
+          "label": "Sector strength",
+          "points": 11.6,
+          "max": 15,
+          "note": "Healthcare +2.7% vs Nifty, +1.3% over 10d, 64% above 50-DMA; all checks pass"
+        },
+        {
+          "key": "setup",
+          "label": "Setup quality",
+          "points": 22.96,
+          "max": 25,
+          "note": "consolidation: 10-day range 4.2% wide, 1.0% below the 20-day high, NR7"
+        },
+        {
+          "key": "volume",
+          "label": "Volume confirmation",
+          "points": 5.75,
+          "max": 12,
+          "note": "up-day volume 0.9×, up/down 1.56, delivery 55% vs 54% avg; weak: up-day volume 0.9×"
+        },
+        {
+          "key": "fundamentals",
+          "label": "Fundamental health",
+          "points": 4.43,
+          "max": 5,
+          "note": "sales growth +17%, earnings growth +39%, ROE 14%, op. margin 21%, D/E 0.30"
+        },
+        {
+          "key": "riskReward",
+          "label": "Risk/reward",
+          "points": 6.91,
+          "max": 8,
+          "note": "3.8% risk, 3.0R to blue-sky 3R target; all checks pass"
+        }
+      ],
+      "firstSeen": "2027-01-01",
       "daysListed": 1
     }
   ]
