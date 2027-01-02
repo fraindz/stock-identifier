@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2027-01-01T16:40:35.597Z",
+  "updatedAt": "2027-01-02T08:49:58.411Z",
   "asOf": "2027-01-01",
-  "lastReviewWeek": "2026-12-21",
+  "lastReviewWeek": "2026-12-28",
   "rules": {
     "minMarketCapCr": 1000,
     "minTradedValueCr": 10,
@@ -50,16 +50,16 @@
       "setup": "breakout",
       "setupNote": "Closed 3.81% above the 1132.8 range high on 1.87× volume",
       "addedWeek": "2026-12-21",
-      "reviewsWaiting": 0,
+      "reviewsWaiting": 1,
       "rankAtAdd": 3,
-      "lastRank": 3,
+      "lastRank": 6,
       "status": "watch",
       "trigger": 1211.02,
       "initialStop": 1127.8,
       "stop": 1127.8,
       "riskPct": 6.87,
       "target": 1460.7,
-      "confidence": 66.24,
+      "confidence": 67.86,
       "lastDate": "2027-01-01",
       "lastClose": 1179.9,
       "events": [
@@ -80,7 +80,7 @@
       "addedWeek": "2026-12-21",
       "reviewsWaiting": 0,
       "rankAtAdd": 4,
-      "lastRank": 4,
+      "lastRank": 6,
       "status": "active",
       "trigger": 1092.74,
       "initialStop": 1006.6,
@@ -107,6 +107,90 @@
       "r": 86.14,
       "partialBooked": false,
       "maxHigh": 1099.8
+    },
+    {
+      "id": "2026-12-28_KRISHANA",
+      "symbol": "KRISHANA",
+      "name": "Krishana Phoschem Limited",
+      "sector": "Basic Materials",
+      "setup": "breakout",
+      "setupNote": "Closed 0.44% above the 256.61 range high on 1.92× volume",
+      "addedWeek": "2026-12-28",
+      "reviewsWaiting": 0,
+      "rankAtAdd": 3,
+      "lastRank": 3,
+      "status": "watch",
+      "trigger": 264.29,
+      "initialStop": 245.66,
+      "stop": 245.66,
+      "riskPct": 7.05,
+      "target": 320.2,
+      "confidence": 69.97,
+      "lastDate": "2027-01-01",
+      "lastClose": 257.75,
+      "events": [
+        {
+          "date": "2027-01-01",
+          "type": "added",
+          "note": "Added to watch at #3, confidence 69.97, quality 63.46: buy above 264.29, stop 245.66 (7.05% risk), target 320.2"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28_UNOMINDA",
+      "symbol": "UNOMINDA",
+      "name": "Uno Minda Limited",
+      "sector": "Consumer Cyclical",
+      "setup": "pullback",
+      "setupNote": "35.94% pullback of a 43.27% rally, turned up last week",
+      "addedWeek": "2026-12-28",
+      "reviewsWaiting": 0,
+      "rankAtAdd": 10,
+      "lastRank": 10,
+      "status": "watch",
+      "trigger": 1444.08,
+      "initialStop": 1315.5,
+      "stop": 1315.5,
+      "riskPct": 8.9,
+      "target": 1490.46,
+      "confidence": 59.55,
+      "lastDate": "2027-01-01",
+      "lastClose": 1413.4,
+      "events": [
+        {
+          "date": "2027-01-01",
+          "type": "added",
+          "note": "Added to watch at #10, confidence 59.55, quality 66.48: buy above 1444.08, stop 1315.5 (8.9% risk), target 1490.46"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28_NYKAA",
+      "symbol": "NYKAA",
+      "name": "FSN E-Commerce Ventures Limited",
+      "sector": "Consumer Cyclical",
+      "setup": "base",
+      "setupNote": "9-week base, 13.68% deep, closing near its high",
+      "addedWeek": "2026-12-28",
+      "reviewsWaiting": 0,
+      "rankAtAdd": 12,
+      "lastRank": 12,
+      "status": "watch",
+      "trigger": 390.79,
+      "initialStop": 347.56,
+      "stop": 347.56,
+      "riskPct": 11.06,
+      "target": 520.48,
+      "confidence": 55.72,
+      "lastDate": "2027-01-01",
+      "lastClose": 388.25,
+      "events": [
+        {
+          "date": "2027-01-01",
+          "type": "added",
+          "note": "Added to watch at #12, confidence 55.72, quality 63.04: buy above 390.79, stop 347.56 (11.06% risk), target 520.48"
+        }
+      ]
     }
   ]
 }
